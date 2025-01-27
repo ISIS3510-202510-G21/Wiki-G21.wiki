@@ -2,6 +2,8 @@
 
 The team held a meeting on Sunday, January 26th, at 19:00 GMT-5. During said meeting, we discussed aspects related to viability and possible complements to enhance the solutions:
 
+![Sample of the team’s participation in the Padlet problem discussion](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS2/MS2-Padlet%20Participation.jpeg)
+
 # Selected Problems
 
 During the aforementioned meeting, the team selected the following four problems:
