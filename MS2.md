@@ -88,5 +88,5 @@ The final phase of the interview ensures a positive and collaborative ending. Th
 
 ---
 
-## Individual Interviews
+# Individual Interviews
 Each team member will conduct one interview using the structure above, ensuring that all questions are covered and adapting follow-up questions based on the interviewee's responses. Feedback from these interviews will be analyzed and presented in class for discussion.
