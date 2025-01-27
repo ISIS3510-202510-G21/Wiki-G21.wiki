@@ -13,7 +13,7 @@ During the aforementioned meeting, the team selected the following four problems
 The problems were distributed between the subgroups, in the following way:
 |Subgroup|Problem|
 |-|-|
-|Kotlin|University gastronomic offer|
+|Kotlin|University gastronomic offer| 
 | |Los Andes Parking app|
 |Dart|Food waste in Bogotá|
 | |Skill development app|
