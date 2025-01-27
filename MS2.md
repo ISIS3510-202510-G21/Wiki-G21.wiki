@@ -1,7 +1,7 @@
 # Overview
-- ### [Participation in Padlet Activity](#participation-in-padlet-activity)
-- ### [Selected Problems](#selected-problems)
-- ### [Interview Structure](#interview-structure)
+- [Participation in Padlet Activity](#participation-in-padlet-activity)
+- [Selected Problems](#selected-problems)
+- [Interview Structure](#interview-structure)
 - [Individual Interviews](#individual-interviews)
 
 ---
