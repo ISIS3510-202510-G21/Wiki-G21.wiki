@@ -11,7 +11,7 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 | María Camila Luna | m.lunav@uniandes.edu.co | 201920993 | Kotlin | ![María Camila](https://media.licdn.com/dms/image/v2/D4E03AQFfZEirf4TZZA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1718397113971?e=1743638400&v=beta&t=D95DLvw28ineUSaBT8dqsdlMX8V_gqtVCRAP-nH2I3w) |
 | Nicolás Rincón | n.rincon4@uniandes.edu.co | 202021963 | Kotlin | ![Nicolás](https://media.licdn.com/dms/image/v2/D4E03AQFHoz8OTb09hg/profile-displayphoto-shrink_800_800/B4EZPH90SkHEAg-/0/1734226691759?e=1743638400&v=beta&t=ORPJvhrJlEQYxFuMd0yvTtonqmrcZKu24jFhC4poMIA) |
 | Juan Manuel Jáuregui | j.jauregui@uniandes.edu.co | 201922481 | Kotlin | ![Juan Manuel](https://media.licdn.com/dms/image/v2/D5603AQGeHygEbW4dSg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1721152080386?e=1743638400&v=beta&t=NRratdNPXRQmqV1KNshusNH82KrugRHrQ96zJwO6zHU) |
-| Juana Morales | jm.moralesr1@uniandes.edu.co | 202021591 | Dart | |
+| Juana Morales | jm.moralesr1@uniandes.edu.co | 202021591 | Dart | "C:\Users\juani\Downloads\Imagen de WhatsApp 2025-01-27 a las 12.05.04_3886d957.jpg" |
 | Daniela Camacho | d.camachom@uniandes.edu.co | 202110974 | Dart | ![Imagen de WhatsApp 2025-01-15 a las 19 12 04_233a49e5](https://github.com/user-attachments/assets/a6ea4205-4ae2-44cc-b665-b669cedc52f4)|
 | Andrés Felipe Pérez | af.perezm1@uniandes.edu.co | 202215659 | Dart | |
 
