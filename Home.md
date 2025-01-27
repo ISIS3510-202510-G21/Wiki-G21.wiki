@@ -16,6 +16,6 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 MicroSprints
 
-* MS2[]
+* [MS2]()
 * MS3
 * MS4
