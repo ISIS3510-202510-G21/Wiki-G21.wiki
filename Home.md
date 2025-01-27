@@ -27,8 +27,8 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 ### **App Reports**
 
-* ### [App Report 1 (NAME) - Kotlin Sub-Team]()
-* ### [App Report 1 (NAME) - Dart Sub-Team]()
+* ### [App Report 1 (NAME) - Kotlin SubTeam]()
+* ### [App Report 1 (NAME) - Dart SubTeam]()
 
 ### **Final Deliverable**
 
@@ -47,8 +47,8 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 ### **App Reports**
 
-* ### [App Report 2 (NAME) - Kotlin Sub-Team]()
-* ### [App Report 2 (NAME) - Dart Sub-Team]()
+* ### [App Report 2 (NAME) - Kotlin SubTeam]()
+* ### [App Report 2 (NAME) - Dart SubTeam]()
 
 ### **Final Deliverable**
 
@@ -67,8 +67,8 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 ### **App Reports**
 
-* ### [App Report 3 (NAME) - Kotlin Sub-Team]()
-* ### [App Report 3 (NAME) - Dart Sub-Team]()
+* ### [App Report 3 (NAME) - Kotlin SubTeam]()
+* ### [App Report 3 (NAME) - Dart SubTeam]()
 
 ### **Final Deliverable**
 
@@ -87,8 +87,8 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 ### **App Reports**
 
-* ### [App Report 4 (NAME) - Kotlin Sub-Team]()
-* ### [App Report 4 (NAME) - Dart Sub-Team]()
+* ### [App Report 4 (NAME) - Kotlin SubTeam]()
+* ### [App Report 4 (NAME) - Dart SubTeam]()
 
 ### **Final Deliverable**
 
