@@ -5,7 +5,7 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 # Team Members
 | Name | Email | Uniandes Code | Sub-Team | Picture |
 | ---- | ----- | ------------- | -------- | ------- |
-| María Camila Luna | m.lunav@uniandes.edu.co | 201920993 | Kotlin | |
+| María Camila Luna | m.lunav@uniandes.edu.co | 201920993 | Kotlin | ![María Camila](https://media.licdn.com/dms/image/v2/D4E03AQFfZEirf4TZZA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1718397113971?e=1743638400&v=beta&t=D95DLvw28ineUSaBT8dqsdlMX8V_gqtVCRAP-nH2I3w) |
 | Nicolás Rincón | n.rincon4@uniandes.edu.co | 202021963 | Kotlin | |
 | Juan Manuel Jáuregui | j.jauregui@uniandes.edu.co | 201922481 | Kotlin | ![Juan Manuel](https://media.licdn.com/dms/image/v2/D5603AQGeHygEbW4dSg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1721152080386?e=1743638400&v=beta&t=NRratdNPXRQmqV1KNshusNH82KrugRHrQ96zJwO6zHU) |
 | Juana Morales | jm.moralesr1@uniandes.edu.co | 202021591 | Dart | |
