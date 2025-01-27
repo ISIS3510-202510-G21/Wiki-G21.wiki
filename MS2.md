@@ -32,15 +32,35 @@ The interview begins by setting the stage and providing a clear context for the 
 ---
 
 ## 2. Core Interview Questions
-The main segment of the interview focuses on gathering in-depth insights into the interviewee's experience. The key areas of exploration include:
+The main segment of the interview focuses on gathering in-depth insights into the interviewee's experience. Below are the questions for each problem, along with the specific purpose of each question.
 
-- **Problem Awareness**: Investigate the interviewee's familiarity with the problem, how they encounter it, and their initial perceptions of it.
-- **Impact of the Problem**: Understand how this issue affects their daily activities, productivity, or overall well-being, and assess the significance of its impact.
-- **Existing Solutions**: Learn about the strategies, tools, or workarounds they currently use to address the problem, if any.
-- **Challenges with Current Solutions**: Identify pain points, inefficiencies, or frustrations they face with their existing solutions.
-- **Ideal Solution**: Encourage them to imagine an ideal solution that would effectively address the problem, considering features, functionality, and usability.
+### Problem 1: Gastronomic Offer Close to College
+- **Purpose**: Understand the challenges students face when seeking food options near campus and what they value in nearby gastronomic services.
 
-To maintain an open dialogue, follow-up questions can be used to probe deeper into responses or clarify points as needed.
+1. **Can you describe your typical experience when looking for food near campus?**
+   - *Purpose*: To gain an overview of the interviewee’s routine and common behaviors when searching for food options.
+2. **What specific challenges do you encounter when trying to find a suitable place to eat?**
+   - *Purpose*: To identify pain points and obstacles that hinder their experience.
+3. **Are there any particular types of food or services you wish were more available?**
+   - *Purpose*: To uncover gaps in the current gastronomic offerings.
+4. **How do you currently decide where to eat, and what factors influence your choice?**
+   - *Purpose*: To understand decision-making criteria and priorities, such as cost, convenience, or variety.
+5. **If you could design the perfect food service near campus, what features would it have?**
+   - *Purpose*: To gather ideas and preferences for an ideal solution.
+
+### Problem 2: Finding an Available Parking Lot Close to College
+- **Purpose**: Explore the difficulties faced by individuals when trying to find parking near campus and their ideal parking solutions.
+
+1. **How often do you struggle to find parking near campus, and during what times?**
+   - *Purpose*: To quantify the frequency and timing of parking challenges.
+2. **What specific challenges do you face when looking for parking?**
+   - *Purpose*: To identify the main obstacles, such as limited spaces or unclear signage.
+3. **Have you tried any solutions or strategies to make parking easier? Were they effective?**
+   - *Purpose*: To assess the effectiveness of existing strategies and gather insights on potential improvements.
+4. **What impact does the lack of parking have on your schedule or stress levels?**
+   - *Purpose*: To understand the broader implications of the problem on the interviewee’s daily life.
+5. **What would an ideal parking system or solution look like for you?**
+   - *Purpose*: To gather detailed preferences and ideas for an optimal solution.
 
 ---
 
@@ -51,3 +71,8 @@ The final phase of the interview ensures a positive and collaborative ending. Th
 - Inviting them to **share any additional thoughts**, experiences, or suggestions that weren’t covered during the interview.
 - Offering a **brief overview of how their feedback** will contribute to the app's development and how we plan to tackle the problem.
 - Optionally, providing **contact information** in case they wish to share more insights or ask questions later.
+
+---
+
+## Individual Interviews
+Each team member will conduct one interview using the structure above, ensuring that all questions are covered and adapting follow-up questions based on the interviewee's responses. Feedback from these interviews will be analyzed and presented in class for discussion.
