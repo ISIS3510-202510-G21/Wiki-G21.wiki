@@ -1,3 +1,11 @@
+# Overview
+- [Participation in Padlet Activity](#participation-in-padlet-activity)
+- [Selected Problems](#selected-problems)
+- [Interview Structure](#interview-structure)
+
+
+***
+
 # Participation in Padlet Activity
 
 The team held a meeting on Sunday, January 26th, at 19:00 GMT-5. During said meeting, we discussed aspects related to viability and possible complements to enhance the solutions:
