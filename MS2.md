@@ -1,8 +1,8 @@
-# 1. Participation in Padlet Activity
+# Participation in Padlet Activity
 
 The team held a meeting on Sunday, January 26th, at 19:00 GMT-5. During said meeting, we discussed aspects related to viability and possible complements to enhance the solutions:
 
-# 2. Selected Problems
+# Selected Problems
 
 During the aforementioned meeting, the team selected the following four problems:
 1. University gastronomic offer
@@ -17,6 +17,8 @@ The problems were distributed between the subgroups, in the following way:
 | |Los Andes Parking app|
 |Dart|Food waste in Bogotá|
 | |Skill development app|
+
+Based on the distribution, the subgroups designed the interview structure and conducted the interview.
 
 # Interview Structure
 
