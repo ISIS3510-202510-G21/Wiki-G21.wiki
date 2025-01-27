@@ -33,16 +33,52 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 ### **MicroSprints**
 
-* ### [MS1]()
-* ### [MS2]()
-* ### [MS3]()
-* ### [MS4]()
+* ### [MS5]()
+* ### [MS6]()
+* ### [MS7]()
+* ### [MS8]()
 
 ### **App Reports**
 
-* ### [App Report 1 (NAME) - Kotlin Sub-Team]()
-* ### [App Report 1 (NAME) - Dart Sub-Team]()
+* ### [App Report 2 (NAME) - Kotlin Sub-Team]()
+* ### [App Report 2 (NAME) - Dart Sub-Team]()
 
 ### **Final Deliverable**
 
-* ### [Sprint 1]()
+* ### [Sprint 2]()
+
+## **Sprint 3: Quality attributes matter**
+
+### **MicroSprints**
+
+* ### [MS9]()
+* ### [MS10]()
+* ### [MS11]()
+* ### [MS12]()
+
+### **App Reports**
+
+* ### [App Report 3 (NAME) - Kotlin Sub-Team]()
+* ### [App Report 3 (NAME) - Dart Sub-Team]()
+
+### **Final Deliverable**
+
+* ### [Sprint 3]()
+
+## **Sprint 4: Pimp your app**
+
+### **MicroSprints**
+
+* ### [MS13]()
+* ### [MS14]()
+* ### [MS15]()
+* ### [MS16]()
+
+### **App Reports**
+
+* ### [App Report 4 (NAME) - Kotlin Sub-Team]()
+* ### [App Report 4 (NAME) - Dart Sub-Team]()
+
+### **Final Deliverable**
+
+* ### [Sprint 4]()
