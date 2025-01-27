@@ -2,7 +2,7 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 |   ![Universidad](https://www.uniandinos.org.co/wp-content/uploads/2022/11/IMG_4738-scaled.jpg)   |
 | ---- |
-# **Team Members**
+## **Team Members**
 | Name | Email | Uniandes Code | Sub-Team | Picture |
 | ---- | ----- | ------------- | -------- | ------- |
 | María Camila Luna | m.lunav@uniandes.edu.co | 201920993 | Kotlin | ![María Camila](https://media.licdn.com/dms/image/v2/D4E03AQFfZEirf4TZZA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1718397113971?e=1743638400&v=beta&t=D95DLvw28ineUSaBT8dqsdlMX8V_gqtVCRAP-nH2I3w) |
@@ -12,10 +12,10 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 | Daniela Camacho | d.camachom@uniandes.edu.co | 202110974 | Dart | ![Imagen de WhatsApp 2025-01-15 a las 19 12 04_233a49e5](https://github.com/user-attachments/assets/a6ea4205-4ae2-44cc-b665-b669cedc52f4)|
 | Andrés Felipe Pérez | af.perezm1@uniandes.edu.co | 202215659 | Dart | |
 
-# **Sprint 1: Powerful Context**
+## **Sprint 1: Powerful Context**
 
 ### **MicroSprints**
 
-* ## [MS2]()
-* ## [MS3]()
-* ## [MS4]()
+* ### [MS2]()
+* ### [MS3]()
+* ### [MS4]()
