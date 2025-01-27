@@ -13,3 +13,10 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 | Andrés Felipe Pérez | af.perezm1@uniandes.edu.co | 202215659 | Dart | |
 
 ## **Sprint 1: Powerful Context**
+
+MicroSprints
+
+* MS1
+* MS2
+* MS3
+* MS4
