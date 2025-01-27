@@ -1,16 +1,18 @@
 # Overview
-- [Participation in Padlet Activity](#participation-in-padlet-activity)
-- [Selected Problems](#selected-problems)
-- [Interview Structure](#interview-structure)
-- [Individual Interviews](#individual-interviews)
+- ### [Participation in Padlet Activity](#participation-in-padlet-activity)
+- ### [Selected Problems](#selected-problems)
+- ### [Interview Structure](#interview-structure)
+- ### [Individual Interviews](#individual-interviews)
 
-***
+---
 
 # Participation in Padlet Activity
 
 The team held a meeting on Sunday, January 26th, at 19:00 GMT-5. During said meeting, we discussed aspects related to viability and possible complements to enhance the solutions. The following picture is a sample evidence of our contributions to the Paslet under the alias of “Group 21”:
 
 ![Sample of the team’s participation in the Padlet problem discussion](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS2/MS2-Padlet%20Participation.jpeg)
+
+---
 
 # Selected Problems
 
@@ -29,6 +31,8 @@ The problems were distributed between the subgroups, in the following way:
 | |Skill development app|
 
 Based on the distribution, the subgroups designed the interview structure and conducted the interview.
+
+---
 
 # Interview Structure
 
