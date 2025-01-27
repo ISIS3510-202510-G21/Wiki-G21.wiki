@@ -14,7 +14,7 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 # **Sprint 1: Powerful Context**
 
-## **MicroSprints**
+**MicroSprints**
 
 * ## [MS2]()
 * ## [MS3]()
