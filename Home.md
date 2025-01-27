@@ -12,10 +12,10 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 | Daniela Camacho | d.camachom@uniandes.edu.co | 202110974 | Dart | ![Imagen de WhatsApp 2025-01-15 a las 19 12 04_233a49e5](https://github.com/user-attachments/assets/a6ea4205-4ae2-44cc-b665-b669cedc52f4)|
 | Andrés Felipe Pérez | af.perezm1@uniandes.edu.co | 202215659 | Dart | |
 
-## **Sprint 1: Powerful Context**
+# **Sprint 1: Powerful Context**
 
 MicroSprints
 
-* [MS2]()
-* MS3
-* MS4
+* [## MS2]
+* [## MS3]
+* [## MS4]
