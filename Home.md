@@ -19,3 +19,12 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 * ### [MS2]()
 * ### [MS3]()
 * ### [MS4]()
+
+### **App Reports**
+
+* ### [App Report 1 (NAME) - Kotlin Sub-Team]()
+* ### [App Report 1 (NAME) - Dart Sub-Team]()
+
+### **Final Deliverable**
+
+* ### [Sprint 1]()
