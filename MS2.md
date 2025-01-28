@@ -109,3 +109,7 @@ Aquí puedes acceder al resumen de la entrevista y al transcript completo:
 
 
 ---
+# Journey Map
+
+This section provides an overview of the user journey based on the identified challenges and insights from the interview. It serves as a foundation for ideating solutions.
+
