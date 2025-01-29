@@ -48,11 +48,11 @@ The interview begins by setting the stage and providing a clear context for the 
 ## 2. Core Interview Questions
 The main segment of the interview focuses on gathering in-depth insights into the interviewee's experience. Below are the questions for each problem, along with the specific purpose of each question.
 
-# Problem 1: Gastronomic Offer Close to College
+### Problem 1: Gastronomic Offer Close to College
 
 **Purpose**: Understand the challenges students face when seeking food options near campus and what they value in nearby gastronomic services.
 
-## Interview Questions
+#### Interview Questions
 
 1. **Can you describe your typical experience when looking for food near campus?**  
    - *Purpose*: To gain an overview of the interviewee’s routine and behaviors when searching for food options.  
@@ -75,6 +75,7 @@ The main segment of the interview focuses on gathering in-depth insights into th
 10. **If you could design the ideal food service near campus, what features would it have?**  
    - *Purpose*: To gather insights into students’ preferences for an improved gastronomic experience.  
 
+---
 
 ### Problem 2: Finding an Available Parking Lot Close to College
 - **Purpose**: Explore the difficulties faced by individuals when trying to find parking near campus and their ideal parking solutions.
