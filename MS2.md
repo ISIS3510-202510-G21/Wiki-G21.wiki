@@ -48,19 +48,33 @@ The interview begins by setting the stage and providing a clear context for the 
 ## 2. Core Interview Questions
 The main segment of the interview focuses on gathering in-depth insights into the interviewee's experience. Below are the questions for each problem, along with the specific purpose of each question.
 
-### Problem 1: Gastronomic Offer Close to College
-- **Purpose**: Understand the challenges students face when seeking food options near campus and what they value in nearby gastronomic services.
+# Problem 1: Gastronomic Offer Close to College
 
-1. **Can you describe your typical experience when looking for food near campus?**
-   - *Purpose*: To gain an overview of the interviewee’s routine and common behaviors when searching for food options.
-2. **What specific challenges do you encounter when trying to find a suitable place to eat?**
-   - *Purpose*: To identify pain points and obstacles that hinder their experience.
-3. **Are there any particular types of food or services you wish were more available?**
-   - *Purpose*: To uncover gaps in the current gastronomic offerings.
-4. **How do you currently decide where to eat, and what factors influence your choice?**
-   - *Purpose*: To understand decision-making criteria and priorities, such as cost, convenience, or variety.
-5. **If you could design the perfect food service near campus, what features would it have?**
-   - *Purpose*: To gather ideas and preferences for an ideal solution.
+**Purpose**: Understand the challenges students face when seeking food options near campus and what they value in nearby gastronomic services.
+
+## Interview Questions
+
+1. **Can you describe your typical experience when looking for food near campus?**  
+   - *Purpose*: To gain an overview of the interviewee’s routine and behaviors when searching for food options.  
+2. **Have you ever had difficulty finding a restaurant that meets your needs near campus? If so, what were the main challenges?**  
+   - *Purpose*: To identify pain points and obstacles in their experience.  
+3. **How important is proximity when choosing where to eat?**  
+   - *Purpose*: To assess whether distance significantly influences their decision-making process.  
+4. **Are there specific types of food or dining services you feel are lacking near campus?**  
+   - *Purpose*: To uncover gaps in the current gastronomic offerings.  
+5. **How do you usually decide where to eat? What factors (e.g., price, quality, speed, seating) influence your choice the most?**  
+   - *Purpose*: To understand the decision-making criteria and priorities of students.  
+6. **Have you ever faced issues due to not knowing the price of food before arriving at a restaurant? If so, how does that affect your decision?**  
+   - *Purpose*: To determine whether pricing transparency is a concern for students.
+7. **How often do you check a restaurant's menu before deciding where to eat? Have you ever found it difficult to access this information?**  
+   - *Purpose*: To assess whether menu availability influences dining choices.
+8. **Have you experienced situations where a restaurant ran out of a specific dish you wanted? How did you handle it?**  
+   - *Purpose*: To understand whether food availability impacts students' dining experiences.  
+9. **Do you usually check which payment methods a restaurant accepts before going? Have you ever had issues because a place didn’t accept your preferred payment method?**  
+   - *Purpose*: To evaluate the impact of payment options on decision-making.  
+10. **If you could design the ideal food service near campus, what features would it have?**  
+   - *Purpose*: To gather insights into students’ preferences for an improved gastronomic experience.  
+
 
 ### Problem 2: Finding an Available Parking Lot Close to College
 - **Purpose**: Explore the difficulties faced by individuals when trying to find parking near campus and their ideal parking solutions.
