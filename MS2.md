@@ -98,7 +98,7 @@ Aquí puedes acceder al resumen de la entrevista y al transcript completo:
 - 🎧 [Escuchar el resumen de la entrevista (Audio)](https://uniandes-my.sharepoint.com/:v:/g/personal/m_lunav_uniandes_edu_co/Eckfq1YK0EBLqn1Z0c9Ky3ABLutFE-lUxqSbYF1OarvpYQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BaMwny)  
 - 📝 [Leer el transcript completo (Documento)](https://uniandes-my.sharepoint.com/:w:/g/personal/m_lunav_uniandes_edu_co/ETyBhEHR4elArTrRvJ55SmYBtMTAGljA8qi0Y9K_KBU-8g?e=EuKTva)
 
-# Key Situations Identified from the Interview
+## Key Situations Identified from the Interview
 
 | **What?**                                            | **How?**                                                                                                  | **Why?**                                                                                                      | **Who?**                     | **Insight**                                                                                                                                           |
 |------------------------------------------------------|----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -112,7 +112,7 @@ Aquí puedes acceder al resumen de la entrevista y al transcript completo:
 - 🎧 [Escuchar el resumen de la entrevista (Audio)]()  
 - 📝 [Leer el transcript completo (Documento)]()
 
-# Key Situations Identified from the Interview
+## Key Situations Identified from the Interview
 
 ---
 # Journey Map
