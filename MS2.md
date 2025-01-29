@@ -107,6 +107,12 @@ Aquí puedes acceder al resumen de la entrevista y al transcript completo:
 | Stress from unexpected delays.                       | Issues like traffic, tardy class dismissals, and uncertainty about parking availability cause stress.    | These delays reduce punctuality for classes and can negatively impact academic performance.                 | Students facing tight schedules. | A system that provides real-time parking availability could alleviate stress and improve time management.                                              |
 | Lack of existing solutions to simplify parking.      | Students rely solely on personal efforts to locate parking spaces without additional tools or assistance.| There are no systems in place to streamline or guide parking decisions.                                    | All student drivers.          | There is a need for a user-friendly app that maps parking availability in real time and includes essential filters such as price and security ratings. |
 
+## Resumen y Transcript de la Entrevista Juan Manuel Jáuregui
+
+- 🎧 [Escuchar el resumen de la entrevista (Audio)]()  
+- 📝 [Leer el transcript completo (Documento)]()
+
+# Key Situations Identified from the Interview
 
 ---
 # Journey Map
