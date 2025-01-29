@@ -91,7 +91,7 @@ The final phase of the interview ensures a positive and collaborative ending. Th
 # Individual Interviews
 Each team member will conduct one interview using the structure above, ensuring that all questions are covered and adapting follow-up questions based on the interviewee's responses. Feedback from these interviews will be analyzed and presented in class for discussion.
 
-## Resumen y Transcript de la Entrevista Camila Luna
+## Entrevista Camila Luna
 
 Aquí puedes acceder al resumen de la entrevista y al transcript completo:
 
@@ -107,10 +107,10 @@ Aquí puedes acceder al resumen de la entrevista y al transcript completo:
 | Stress from unexpected delays.                       | Issues like traffic, tardy class dismissals, and uncertainty about parking availability cause stress.    | These delays reduce punctuality for classes and can negatively impact academic performance.                 | Students facing tight schedules. | A system that provides real-time parking availability could alleviate stress and improve time management.                                              |
 | Lack of existing solutions to simplify parking.      | Students rely solely on personal efforts to locate parking spaces without additional tools or assistance.| There are no systems in place to streamline or guide parking decisions.                                    | All student drivers.          | There is a need for a user-friendly app that maps parking availability in real time and includes essential filters such as price and security ratings. |
 
-## Resumen y Transcript de la Entrevista Juan Manuel Jáuregui
+## Entrevista Juan Manuel Jáuregui
 
 - 🎧 [Escuchar el resumen de la entrevista (Audio)]()  
-- 📝 [Leer el transcript completo (Documento)]()
+- 🎧 [Escuchar la entrevista completa (Audio)]()
 
 ## Key Situations Identified from the Interview
 
