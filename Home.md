@@ -13,7 +13,9 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 | Juan Manuel Jáuregui | j.jauregui@uniandes.edu.co | 201922481 | Kotlin | ![Juan Manuel](https://media.licdn.com/dms/image/v2/D5603AQGeHygEbW4dSg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1721152080386?e=1743638400&v=beta&t=NRratdNPXRQmqV1KNshusNH82KrugRHrQ96zJwO6zHU) |
 | Juana Morales | jm.moralesr1@uniandes.edu.co | 202021591 | Dart |![Imagen de WhatsApp 2025-01-27 a las 12 08 36_f6d556ec](https://github.com/user-attachments/assets/be70d559-6d5a-46b5-8a02-23ae22be3f22)|
 | Daniela Camacho | d.camachom@uniandes.edu.co | 202110974 | Dart | ![Imagen de WhatsApp 2025-01-15 a las 19 12 04_233a49e5](https://github.com/user-attachments/assets/a6ea4205-4ae2-44cc-b665-b669cedc52f4)|
-| Andrés Felipe Pérez | af.perezm1@uniandes.edu.co | 202215659 | Dart | |
+| Andrés Felipe Pérez | af.perezm1@uniandes.edu.co | 202215659 | Dart | 
+![image](https://github.com/user-attachments/assets/786cbdb2-1167-4e9a-a55d-4300773b7146)
+|
 
 ---
 
