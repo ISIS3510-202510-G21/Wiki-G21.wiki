@@ -94,7 +94,9 @@ The main segment of the interview focuses on gathering in-depth insights into th
 ---
 
 ### Problem 3: Food waste (Clients Perspective)
+
 Many businesses in Bogotá, such as restaurants, bakeries, and supermarkets, discard fresh food in perfect condition at the end of the day due to a lack of demand. This waste not only has an environmental impact but also economic and social consequences.
+
 **Purpose**: Understand people's perceptions of food waste in Bogotá, their shopping and consumption habits, and to identify barriers or motivations related to reducing fresh food waste. This will help us gain valuable insights to develop more effective solutions aligned with consumer needs.
 
 #### Interview Questions
