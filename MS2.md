@@ -169,6 +169,15 @@ Aquí puedes acceder al resumen de la entrevista y al transcript completo:
 
 ## Key Situations Identified from the Interview
 
+## Entrevista Juana Morales
+
+Here you can access the summary and the full interview:
+
+- 🎧 [Listen to the interview summary (Audio)]()  
+- 🎧 [Listen to the full interview (Audio)]()
+
+## Key Situations Identified from the Interview
+
 ---
 # Journey Map
 
