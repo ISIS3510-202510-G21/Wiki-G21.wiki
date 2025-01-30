@@ -174,7 +174,7 @@ Aquí puedes acceder al resumen de la entrevista y al transcript completo:
 Here you can access the summary and the full interview:
 
 - 🎧 [Listen to the interview summary (Audio)]()  
-- 🎧 [Listen to the full interview (Audio)]()
+- 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/jm_moralesr1_uniandes_edu_co/EQZWqT0qSCVLnWh2SGNp488B1ziDxHv8omTNQgv7ki_dXQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=qseP9A)
 
 ## Key Situations Identified from the Interview
 
