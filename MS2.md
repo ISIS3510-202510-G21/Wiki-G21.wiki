@@ -129,6 +129,7 @@ Many businesses in Bogotá, such as restaurants, bakeries, and supermarkets, dis
 14. **Question: Do you think there is enough information available on how to reduce food waste at home or in businesses?**
    - *Purpose*: To evaluate whether the interviewee believes there are adequate educational resources on food waste reduction.
 15. **Question: If you could change something about how unsold food is handled, what would you like to see happen?**
+
    - *Purpose*: To gather ideas and suggestions from the interviewee on potential initiatives or improvements in food waste management.
 ---
 
