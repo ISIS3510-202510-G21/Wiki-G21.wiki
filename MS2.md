@@ -100,37 +100,37 @@ Many businesses in Bogotá, such as restaurants, bakeries, and supermarkets, dis
 **Purpose**: Understand people's perceptions of food waste in Bogotá, their shopping and consumption habits, and to identify barriers or motivations related to reducing fresh food waste. This will help us gain valuable insights to develop more effective solutions aligned with consumer needs.
 
 #### Interview Questions
-1. **Question: Where do you usually buy your food? Do you have a favorite place?**
+1. **Where do you usually buy your food? Do you have a favorite place?**
    - *Purpose*: To understand the interviewee’s shopping habits and the factors that influence their decisions when choosing where to buy food.
-2. **Question: What factors do you consider when buying food? Price, quality, freshness, promotions?**
+2. **What factors do you consider when buying food? Price, quality, freshness, promotions?**
    - *Purpose*: To identify which elements are priorities for consumers when making purchasing decisions and how these factors might affect their willingness to buy food that would otherwise go to waste.
-3. **Question: Have you ever bought more food than you needed and ended up wasting some of it?**
+3. **Have you ever bought more food than you needed and ended up wasting some of it?**
    - *Purpose*: To evaluate whether the interviewee has experienced food waste in their daily life and their awareness of the problem.
-4. **Question: What do you think about food waste in Bogotá? Do you see it as a serious problem or is it not something you notice much?**
+4. **What do you think about food waste in Bogotá? Do you see it as a serious problem or is it not something you notice much?**
    - *Purpose*: To gain insight into the interviewee’s perspective on the magnitude of the problem and their level of concern.
-5. **Question: In the places where you shop, have you noticed a lot of food being wasted? How does that make you feel?**
+5. **In the places where you shop, have you noticed a lot of food being wasted? How does that make you feel?**
    - *Purpose*: To assess whether the interviewee has observed food waste in their surroundings and how they emotionally respond to it.
-6. **Question: Have you worked, or do you know someone who has worked in restaurants, supermarkets, or bakeries? Do you know what they do with food that is not sold by the end of the day?**
+6. **Have you worked, or do you know someone who has worked in restaurants, supermarkets, or bakeries? Do you know what they do with food that is not sold by the end of the day?**
    - *Purpose*: To explore the interviewee’s knowledge of food management practices in businesses and their perception of food waste disposal.
-7. **Question: When you have leftover food at home, what do you usually do with it? Does this happen often?**
+7. **When you have leftover food at home, what do you usually do with it? Does this happen often?**
    - *Purpose*: To analyze the interviewee’s actions regarding food waste at home and their level of awareness about its impact.
-8. **Question: Have you ever found ways to avoid food waste, such as sharing food, donating it, or repurposing it?**
+8. **Have you ever found ways to avoid food waste, such as sharing food, donating it, or repurposing it?**
    - *Purpose*: To explore strategies the interviewee already uses to reduce waste and their willingness to adopt new solutions.
-9. **Question: If you buy food and don’t eat it immediately, do you usually store it for later, or do you prefer to buy something fresh?**
+9. **If you buy food and don’t eat it immediately, do you usually store it for later, or do you prefer to buy something fresh?**
    - *Purpose*: To understand the interviewee’s attitude towards stored food and its impact on waste.
-10. **Question: When you buy food, do you pay attention to discounts or promotions?**
+10. **When you buy food, do you pay attention to discounts or promotions?**
    - *Purpose*: To determine whether discounts play a key role in purchasing decisions and their potential impact on reducing food waste.
-11. **Question: If a business offered fresh products at a discount near closing time, would you be interested in buying them? Why or why not?**
+11. **If a business offered fresh products at a discount near closing time, would you be interested in buying them? Why or why not?**
    - *Purpose*: To assess the interviewee’s openness to purchasing discounted fresh food based on remaining sales time.
-12. **Question: Do you think more people would be willing to buy discounted food if they knew it was fresh and in perfect condition?**
+12. **Do you think more people would be willing to buy discounted food if they knew it was fresh and in perfect condition?**
    - *Purpose*: To examine consumer trust and willingness to purchase discounted fresh food, as well as whether lack of information is a barrier.
-13. **Question: Do you think people in Bogotá are truly aware of the problem of food waste, or is it something that goes unnoticed?**
+13. **Do you think people in Bogotá are truly aware of the problem of food waste, or is it something that goes unnoticed?**
    - *Purpose*: To identify the level of social awareness regarding food waste and its impact on the community.
-14. **Question: Do you think there is enough information available on how to reduce food waste at home or in businesses?**
+14. **Do you think there is enough information available on how to reduce food waste at home or in businesses?**
    - *Purpose*: To evaluate whether the interviewee believes there are adequate educational resources on food waste reduction.
-15. **Question: If you could change something about how unsold food is handled, what would you like to see happen?**
-
+15. **If you could change something about how unsold food is handled, what would you like to see happen?**
    - *Purpose*: To gather ideas and suggestions from the interviewee on potential initiatives or improvements in food waste management.
+
 ---
 
 ## 3. Conclusion
