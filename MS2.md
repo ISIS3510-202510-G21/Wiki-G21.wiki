@@ -152,6 +152,38 @@ Many businesses in Bogotá, such as restaurants, bakeries, and supermarkets, dis
    - *Purpose*: To gather ideas and suggestions from the interviewee on potential initiatives or improvements in food waste management.
 
 ---
+### Problem 3: Food waste (Restaurants Perspective)
+
+**Purpose**:The main purpose of the interview is to understand the causes, current practices, and potential solutions related to food waste management within the restaurant. 
+
+1. **How common is it to have fresh food left unsold at the end of the day?**  
+   - *Purpose:* To gauge the frequency of food waste and determine which types of food are most affected.
+
+2. **What happens to the food that doesn’t get sold at the end of the day?**  
+   - *Purpose:* To understand the current practices for handling surplus food.
+
+3. **When are foods discarded and which ones can be reused?**  
+   - *Purpose:* To identify the criteria for reusing or discarding food based on its shelf life and condition.
+
+4. **Why do you think this food doesn’t sell?**  
+   - *Purpose:* To explore potential factors behind food surplus, such as demand fluctuations or menu preferences.
+
+5. **Do you have any strategies to reduce food waste?**  
+   - *Purpose:* To uncover existing measures for minimizing food waste within the restaurant.
+
+6. **Have you ever considered selling this food?**  
+   - *Purpose:* To determine whether the restaurant has explored alternative uses for unsold food, such as discounted sales.
+
+7. **Would you be willing to sell this food at a reduced price?**  
+   - *Purpose:* To assess the willingness to implement a strategy of selling surplus food before it expires.
+
+8. **Does this solution seem good for the restaurant? Do you think it could be beneficial?**  
+   - *Purpose:* To evaluate the perceived benefits of adopting a reduced-price sale strategy for surplus food.
+
+9. **What negative aspects do you see in this alternative for managing surplus food?**  
+   - *Purpose:* To identify possible challenges or obstacles in implementing a system for selling surplus food.
+
+---
 
 ### Problem 4: Skill Development 
 
