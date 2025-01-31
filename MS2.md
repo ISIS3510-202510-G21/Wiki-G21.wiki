@@ -221,8 +221,8 @@ Here you can access the summary and the full interview:
 
 Here you can access the summary and the full interview:
 
-- 🎧 [Listen to the interview summary (Audio)]()  
-- 🎧 [Listen to the full interview (Audio)]()
+- 🎧 [Listen to the interview summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/j_jauregui_uniandes_edu_co/EVa2_FNyEfxPr6F5xqBjeN8B9gcrBGR1Ux0XtARtx2pVXg?e=Hy83vO)  
+- 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/j_jauregui_uniandes_edu_co/Ef-oxWKRhbNDr2w4p1Au-2UBc1DOiUP8ZO-eUTDFDPtbmw?e=AwXLGf)
 
 ## Key Situations Identified from the Interview
 
