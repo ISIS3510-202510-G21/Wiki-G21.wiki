@@ -150,9 +150,10 @@ Many businesses in Bogotá, such as restaurants, bakeries, and supermarkets, dis
    - *Purpose*: To evaluate whether the interviewee believes there are adequate educational resources on food waste reduction.
 15. **If you could change something about how unsold food is handled, what would you like to see happen?**
    - *Purpose*: To gather ideas and suggestions from the interviewee on potential initiatives or improvements in food waste management.
+
 ---
----
-### Problem 5: Skill Development 
+
+### Problem 4: Skill Development 
 
 **Purpose**: Understand the experiences, perceptions, and needs of participants regarding access to and participation in extracurricular skill-development activities within their academic environment. This will help design a technological solution that meets their expectations and solves the identified problems.
 
