@@ -233,6 +233,22 @@ Here you can access the summary and the full interview:
 | Difficulties finding parking lots that have a fair benefit/cost relationship.                       | Students struggle to balance affordability with convenience, security, and availability.    | Many cheap lots are far away or unsafe, while closer ones are too expensive.                 | Budget-conscious students who prioritize value. | A solution should compare parking options based on price, location, and security, helping students make informed decisions.                                              |
 | Lack of solutions to make parking a lot easier for students.     | Students rely on trial and error to find parking, often circling for long periods.| No centralized system exists to streamline parking decisions and reservations.                                    | All student drivers.          | A user-friendly app with real-time availability, reservation options, and filtering (cost, security, distance) could significantly improve parking efficiency. |
 
+## Interview - Nicolás Rincón
+
+Here you can access the summary and the full interview:
+
+- 🎧 [Listen to the interview summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/j_jauregui_uniandes_edu_co/EVa2_FNyEfxPr6F5xqBjeN8B9gcrBGR1Ux0XtARtx2pVXg?e=Hy83vO)  
+- 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/n_rincon4_uniandes_edu_co/ET6jw_wJhYRNoVdUtLxeDUIBX2AfGMbC3S_l1pDzbOqOaw?e=CcOyxX)
+
+## Key Situations Identified from the Interview
+
+| **What?**                                            | **How?**                                                                                                  | **Why?**                                                                                                      | **Who?**                     | **Insight**                                                                                                                                           |
+|------------------------------------------------------|----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Concerns about security near parking lots due to leaving late at night.     | Students feel unsafe walking to their cars in dimly lit or isolated parking areas.               | Poor lighting, lack of surveillance, and distance from main buildings increase security risks.                | Students with night classes or late study sessions.           | A parking solution should highlight well-lit and secure parking areas, possibly integrating security alerts or escort services.                                                        |
+| Concerns about leaving keys in the parking lot for others to move the car around.| Some parking services require students to leave their keys for attendants or valets. | Fear of theft, damage, or misuse makes students hesitant to trust these services.                 | Students using valet or stack parking.  | A parking system that ensures transparency and accountability (e.g., digital tracking, secure key lockers) could increase trust.                                                     |
+| Difficulties finding parking lots that have a fair benefit/cost relationship.                       | Students struggle to balance affordability with convenience, security, and availability.    | Many cheap lots are far away or unsafe, while closer ones are too expensive.                 | Budget-conscious students who prioritize value. | A solution should compare parking options based on price, location, and security, helping students make informed decisions.                                              |
+| Lack of solutions to make parking a lot easier for students.     | Students rely on trial and error to find parking, often circling for long periods.| No centralized system exists to streamline parking decisions and reservations.                                    | All student drivers.          | A user-friendly app with real-time availability, reservation options, and filtering (cost, security, distance) could significantly improve parking efficiency. |
+
 ## Interview - Juana Morales
 
 Here you can access the summary and the full interview:
