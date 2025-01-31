@@ -3,6 +3,12 @@
 - [Selected Problems](#selected-problems)
 - [Interview Structure](#interview-structure)
 - [Individual Interviews](#individual-interviews)
+  - [Interview - Camila Luna](#interview---camila-luna)
+  - [Interview - Juan Manuel Jáuregui](#interview---juan-manuel-jauregui)
+  - [Interview - Nicolás Rincón](#interview---nicolas-rincon)
+  - [Interview - Juana Morales](#interview---juana-morales)
+  - [Interview - Andrés Pérez](#interview---andr%C3%A9s-p%C3%A9rez)
+  - [Interview - Daniela Camacho](#interview---daniela-camacho)
 - [Journey Maps](#journey-maps)
 - [Brainstorming Process](#brainstorming-process)
 
@@ -242,7 +248,7 @@ Here you can access the summary and the full interview:
 - 🎧 [Listen to the interview summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/m_lunav_uniandes_edu_co/EbcnNd8J64RFpKcOSvc0f9gBmTVYpqHCB9gmrPQBoOiOcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PwbTP0)  
 - 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:v:/g/personal/m_lunav_uniandes_edu_co/EfNeyBJ7_INAhVpPxhDWJt4B90INrpfh9YfpRHzS52A3JQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h70y8b)
 
-## Key Situations Identified from the Interview
+### Key Situations Identified from the Interview
 
 | **What?**                                            | **How?**                                                                                                  | **Why?**                                                                                                      | **Who?**                     | **Insight**                                                                                                                                           |
 |------------------------------------------------------|----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -258,7 +264,7 @@ Here you can access the summary and the full interview:
 - 🎧 [Listen to the interview summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/j_jauregui_uniandes_edu_co/EVa2_FNyEfxPr6F5xqBjeN8B9gcrBGR1Ux0XtARtx2pVXg?e=Hy83vO)  
 - 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/j_jauregui_uniandes_edu_co/Ef-oxWKRhbNDr2w4p1Au-2UBc1DOiUP8ZO-eUTDFDPtbmw?e=AwXLGf)
 
-## Key Situations Identified from the Interview
+### Key Situations Identified from the Interview
 
 | **What?**                                            | **How?**                                                                                                  | **Why?**                                                                                                      | **Who?**                     | **Insight**                                                                                                                                           |
 |------------------------------------------------------|----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -274,7 +280,7 @@ Here you can access the summary and the full interview:
 - 🎧 [Listen to the interview summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/j_jauregui_uniandes_edu_co/EVa2_FNyEfxPr6F5xqBjeN8B9gcrBGR1Ux0XtARtx2pVXg?e=Hy83vO)  
 - 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/n_rincon4_uniandes_edu_co/ET6jw_wJhYRNoVdUtLxeDUIBX2AfGMbC3S_l1pDzbOqOaw?e=CcOyxX)
 
-## Key Situations Identified from the Interview
+### Key Situations Identified from the Interview
 
 | **What?**                                            | **How?**                                                                                                  | **Why?**                                                                                                      | **Who?**                     | **Insight**                                                                                                                                           |
 |------------------------------------------------------|----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -290,7 +296,7 @@ Here you can access the summary and the full interview:
 - 🎧 [Listen to the interview summary (Audio)]()  
 - 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/jm_moralesr1_uniandes_edu_co/EQZWqT0qSCVLnWh2SGNp488B1ziDxHv8omTNQgv7ki_dXQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=qseP9A)
 
-## Key Situations Identified from the Interview
+### Key Situations Identified from the Interview
 
 | **What?**                                            | **How?**                                                                                                  | **Why?**                                                                                                      | **Who?**                     | **Insight**                                                                                                                                           |
 |------------------------------------------------------|----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -306,7 +312,7 @@ Here you can access the summary and the full interview:
 - 🎧 [Listen to the interview summary (Audio)]()  
 - 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:v:/g/personal/af_perezm1_uniandes_edu_co/ERZOUGeNxcFKhiOfj23bhB0BRxI1jsoBS0h83Can6EpymA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8k7Mj8)
 
-## Key Situations Identified from the Interview
+### Key Situations Identified from the Interview
 
 |                                                   What?                                                   |                                                                                          How?                                                                                          |                                                                                                                 Why?                                                                                                                |                                                                                                Who?                                                                                               |                                                               Insight                                                               |
 |:---------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------:|
@@ -322,7 +328,7 @@ Here you can access the transcript of the interview
 
 - 📄 [Trancript Food Waste Interview](https://uniandes-my.sharepoint.com/:b:/g/personal/d_camachom_uniandes_edu_co/EVazvPLsLHJAvJvqaXvtWYIBV4PFs_Ui9bbdDEV6fnVZ3g?e=0GHZZP)
 
-## Key Situations Identified from the Interview
+### Key Situations Identified from the Interview
 
 |                    What?                    |                                                            How?                                                            |                                                  Why?                                                 |               Who?              |                                                              Insight                                                              |
 |:-------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------:|:-------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------:|
