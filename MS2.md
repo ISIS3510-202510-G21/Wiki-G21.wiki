@@ -3,6 +3,8 @@
 - [Selected Problems](#selected-problems)
 - [Interview Structure](#interview-structure)
 - [Individual Interviews](#individual-interviews)
+- [Journey Maps](#journey-maps)
+- [Brainstorming Process](#brainstorming-process)
 
 ---
 
@@ -329,7 +331,7 @@ Here you can access the transcript of the interview
 | Lack of   strategy for selling surplus food | Currently, surplus food is not   sold or considered for resale.                                                            | Concerns about health risks and   ethics regarding selling surplus items prevent current efforts.     | Management and kitchen staff    | Educating staff and creating   processes for selling food before expiration could generate additional   revenue and reduce waste. |
 | Challenges   in maintaining food quality    | Foods like sauces and lettuce are   frozen to maintain their quality, but there are concerns about planning the   process. | Ensuring food remains fresh and   high-quality while managing storage logistics can be challenging.   | Staff in charge of food storage | A structured food storage plan   with proper labeling and monitoring can improve efficiency and reduce   spoilage.                |
 
-# Journey Map
+# Journey Maps
 
 This section provides an overview of the user journey based on the identified challenges and insights from the interviews. It serves as a foundation for ideating solutions.
 
@@ -340,3 +342,4 @@ This section provides an overview of the user journey based on the identified ch
 
 ---
 
+# Brainstorming Process
