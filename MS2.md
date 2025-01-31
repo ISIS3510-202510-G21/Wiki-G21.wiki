@@ -130,8 +130,42 @@ Many businesses in Bogotá, such as restaurants, bakeries, and supermarkets, dis
    - *Purpose*: To evaluate whether the interviewee believes there are adequate educational resources on food waste reduction.
 15. **If you could change something about how unsold food is handled, what would you like to see happen?**
    - *Purpose*: To gather ideas and suggestions from the interviewee on potential initiatives or improvements in food waste management.
-
 ---
+---
+### Problem 5: Skill Development 
+
+**Purpose**: Understand the experiences, perceptions, and needs of participants regarding access to and participation in extracurricular skill-development activities within their academic environment. This will help design a technological solution that meets their expectations and solves the identified problems.
+
+#### Interview Questions
+1. **Which university do you study at?**
+   - *Purpose*: To identify the student's institutional context to analyze whether experiences vary depending on the university.
+2. **What is your major, and what semester are you in?**
+   - *Purpose*: To relate the student's experience to their field of study and level of progress, as skill development needs may change over time.
+3. **Tell me a bit about your interests. Is there a skill you would like to improve or develop beyond what you learn in class?**
+   - *Purpose*: To understand which skills students consider important and whether they feel their current education is sufficient to develop them.
+4. **What kind of activities do you do outside the classroom to strengthen those skills?**
+   - *Purpose*: To explore whether students already participate in extracurricular activities and which ones they prefer for skill development.
+5. **Do you know of any spaces at your university where you can find activities such as workshops, competitions, or projects to develop practical skills?**
+   - *Purpose*: To identify whether students are aware of and use the spaces available at their university for skill development.
+6. **How do you find out about events, workshops, or academic projects that can help you improve your skills?**
+   - *Purpose*: To understand the communication channels students use to get information about learning opportunities.
+7. **Do you think it is easy to access this type of information, or do you sometimes find it difficult to discover these opportunities?**
+   - *Purpose*: To detect possible barriers in the dissemination and accessibility of information about extracurricular activities.
+8. **Have you ever wanted to participate in an activity or event but couldn’t? What happened?**
+   - *Purpose*: To identify the factors that prevent students from participating in skill-development activities.
+9. **What difficulties do you usually face when trying to access these opportunities?**
+   - *Purpose*: To gain deeper insights into common issues students face, such as lack of information, time constraints, or strict requirements.
+10. **Is there anything that discourages you or makes you hesitate before signing up for a workshop or competition?**
+   - *Purpose*: To explore whether personal or external factors reduce students' motivation to participate in activities.
+11. **How common is it for your classmates to participate in workshops, competitions, or projects outside the classroom? Do you think many students are interested, or is it something only a few do?**
+   - *Purpose*: To analyze the culture and level of interest in skill-development activities among students in their academic environment.
+12. **Do you feel that your university sufficiently encourages participation in skill-development activities? How do you think they could better motivate students?**
+   - *Purpose*: To evaluate the university’s role in promoting extracurricular activities and potential improvements in its incentive strategy.
+13. **How do you value the learning you gain from these activities compared to what you learn in class?**
+   - *Purpose*: To understand whether students perceive these activities as an important or secondary complement to their academic training.
+14. **Have you participated in activities where your achievements were recognized in some way (e.g., certificates, awards, or mentions)? Does this influence your motivation to participate?**
+   - *Purpose*: To explore the importance of formal recognition as an incentive for participating in extracurricular activities.
+
 
 ## 3. Conclusion
 The final phase of the interview ensures a positive and collaborative ending. This includes:
