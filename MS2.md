@@ -349,3 +349,7 @@ This section provides an overview of the user journey based on the identified ch
 ---
 
 # Brainstorming Process
+
+The brainstorming session focused on generating multiple ideas encouraging creativity and open discussion to explore potential solutions and innovations.
+
+## Los Andes Parking App
