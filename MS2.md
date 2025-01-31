@@ -201,7 +201,7 @@ The final phase of the interview ensures a positive and collaborative ending. Th
 # Individual Interviews
 Each team member will conduct one interview using the structure above, ensuring that all questions are covered and adapting follow-up questions based on the interviewee's responses. Feedback from these interviews will be analyzed and presented in class for discussion.
 
-## Entrevista Camila Luna
+## Interview - Camila Luna
 
 Here you can access the summary and the full interview:
 
@@ -217,7 +217,7 @@ Here you can access the summary and the full interview:
 | Stress from unexpected delays.                       | Issues like traffic, tardy class dismissals, and uncertainty about parking availability cause stress.    | These delays reduce punctuality for classes and can negatively impact academic performance.                 | Students facing tight schedules. | A system that provides real-time parking availability could alleviate stress and improve time management.                                              |
 | Lack of existing solutions to simplify parking.      | Students rely solely on personal efforts to locate parking spaces without additional tools or assistance.| There are no systems in place to streamline or guide parking decisions.                                    | All student drivers.          | There is a need for a user-friendly app that maps parking availability in real time and includes essential filters such as price and security ratings. |
 
-## Entrevista Juan Manuel Jáuregui
+## Interview - Juan Manuel Jáuregui
 
 Here you can access the summary and the full interview:
 
@@ -233,7 +233,7 @@ Here you can access the summary and the full interview:
 | Stress from unexpected delays.                       | Issues like traffic, tardy class dismissals, and uncertainty about parking availability cause stress.    | These delays reduce punctuality for classes and can negatively impact academic performance.                 | Students facing tight schedules. | A system that provides real-time parking availability could alleviate stress and improve time management.                                              |
 | Lack of existing solutions to simplify parking.      | Students rely solely on personal efforts to locate parking spaces without additional tools or assistance.| There are no systems in place to streamline or guide parking decisions.                                    | All student drivers.          | There is a need for a user-friendly app that maps parking availability in real time and includes essential filters such as price and security ratings. |
 
-## Entrevista Juana Morales
+## Interview - Juana Morales
 
 Here you can access the summary and the full interview:
 
@@ -249,10 +249,12 @@ Here you can access the summary and the full interview:
 | Households frequently waste fresh food like fruits, bread, and dairy products due to poor planning.                       | People buy more than they need, lack effective food storage strategies, and sometimes forget about food they have already purchased.    | Food is bought impulsively, stored improperly, or left unused until it spoils.                 | Consumers who lack knowledge on how to optimize food storage and supermarkets that could offer better packaging solutions. | Educational initiatives on shopping planning and food storage could help reduce household food waste.                                              |
 | Some people are willing to buy fresh products at a discount before closing time, but there is a lack of information and trust.      | Consumers value economic savings, but uncertainty about product quality and the lack of established discounting practices prevent them from taking advantage of these offers.                       | Customers hesitate to purchase discounted food due to concerns about freshness, and businesses do not actively promote such options.                                    | Customers interested in saving money but hesitant about food quality, and businesses that might offer discounts but do not communicate them effectively.          | For discount strategies to be effective, businesses need to communicate the freshness and quality of discounted products to build consumer trust. |
 
-## Entrevista Andrés Pérez
+## Interview - Andrés Pérez
 
-- 🎧 [Escuchar el resumen de la entrevista (Audio)]()  
-- 🎧 [Escuchar la entrevista completa (Audio)](https://uniandes-my.sharepoint.com/:v:/g/personal/af_perezm1_uniandes_edu_co/ERZOUGeNxcFKhiOfj23bhB0BRxI1jsoBS0h83Can6EpymA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8k7Mj8)
+Here you can access the summary and the full interview:
+
+- 🎧 [Listen to the interview summary (Audio)]()  
+- 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:v:/g/personal/af_perezm1_uniandes_edu_co/ERZOUGeNxcFKhiOfj23bhB0BRxI1jsoBS0h83Can6EpymA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8k7Mj8)
 
 ## Key Situations Identified from the Interview
 
