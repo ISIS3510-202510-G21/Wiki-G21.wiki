@@ -353,3 +353,7 @@ This section provides an overview of the user journey based on the identified ch
 The brainstorming session focused on generating multiple ideas encouraging creativity and open discussion to explore potential solutions and innovations.
 
 ## Los Andes Parking App
+
+![(Brainstorming Features Parking](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS2/Brainstorming-Features-Parking.png?raw=true)
+
+![Brainstorming General Ideas Parking](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS2/Brainstorming-GeneralIdeas-Parking.png?raw=true)
