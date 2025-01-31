@@ -375,3 +375,7 @@ The brainstorming session focused on generating multiple ideas encouraging creat
 ![(Brainstorming Features Parking](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS2/Brainstorming-Features-Parking.png?raw=true)
 
 ![Brainstorming General Ideas Parking](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS2/Brainstorming-GeneralIdeas-Parking.png?raw=true)
+
+# Skill Development
+
+In this case, we decided to go for the idea based on the skills development problem. This idea highlights the importance of having customized notifications that inform students about new events based on their selected interests. Also, it expands to allowing other students to check the attendants of each event in order to encourage participation. The brainstorming helped us to converge to this idea in order to make the prototype.
