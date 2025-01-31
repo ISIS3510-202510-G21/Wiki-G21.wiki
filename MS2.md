@@ -203,10 +203,10 @@ Each team member will conduct one interview using the structure above, ensuring 
 
 ## Entrevista Camila Luna
 
-Aquí puedes acceder al resumen de la entrevista y al transcript completo:
+Here you can access the summary and the full interview:
 
-- 🎧 [Escuchar el resumen de la entrevista (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/m_lunav_uniandes_edu_co/EbcnNd8J64RFpKcOSvc0f9gBmTVYpqHCB9gmrPQBoOiOcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PwbTP0)  
-- 🎧 [Escuchar entrevista completa](https://uniandes-my.sharepoint.com/:v:/g/personal/m_lunav_uniandes_edu_co/EfNeyBJ7_INAhVpPxhDWJt4B90INrpfh9YfpRHzS52A3JQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h70y8b)
+- 🎧 [Listen to the summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/m_lunav_uniandes_edu_co/EbcnNd8J64RFpKcOSvc0f9gBmTVYpqHCB9gmrPQBoOiOcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PwbTP0)  
+- 🎧 [Listen the whole interview](https://uniandes-my.sharepoint.com/:v:/g/personal/m_lunav_uniandes_edu_co/EfNeyBJ7_INAhVpPxhDWJt4B90INrpfh9YfpRHzS52A3JQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h70y8b)
 
 ## Key Situations Identified from the Interview
 
