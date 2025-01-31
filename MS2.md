@@ -192,5 +192,8 @@ This section provides an overview of the user journey based on the identified ch
 
 ## Los Andes Parking App Journey Map
 
+## Skill Development Journey Map
+![3](https://github.com/user-attachments/assets/5eb74818-9b04-4c22-85c7-f44c67ec37f5)
+
 ---
 
