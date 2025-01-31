@@ -205,8 +205,8 @@ Each team member will conduct one interview using the structure above, ensuring 
 
 Here you can access the summary and the full interview:
 
-- 🎧 [Listen to the summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/m_lunav_uniandes_edu_co/EbcnNd8J64RFpKcOSvc0f9gBmTVYpqHCB9gmrPQBoOiOcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PwbTP0)  
-- 🎧 [Listen the whole interview](https://uniandes-my.sharepoint.com/:v:/g/personal/m_lunav_uniandes_edu_co/EfNeyBJ7_INAhVpPxhDWJt4B90INrpfh9YfpRHzS52A3JQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h70y8b)
+- 🎧 [Listen to the interview summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/m_lunav_uniandes_edu_co/EbcnNd8J64RFpKcOSvc0f9gBmTVYpqHCB9gmrPQBoOiOcA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PwbTP0)  
+- 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:v:/g/personal/m_lunav_uniandes_edu_co/EfNeyBJ7_INAhVpPxhDWJt4B90INrpfh9YfpRHzS52A3JQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h70y8b)
 
 ## Key Situations Identified from the Interview
 
@@ -219,10 +219,19 @@ Here you can access the summary and the full interview:
 
 ## Entrevista Juan Manuel Jáuregui
 
-- 🎧 [Escuchar el resumen de la entrevista (Audio)]()  
-- 🎧 [Escuchar la entrevista completa (Audio)]()
+Here you can access the summary and the full interview:
+
+- 🎧 [Listen to the interview summary (Audio)]()  
+- 🎧 [Listen to the full interview (Audio)]()
 
 ## Key Situations Identified from the Interview
+
+| **What?**                                            | **How?**                                                                                                  | **Why?**                                                                                                      | **Who?**                     | **Insight**                                                                                                                                           |
+|------------------------------------------------------|----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Difficulty finding parking near the university.      | Students often arrive late and spend 20-30 minutes searching for available parking spaces.               | Parking availability decreases significantly after morning hours, causing delays and stress.                | Students with cars.           | A lack of reliable parking options leads to inefficient time management and increased anxiety.                                                        |
+| Challenges in finding a safe and affordable parking. | Students prioritize affordability and safety when selecting parking spaces.                              | Concerns about vehicle security and high costs make it challenging to find a suitable spot.                 | Students who value security.  | An ideal solution must highlight parking options with competitive prices and high trustworthiness.                                                     |
+| Stress from unexpected delays.                       | Issues like traffic, tardy class dismissals, and uncertainty about parking availability cause stress.    | These delays reduce punctuality for classes and can negatively impact academic performance.                 | Students facing tight schedules. | A system that provides real-time parking availability could alleviate stress and improve time management.                                              |
+| Lack of existing solutions to simplify parking.      | Students rely solely on personal efforts to locate parking spaces without additional tools or assistance.| There are no systems in place to streamline or guide parking decisions.                                    | All student drivers.          | There is a need for a user-friendly app that maps parking availability in real time and includes essential filters such as price and security ratings. |
 
 ## Entrevista Juana Morales
 
