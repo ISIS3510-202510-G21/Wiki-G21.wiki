@@ -28,6 +28,7 @@
    - [Skill Development Journey Map](#skill-development-journey-map)
 6. [Brainstorming Process](#brainstorming-process)
    - [Los Andes Parking App](#los-andes-parking-app)
+   - [Skill Development](#skill-development)
 
 ---
 
