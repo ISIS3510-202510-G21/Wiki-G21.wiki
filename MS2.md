@@ -1,16 +1,34 @@
 # Overview
-- [Participation in Padlet Activity](#participation-in-padlet-activity)
-- [Selected Problems](#selected-problems)
-- [Interview Structure](#interview-structure)
-- [Individual Interviews](#individual-interviews)
-  - [Interview - Camila Luna](#interview---camila-luna)
-  - [Interview - Juan Manuel Jáuregui](#interview---juan-manuel-jauregui)
-  - [Interview - Nicolás Rincón](#interview---nicolas-rincon)
-  - [Interview - Juana Morales](#interview---juana-morales)
-  - [Interview - Andrés Pérez](#interview---andr%C3%A9s-p%C3%A9rez)
-  - [Interview - Daniela Camacho](#interview---daniela-camacho)
-- [Journey Maps](#journey-maps)
-- [Brainstorming Process](#brainstorming-process)
+1. [Participation in Padlet Activity](#participation-in-padlet-activity)
+2. [Selected Problems](#selected-problems)
+3. [Interview Structure](#interview-structure)
+   - [Introduction](#introduction)
+   - [Core Interview Questions](#core-interview-questions)
+      - [Problem 1: Gastronomic Offer Close to College](#problem-1-gastronomic-offer-close-to-college)
+      - [Problem 2: Finding an Available Parking Lot Close to](#problem-2-finding-an-available-parking-lot-close-to)
+      - [Problem 3: Food waste (Clients Perspective)](#problem-3-food-waste-clients-perspective)
+      - [Problem 3: Food waste (Restaurants Perspective)](#problem-3-food-waste-restaurants-perspective)
+      - [Problem 4: Skill Development](#problem-4-skill-development)
+   - [Conclusion](#conclusion)
+4. [Individual Interviews](#individual-interviews)
+   - [Interview - Camila Luna](#interview---camila-luna)
+     - [Key Situations Identified from the Interview](#key-situations-identified-from-the-interview)
+   - [Interview - Juan Manuel Jáuregui](#interview---juan-manuel-jáuregui)
+     - [Key Situations Identified from the Interview](#key-situations-identified-from-the-interview-1)
+   - [Interview - Nicolás Rincón](#interview---nicolás-rincón)
+     - [Key Situations Identified from the Interview](#key-situations-identified-from-the-interview-2)
+   - [Interview - Juana Morales](#interview---juana-morales)
+     - [Key Situations Identified from the Interview](#key-situations-identified-from-the-interview-3)
+   - [Interview - Andrés Pérez](#interview---andrés-pérez)
+     - [Key Situations Identified from the Interview](#key-situations-identified-from-the-interview-4)
+   - [Interview - Daniela Camacho](#interview---daniela-camacho)
+     - [Key Situations Identified from the Interview](#key-situations-identified-from-the-interview-5)
+5. [Journey Maps](#journey-maps)
+   - [Los Andes Parking App Journey](#los-andes-parking-app-journey)
+   - [Skill Development Journey Map](#skill-development-journey-map)
+6. [Brainstorming Process](#brainstorming-process)
+   - [Los Andes Parking App](#-los-andes-parking-app)
+
 
 ---
 
@@ -44,7 +62,7 @@ Based on the distribution, the subgroups designed the interview structure and co
 
 # Interview Structure
 
-## 1. Introduction
+## Introduction
 The interview begins by setting the stage and providing a clear context for the conversation. During this phase, we aim to:
 
 - **Introduce ourselves** and briefly explain our project and objectives.
@@ -53,7 +71,7 @@ The interview begins by setting the stage and providing a clear context for the 
 
 ---
 
-## 2. Core Interview Questions
+## Core Interview Questions
 The main segment of the interview focuses on gathering in-depth insights into the interviewee's experience. Below are the questions for each problem, along with the specific purpose of each question.
 
 ### Problem 1: Gastronomic Offer Close to College
@@ -228,7 +246,7 @@ Many businesses in Bogotá, such as restaurants, bakeries, and supermarkets, dis
    - *Purpose*: To explore the importance of formal recognition as an incentive for participating in extracurricular activities.
 
 
-## 3. Conclusion
+## Conclusion
 The final phase of the interview ensures a positive and collaborative ending. This includes:
 
 - **Thanking the interviewee** for their time, insights, and willingness to participate.
