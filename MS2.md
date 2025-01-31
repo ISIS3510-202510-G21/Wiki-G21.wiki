@@ -318,7 +318,7 @@ Here you can access the summary and the full interview:
 
 Here you can access the transcript of the interview
 
--  [Trancript Food Waste Interview](https://uniandes-my.sharepoint.com/:b:/g/personal/d_camachom_uniandes_edu_co/EVazvPLsLHJAvJvqaXvtWYIBV4PFs_Ui9bbdDEV6fnVZ3g?e=0GHZZP)
+- 📄 [Trancript Food Waste Interview](https://uniandes-my.sharepoint.com/:b:/g/personal/d_camachom_uniandes_edu_co/EVazvPLsLHJAvJvqaXvtWYIBV4PFs_Ui9bbdDEV6fnVZ3g?e=0GHZZP)
 
 ## Key Situations Identified from the Interview
 
