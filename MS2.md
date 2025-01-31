@@ -81,35 +81,35 @@ The main segment of the interview focuses on gathering in-depth insights into th
 - **Purpose**: Explore the difficulties faced by individuals when trying to find parking near campus and their ideal parking solutions.
 
 1. *How often do you struggle to find parking near campus, and during what times?*  
-   - Purpose: To quantify the frequency and timing of parking challenges.  
+   - *Purpose*: To quantify the frequency and timing of parking challenges.  
 2. *What specific challenges do you face when looking for parking?*  
-   - Purpose: To identify the main obstacles, such as limited spaces or unclear signage. 
+   - *Purpose*: To identify the main obstacles, such as limited spaces or unclear signage. 
 3. *What is your experience with parking availability throughout the day? Are there specific times when it’s nearly impossible to find a spot?*  
-   - Purpose: To collect data on peak congestion times and demand for parking.  
+   - *Purpose*: To collect data on peak congestion times and demand for parking.  
 4. *What do you usually do when you arrive at campus and can’t find parking? How does this impact your schedule?*  
-   - Purpose: To evaluate common responses to parking shortages and their consequences.  
+   - *Purpose*: To evaluate common responses to parking shortages and their consequences.  
 5. *Have you ever changed your routine (e.g., arriving earlier, using alternative transportation) to deal with parking issues? If so, how did that work out?*  
-   - Purpose: To explore behavioral changes due to parking difficulties and their effectiveness.  
+   - *Purpose*: To explore behavioral changes due to parking difficulties and their effectiveness.  
 6. *Do you think the current parking system on campus is fair and efficient? Why or why not?*  
-   - Purpose: To assess perceptions of parking management and policies.  
+   - *Purpose*: To assess perceptions of parking management and policies.  
 7. *Can you describe any issues you’ve had with leaving your keys in parking lots?*  
-   - Purpose: To explore concerns around security, convenience, or personal habits.  
+   - *Purpose*: To explore concerns around security, convenience, or personal habits.  
 8. *How do you feel about parking lots that require you to leave your keys? What do you think could improve this experience?*  
-   - Purpose: To understand opinions on key-handling policies and potential alternatives.  
+   - *Purpose*: To understand opinions on key-handling policies and potential alternatives.  
 9. *Have weather conditions ever made parking more difficult for you? Can you share an experience where this was a problem?*  
-   - Purpose: To examine the impact of weather on parking convenience and comfort.  
+   - *Purpose*: To examine the impact of weather on parking convenience and comfort.  
 10. *How do you handle parking when it’s raining? What would make the experience better?*  
-   - Purpose: To assess current strategies and explore ideas for covered or weather-protected parking solutions.
+   - *Purpose*: To assess current strategies and explore ideas for covered or weather-protected parking solutions.
 11. *Have you ever felt unsafe while parking or walking to and from your car? Can you describe any concerns you have about security in parking areas?*  
-   - Purpose: To explore issues related to safety, such as poor lighting, lack of surveillance, or risky locations.  
+   - *Purpose*: To explore issues related to safety, such as poor lighting, lack of surveillance, or risky locations.  
 12. *What impact does the lack of parking have on your schedule or stress levels?*  
-   - Purpose: To understand the broader implications of the problem on the interviewee’s daily life. 
+   - *Purpose*: To understand the broader implications of the problem on the interviewee’s daily life. 
 13. *Have you tried any solutions or strategies to make parking easier? Were they effective?*  
-   - Purpose: To assess the effectiveness of existing strategies and gather insights on potential improvements.  
+   - *Purpose*: To assess the effectiveness of existing strategies and gather insights on potential improvements.  
 14. *What would an ideal parking system or solution look like for you?*  
-   - Purpose: To gather detailed preferences and ideas for an optimal solution.  
+   - *Purpose*: To gather detailed preferences and ideas for an optimal solution.  
 15. *Do you think technology (such as mobile apps, sensors, or smart parking systems) could help solve parking problems? What kind of features would be most useful to you?*  
-   - Purpose: To explore openness to technological solutions and identify which innovations could improve the parking experience.  
+   - *Purpose*: To explore openness to technological solutions and identify which innovations could improve the parking experience.  
 
 ---
 
