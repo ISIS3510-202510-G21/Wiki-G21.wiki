@@ -267,7 +267,7 @@ Here you can access the summary and the full interview:
 ---
 # Journey Map
 
-This section provides an overview of the user journey based on the identified challenges and insights from the interview. It serves as a foundation for ideating solutions.
+This section provides an overview of the user journey based on the identified challenges and insights from the interviews. It serves as a foundation for ideating solutions.
 
 ## Los Andes Parking App Journey Map
 
