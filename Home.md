@@ -1,6 +1,6 @@
 Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes University, Bogotá.
 
-|   ![Universidad](https://www.uniandinos.org.co/wp-content/uploads/2022/11/IMG_4738-scaled.jpg)   |
+|   ![Banner](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/isis3510-banner.jpeg)   |
 | --- |
 
 ---
