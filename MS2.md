@@ -392,4 +392,4 @@ To derive the selected solution, we first identified the core problem by conduct
 
 Based on our discussion regarding the brainstorming on both ideas, as a team we decided to focus on the most voted ones. As a result, we focused our prototype on the Skills Development problem. The following video summarizes the process followed towards said prototype:
 
-![Prototype video - GrowHub](https://youtu.be/oF2l7FubBr8) 
+![Prototype video - GrowHub](https://youtu.be/oF2l7FubBr8)
