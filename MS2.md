@@ -24,11 +24,12 @@
    - [Interview - Daniela Camacho](#interview---daniela-camacho)
      - [Key Situations Identified from the Interview](#key-situations-identified-from-the-interview-5)
 5. [Journey Maps](#journey-maps)
-   - [Los Andes Parking App Journey](#los-andes-parking-app-journey)
+   - [Los Andes Parking Journey Map](#los-andes-parking-journey-map)
    - [Skill Development Journey Map](#skill-development-journey-map)
 6. [Brainstorming Process](#brainstorming-process)
    - [Los Andes Parking App](#los-andes-parking-app)
    - [Skill Development](#skill-development)
+7. [Prototyping Video](#prototyping-video)
 
 ---
 
@@ -359,10 +360,11 @@ Here you can access the transcript of the interview
 
 This section provides an overview of the user journey based on the identified challenges and insights from the interviews. It serves as a foundation for ideating solutions.
 
-## Los Andes Parking App Journey Map
+## Los Andes Parking Journey Map
+![Parking Journey Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS2/Journey%20Map%20-%20Parking.png)
 
 ## Skill Development Journey Map
-![3](https://github.com/user-attachments/assets/5eb74818-9b04-4c22-85c7-f44c67ec37f5)
+![Skill Journey Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS2/Journey%20Map%20-%20Skill%20Development.png)
 
 ---
 
@@ -385,3 +387,9 @@ The brainstorming session focused on generating multiple ideas encouraging creat
 In this case, we decided to go for the idea based on the skills development problem. This idea highlights the importance of having customized notifications that inform students about new events based on their selected interests. Also, it expands to allowing other students to check the attendants of each event in order to encourage participation. The brainstorming helped us to converge to this idea in order to make the prototype.
 
 To derive the selected solution, we first identified the core problem by conducting interviews to understand students challenges in accessing extracurricular skill-development opportunities. Key situations included a lack of awareness, difficulty in finding relevant events, and low participation rates due to limited engagement. We then brainstormed potential solutions and categorized them into: rational choices, ideas most likely to delight, highly desirable for our team yet realistic solutions, and long-shot ideas. Through evaluation, we prioritized solutions that would have the most immediate and meaningful impact. A group discussion validated the idea by ensuring it aligned with students interests while remaining feasible. Finally, we decided to move forward with prototyping a system that provides information about events or workshops, registered attendees and also provides personalized event alerts.
+
+# Prototyping Video
+
+Based on our discussion regarding the brainstorming on both ideas, as a team we decided to focus on the most voted ones. As a result, we focused our prototype on the Skills Development problem. The following video summarizes the process followed towards said prototype:
+
+![Prototype video](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/MS2/) 
