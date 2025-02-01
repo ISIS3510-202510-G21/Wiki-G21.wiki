@@ -5,7 +5,7 @@
    - [Introduction](#introduction)
    - [Core Interview Questions](#core-interview-questions)
       - [Problem 1: Gastronomic Offer Close to College](#problem-1-gastronomic-offer-close-to-college)
-      - [Problem 2: Finding an Available Parking Lot Close to](#problem-2-finding-an-available-parking-lot-close-to)
+      - [Problem 2: Finding an Available Parking Lot Close to College](#problem-2-finding-an-available-parking-lot-close-to-college)
       - [Problem 3: Food waste (Clients Perspective)](#problem-3-food-waste-clients-perspective)
       - [Problem 3: Food waste (Restaurants Perspective)](#problem-3-food-waste-restaurants-perspective)
       - [Problem 4: Skill Development](#problem-4-skill-development)
