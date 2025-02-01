@@ -295,8 +295,8 @@ Here you can access the summary and the full interview:
 
 Here you can access the summary and the full interview:
 
-- 🎧 [Listen to the interview summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/j_jauregui_uniandes_edu_co/EVa2_FNyEfxPr6F5xqBjeN8B9gcrBGR1Ux0XtARtx2pVXg?e=Hy83vO)  
-- 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/n_rincon4_uniandes_edu_co/ET6jw_wJhYRNoVdUtLxeDUIBX2AfGMbC3S_l1pDzbOqOaw?e=CcOyxX)
+- 🎧 [Listen to the interview summary (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/n_rincon4_uniandes_edu_co/EbOxjuy_HodFmAN0h1vT05EB0SmI86UiThwvlZ4jo9Hi2Q?e=yOP2ex)  
+- 🎧 [Listen to the full interview (Audio)](https://uniandes-my.sharepoint.com/:u:/g/personal/n_rincon4_uniandes_edu_co/ET6jw_wJhYRNoVdUtLxeDUIBX2AfGMbC3S_l1pDzbOqOaw?e=SpoTmU)
 
 ### Key Situations Identified from the Interview
 
