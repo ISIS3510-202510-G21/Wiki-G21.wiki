@@ -1,5 +1,3 @@
-# MS3: Skill Development in Academic Environments
-
 ## Problem Description
 
 ### Overview
@@ -55,7 +53,8 @@ To generate ideas, we conducted a structured brainstorming session focusing on i
 ## Evidence of Brainstorming
 We documented our brainstorming session with visual representations, including a digital board mapping out our ideas. Below is an image capturing our thought process and feature categorization:
 
-![Brainstorming Process](https://uniandes-my.sharepoint.com/:i:/g/personal/m_lunav_uniandes_edu_co/EQIVm9qhVDhKiZsa0DQIk7MBfL4-FtGKmOnlk70dtOGBZA?e=Sh55IN)
+![Brainstorming Process][(https://uniandes-my.sharepoint.com/:i:/g/personal/m_lunav_uniandes_edu_co/EQIVm9qhVDhKiZsa0DQIk7MBfL4-FtGKmOnlk70dtOGBZA?e=Sh55IN](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/WhatsApp%20Image%202025-02-03%20at%209.34.01%20AM.jpeg?raw=true))
+
 Alternatively, you can access the brainstorming board directly [here](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738329330804/8414c09746b5bc7d20c2e43c41b837e9dfa81d81?sender=ue6957ed0a6af324f41564269).
 
 ## Conclusion
