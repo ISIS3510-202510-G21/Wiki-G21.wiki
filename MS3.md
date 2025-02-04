@@ -103,6 +103,7 @@ To make the final decision, we assessed the **realistic implementation feasibili
 
 On the other hand, the **Smart Extracurricular Engagement Hub** required a broader infrastructure to effectively manage event tracking and institutional recognition, making it less feasible within our timeline.
 
+# Smart Features
 ![Smart Features](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/WhatsApp%20Image%202025-02-03%20at%209.34.01%20AM.jpeg)
 
 ## Conclusion  
