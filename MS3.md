@@ -116,6 +116,11 @@ By applying the **Convergence Step**, we structured our ideas into a prioritized
 To ensure that our **Student Networking & Collaboration App** effectively addresses students' needs, we created an **Empathy Map** based on real student experiences. This framework helps us understand **what users think, see, feel, and do** in relation to extracurricular activities and networking.
 
 ### **Empathy Map - Juan, 19 years old, Bachelor’s Student - Camila Luna**
+### **Empathy Map - Sofia, 18 years old, Systems Engineering Student - Andrés Pérez**
+
+* [Empathy Map - Sofía Martínez](https://app.mural.co/t/movilesfelipe1556/m/movilesfelipe1556/1738683175899/c09dfe51593785915cd8e25d185ad7c797d2dd0c?sender=u4d96dca2a52dc89f15f85865)
+![Empathy map - Sofía Martínez_2025-02-04_18-22-22](https://github.com/user-attachments/assets/9c3bbe13-931d-444e-97e6-6d6dd0a971aa)
+
 
 
 
