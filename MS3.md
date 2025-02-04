@@ -95,12 +95,13 @@ After this process, the **Top 2 Most Interesting Implementations** were identifi
 2. **Student Networking & Collaboration App** – A tool focused on peer-to-peer networking, team formation, and skill-sharing.
 
 ## Final Decision
-To make the final decision, we assessed the **realistic implementation feasibility** within the course timeline and project scope. After careful discussion, we decided to proceed with the **Smart Extracurricular Engagement Hub** because:
-- It could be **implemented within the course limits** while still incorporating advanced features.
-- It offers **a unique value proposition** by combining smart recommendations, gamification, and event tracking.
-- It has clear differentiation from existing university platforms, making it a strong and **innovative** solution.
+To make the final decision, we assessed the **realistic implementation feasibility** within the course timeline and project scope. After careful discussion, we decided to proceed with the **Student Networking & Collaboration App** because:
+- It provides **a strong peer-driven approach**, allowing students to connect with others who share similar interests and career goals.
+- It facilitates **real-time collaboration and skill-sharing**, making it highly engaging and valuable for students.
+- It has **clear differentiation** from existing university platforms by focusing on interactive connections rather than just event listings.
+- It can be implemented within the course limits while still incorporating smart networking features, such as **AI-based recommendations** and **integrations with LinkedIn or university platforms**.
 
-On the other hand, the **Student Networking & Collaboration App** required a more complex infrastructure to deliver the interactive features we envisioned, making it less feasible within our timeline.
+On the other hand, the **Smart Extracurricular Engagement Hub** required a broader infrastructure to effectively manage event tracking and institutional recognition, making it less feasible within our timeline.
 
 ![Smart Features](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/WhatsApp%20Image%202025-02-03%20at%209.34.01%20AM.jpeg)
 
