@@ -119,7 +119,7 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 ### **Empathy Map - Sofia, 18 years old, Systems Engineering Student - Andrés Pérez**
 
 * [Empathy Map - Sofía Martínez](https://app.mural.co/t/movilesfelipe1556/m/movilesfelipe1556/1738683175899/c09dfe51593785915cd8e25d185ad7c797d2dd0c?sender=u4d96dca2a52dc89f15f85865)
-![Empathy map - Sofía Martínez_2025-02-04_18-22-22](https://github.com/user-attachments/assets/9c3bbe13-931d-444e-97e6-6d6dd0a971aa)
+![Empathy map - Sofía Martínez_2025-02-04_18-25-45](https://github.com/user-attachments/assets/9e9cd7bd-6370-43a8-8e47-a4ff2e1b0c19)
 
 ### **Empathy Map - Santiago, 19 years old, Social Sciences Student - Juana Morales**
 
