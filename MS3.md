@@ -108,3 +108,13 @@ On the other hand, the **Smart Extracurricular Engagement Hub** required a broad
 
 ## Conclusion  
 By applying the **Convergence Step**, we structured our ideas into a prioritized framework, balancing feasibility, innovation, and user appeal. This approach helped us refine our **Smart Skill Development App**, ensuring that it effectively addresses students' needs while being practical to implement.
+
+# Empathy Map & Persona
+
+## Empathy Map: Understanding Our User
+
+To ensure that our **Student Networking & Collaboration App** effectively addresses students' needs, we created an **Empathy Map** based on real student experiences. This framework helps us understand **what users think, see, feel, and do** in relation to extracurricular activities and networking.
+
+### **Empathy Map - Juan, 19 years old, Bachelor’s Student**
+
+## Personas
