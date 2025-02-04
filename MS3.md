@@ -117,4 +117,6 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 
 ### **Empathy Map - Juan, 19 years old, Bachelor’s Student - Camila Luna**
 
+
+
 ## Personas
