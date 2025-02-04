@@ -74,6 +74,34 @@ These ideas were practical and feasible, making them the easiest to implement wi
 - **Networking and Peer Recommendations** – Using LinkedIn or internal university networks to suggest relevant events based on peer participation.  
 - **Offline & Asynchronous Mode** – Allowing users to interact with the platform based on their availability and connectivity.  
 
+# Final Decision Process: Selecting the Best Idea
+
+## Introduction
+After expanding the potential features of each idea, the team held a face-to-face meeting during one class activity with the goal of defining the final idea for the **Skill Development App**. We once again applied the **Convergence Method** explained in the course. To refine our selection, we used the following complementary strategy:
+
+Since having a **Context-Aware System (CAS)** and clear **Smart Features** was key for our app concept, we focused on identifying which ideas could effectively incorporate these elements.
+
+## Evaluation and Elimination Process
+After analyzing all proposed ideas, we determined that some were **too simple or lacked enough innovative potential** to develop a high-quality project. For example:
+
+- The **Basic Event Listing System** idea was discarded as it didn’t provide significant differentiation from existing solutions.
+- The **Standalone Shared Calendar** idea was eliminated due to its simplicity and limited scope for implementing smart and adaptive features.
+
+## Selecting the Final Two Ideas
+With three strong ideas remaining, we used a **classroom whiteboard** to explicitly list the **CAS and Smart Features** for each concept. We then sought validation from **Professor Mario**, who provided insights on which ideas had the strongest potential.  
+
+After this process, the **Top 2 Most Interesting Implementations** were identified:  
+1. **Smart Extracurricular Engagement Hub** – A centralized, AI-driven platform to help students find and track extracurricular activities.
+2. **Student Networking & Collaboration App** – A tool focused on peer-to-peer networking, team formation, and skill-sharing.
+
+## Final Decision
+To make the final decision, we assessed the **realistic implementation feasibility** within the course timeline and project scope. After careful discussion, we decided to proceed with the **Smart Extracurricular Engagement Hub** because:
+- It could be **implemented within the course limits** while still incorporating advanced features.
+- It offers **a unique value proposition** by combining smart recommendations, gamification, and event tracking.
+- It has clear differentiation from existing university platforms, making it a strong and **innovative** solution.
+
+On the other hand, the **Student Networking & Collaboration App** required a more complex infrastructure to deliver the interactive features we envisioned, making it less feasible within our timeline.
+
 ![Smart Features](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/WhatsApp%20Image%202025-02-03%20at%209.34.01%20AM.jpeg)
 
 ## Conclusion  
