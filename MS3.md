@@ -32,7 +32,7 @@ To explore various possibilities, we initially proposed a large set of diverse i
 ## Evidence of Brainstorming
 We documented our brainstorming session with visual representations, including a digital board mapping out our ideas. Below is an image capturing our thought process and feature categorization:
 
-![Brainstorming Process](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/WhatsApp%20Image%202025-02-03%20at%209.34.01%20AM.jpeg)
+![Brainstorming Process](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/WhatsApp%20Image%202025-02-04%20at%2010.22.33%20AM.jpeg)
 
 Alternatively, you can access the brainstorming board directly [here](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738329330804/8414c09746b5bc7d20c2e43c41b837e9dfa81d81?sender=ue6957ed0a6af324f41564269).
 
@@ -73,6 +73,8 @@ These ideas were practical and feasible, making them the easiest to implement wi
 - **Calendar Sync for Scheduling Optimization** – Integrating with Google/Outlook Calendar to prevent conflicts with class schedules.  
 - **Networking and Peer Recommendations** – Using LinkedIn or internal university networks to suggest relevant events based on peer participation.  
 - **Offline & Asynchronous Mode** – Allowing users to interact with the platform based on their availability and connectivity.  
+
+![Smart Features](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/WhatsApp%20Image%202025-02-03%20at%209.34.01%20AM.jpeg)
 
 ## Conclusion  
 By applying the **Convergence Step**, we structured our ideas into a prioritized framework, balancing feasibility, innovation, and user appeal. This approach helped us refine our **Smart Skill Development App**, ensuring that it effectively addresses students' needs while being practical to implement.
