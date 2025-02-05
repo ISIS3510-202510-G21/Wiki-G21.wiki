@@ -125,7 +125,7 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 ### **Empathy Map - Juan Esteban, 23 years old, Law Student - Juan Manuel Jáuregui**
 
 * [Empathy Map - Juan Esteban Castañeda](https://app.mural.co/t/construcciondeaplicacionesmo4271/m/construcciondeaplicacionesmo4271/1738684010005/7a3e3c3e4fef962a4980cee0f0ad9f726d8eefae?sender=ub924ae2588e9268c16221440)
-![Juan Manuel Jauregui Empathy Map]()
+![Juan Manuel Jauregui Empathy Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20Map%20-%20JMJ%20v1.png)
 
 ### **Empathy Map - Sofia, 18 years old, Systems Engineering Student - Andrés Pérez**
 
