@@ -137,6 +137,11 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 * [Empathy Map - Santiago Gómez](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738616024066/510db8344ce0d4b4647d9513f280723786205ae9?sender=ue8070dbcdfd79ce123184758)
 ![Juana Morales - Empathy Map_2025-02-04_18-20-34](https://github.com/user-attachments/assets/11154741-fe42-4a1b-ad87-057bb1adc617)
 
+### **Empathy Map - Isabella, 20 years old, Environmental Engineering student - Daniela Camacho**
+* [Empathy Map - Isabella Cabrales](https://app.mural.co/t/workspace84408/m/workspace84408/1738707406089/fede3073f4fe036201f3cf16330ff561f9f53f69?sender=u6fe02a801fd89f1c077e7614)
+![Empathy map Template_2025-02-05_19-43-29](https://github.com/user-attachments/assets/24b60ede-55bc-4477-a86f-ff5fe90d4536)
+
+
 ## Conclusion  
 
 These empathy maps helped us to understand the different types of users who might engage with our platform. As a group, we identified four possible personas:  
