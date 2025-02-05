@@ -148,4 +148,19 @@ These empathy maps helped us to understand the different types of users who migh
 
 These insights helped us define key user needs, motivations, goals and pain points in order to shape our personas.
 
-## Personas
+## Personas: Types of users
+
+### **Persona**  
+
+As a team, we identified four key personas that represent different types of users who would engage with our platform. Understanding these personas is essential for developing a solution that effectively meets their needs, expectations, and motivations. By analyzing their goals, pain points, and behaviors, we can design a platform that provides valuable and engaging experiences while ensuring accessibility and sustainability. These personas serve as a foundation for decision-making, helping us adjust features, content, and user interactions to create a well-rounded and impactful solution.
+
+### **Persona - Users who want to participate in activities without paying**
+
+### **Persona - Users who are willing to pay for activities**
+
+* [Persona Map - Users who are willing to pay for activities](https://app.mural.co/t/construcciondeaplicacionesmo4271/m/construcciondeaplicacionesmo4271/1738769847113/5c4743ddfc9e93c53420566c483c90d5bbca1c9a?sender=ub924ae2588e9268c16221440)
+![Persona - Users who are willing to pay for activities](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20-%20Users%20who%20are%20willing%20to%20pay%20for%20activities.png)
+
+### **Persona - Users who voluntarily offer free activites**
+
+### **Persona - Users or organizations that charge for activities**
