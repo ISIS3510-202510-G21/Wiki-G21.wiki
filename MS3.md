@@ -137,4 +137,13 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 * [Empathy Map - Santiago Gómez](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738616024066/510db8344ce0d4b4647d9513f280723786205ae9?sender=ue8070dbcdfd79ce123184758)
 ![Juana Morales - Empathy Map_2025-02-04_18-20-34](https://github.com/user-attachments/assets/11154741-fe42-4a1b-ad87-057bb1adc617)
 
+These empathy maps helped us to understand the different types of users who might engage with our platform. As a group, we identified four possible personas:  
+
+1. **Users who want to participate in activities without paying** – They seek opportunities to learn and engage without financial barriers.  
+2. **Users who are willing to pay for activities** – They value structured learning experiences and are open to investing in their personal and professional growth.  
+3. **Users who voluntarily offer free activities** – They are motivated by knowledge-sharing and community building.  
+4. **Users or organizations that charge for activities** – They provide structured workshops or events as a service or business opportunity.  
+
+These insights helped us define key user needs, motivations, goals and pain points shaping our persona maps.
+
 ## Personas
