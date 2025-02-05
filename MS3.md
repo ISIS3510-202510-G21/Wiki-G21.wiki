@@ -150,8 +150,6 @@ These insights helped us define key user needs, motivations, goals and pain poin
 
 ## Personas: Types of users
 
-### **Persona**  
-
 As a team, we identified four key personas that represent different types of users who would engage with our platform. Understanding these personas is essential for developing a solution that effectively meets their needs, expectations, and motivations. By analyzing their goals, pain points, and behaviors, we can design a platform that provides valuable and engaging experiences while ensuring accessibility and sustainability. These personas serve as a foundation for decision-making, helping us adjust features, content, and user interactions to create a well-rounded and impactful solution.
 
 ### **Persona - Users who want to participate in activities without paying**
