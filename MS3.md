@@ -146,6 +146,6 @@ These empathy maps helped us to understand the different types of users who migh
 3. **Users who voluntarily offer free activities** – They are motivated by knowledge-sharing and community building.  
 4. **Users or organizations that charge for activities** – They provide structured workshops or events as a service or business opportunity.  
 
-These insights helped us define key user needs, motivations, goals and pain points shaping our personas.
+These insights helped us define key user needs, motivations, goals and pain points in order to shape our personas.
 
 ## Personas
