@@ -113,9 +113,20 @@ By applying the **Convergence Step**, we structured our ideas into a prioritized
 
 ## Empathy Map: Understanding Our User
 
-To ensure that our **Student Networking & Collaboration App** effectively addresses students' needs, we created an **Empathy Map** based on real student experiences. This framework helps us understand **what users think, see, feel, and do** in relation to extracurricular activities and networking.
+To ensure that our **Student Networking & Collaboration App** effectively addresses students' needs, we created an **Empathy Map** based on real student  and event organizers experiences. This framework helps us understand **what users think, see, feel, and do** in relation to extracurricular activities and networking.
 
 ### **Empathy Map - Juan, 19 years old, Bachelor’s Student - Camila Luna**
+
+### **Empathy Map - María, 18 years old, Mathematics Student - Nicolás Rincón**
+
+* [Empathy Map - María López](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738731768035/10506351d8532118d3587bdb123917b32d0de6cc?sender=u6f650ccd6755fb790bb35274)
+![Nicolás Rincón Empathy Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20map%20v1%20-%20NRS.png)
+
+### **Empathy Map - Juan Esteban, 23 years old, Law Student - Juan Manuel Jáuregui**
+
+* [Empathy Map - Juan Esteban Castañeda]()
+![Juan Manuel Jauregui Empathy Map]()
+
 ### **Empathy Map - Sofia, 18 years old, Systems Engineering Student - Andrés Pérez**
 
 * [Empathy Map - Sofía Martínez](https://app.mural.co/t/movilesfelipe1556/m/movilesfelipe1556/1738683175899/c09dfe51593785915cd8e25d185ad7c797d2dd0c?sender=u4d96dca2a52dc89f15f85865)
@@ -125,10 +136,5 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 
 * [Empathy Map - Santiago Gómez](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738616024066/510db8344ce0d4b4647d9513f280723786205ae9?sender=ue8070dbcdfd79ce123184758)
 ![Juana Morales - Empathy Map_2025-02-04_18-20-34](https://github.com/user-attachments/assets/11154741-fe42-4a1b-ad87-057bb1adc617)
-
-### **Empathy Map - María, 18 years old, Mathematics Student - Nicolás Rincón**
-
-* [Empathy Map - María López](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738731768035/10506351d8532118d3587bdb123917b32d0de6cc?sender=u6f650ccd6755fb790bb35274)
-![Nicolás Rincón Empathy Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20map%20v1%20-%20NRS.png)
 
 ## Personas
