@@ -132,10 +132,10 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 * [Empathy Map - Sofía Martínez](https://app.mural.co/t/movilesfelipe1556/m/movilesfelipe1556/1738683175899/c09dfe51593785915cd8e25d185ad7c797d2dd0c?sender=u4d96dca2a52dc89f15f85865)
 ![Empathy map - Sofía Martínez_2025-02-04_18-25-45](https://github.com/user-attachments/assets/9e9cd7bd-6370-43a8-8e47-a4ff2e1b0c19)
 
-### **Empathy Map - Santiago, 19 years old, Social Sciences Student - Juana Morales**
+### **Empathy Map - Andrea López, 21 years old, Administration Student - Juana Morales**
 
-* [Empathy Map - Santiago Gómez](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738616024066/510db8344ce0d4b4647d9513f280723786205ae9?sender=ue8070dbcdfd79ce123184758)
-![Juana Morales - Empathy Map_2025-02-04_18-20-34](https://github.com/user-attachments/assets/11154741-fe42-4a1b-ad87-057bb1adc617)
+* [Empathy Map - Andrea López](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738616024066/510db8344ce0d4b4647d9513f280723786205ae9?sender=ue8070dbcdfd79ce123184758)
+![Juana Morales - Empathy Map_2025-02-06_16-04-49](https://github.com/user-attachments/assets/3d6e5c2a-60a3-4aed-a93a-fa1d1b858167)
 
 ### **Empathy Map - Isabella, 20 years old, Environmental Engineering student - Daniela Camacho**
 * [Empathy Map - Isabella Cabrales](https://app.mural.co/t/workspace84408/m/workspace84408/1738707406089/fede3073f4fe036201f3cf16330ff561f9f53f69?sender=u6fe02a801fd89f1c077e7614)
