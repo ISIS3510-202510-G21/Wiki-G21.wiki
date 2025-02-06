@@ -165,5 +165,6 @@ As a team, we identified four key personas that represent different types of use
 ![Persona - Users who are willing to pay for activities](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20-%20Users%20who%20are%20willing%20to%20pay%20for%20activities.png)
 
 ### **Persona - Users who voluntarily offer free activites**
+![Persona_Template 1 pdf](https://github.com/user-attachments/assets/940b44ed-cbff-471e-8abd-ab1a670fc5ee)
 
 ### **Persona - Users or organizations that charge for activities**
