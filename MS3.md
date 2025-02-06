@@ -135,7 +135,7 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 ### **Empathy Map - Andrea López, 21 years old, Administration Student - Juana Morales**
 
 * [Empathy Map - Andrea López](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738616024066/510db8344ce0d4b4647d9513f280723786205ae9?sender=ue8070dbcdfd79ce123184758)
-![Juana Morales - Empathy Map_2025-02-06_16-04-49](https://github.com/user-attachments/assets/3d6e5c2a-60a3-4aed-a93a-fa1d1b858167)
+![Juana Morales - Empathy Map_2025-02-06_17-17-24](https://github.com/user-attachments/assets/c8671412-6ad2-4d8e-813a-9a2e88a9c390)
 
 ### **Empathy Map - Isabella, 20 years old, Environmental Engineering student - Daniela Camacho**
 * [Empathy Map - Isabella Cabrales](https://app.mural.co/t/workspace84408/m/workspace84408/1738707406089/fede3073f4fe036201f3cf16330ff561f9f53f69?sender=u6fe02a801fd89f1c077e7614)
