@@ -28,13 +28,14 @@ This app ensures **free access** for users attending unpaid events while providi
 
 ## 2. Analytics Persona
 ![Analytics Persona](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS4/WhatsApp%20Image%202025-02-07%20at%203.40.45%20PM.jpeg)
+
 ## 3. Problems-Alternative-Solutions (PAS) Framework
 
-# Problems-Alternative-Solutions (PAS) Framework
+### Problems-Alternative-Solutions (PAS) Framework
 
 The Problems-Alternative-Solutions (PAS) framework helps understand user challenges, their current approaches to solving them, and how the app can provide a more effective solution.
 
-# PAS Table
+### PAS Table
 
 | **Problem** | **Alternative** | **Solution** |
 |------------|---------------|-------------|
