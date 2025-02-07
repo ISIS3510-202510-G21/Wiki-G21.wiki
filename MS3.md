@@ -88,7 +88,7 @@ After analyzing all proposed ideas, we determined that some were **too simple or
 - The **Standalone Shared Calendar** idea was eliminated due to its simplicity and limited scope for implementing smart and adaptive features.
 
 ## Selecting the Final Two Ideas
-With three strong ideas remaining, we used a **classroom whiteboard** to explicitly list the **CAS and Smart Features** for each concept. We then sought validation from **Professor Mario**, who provided insights on which ideas had the strongest potential.  
+With three strong ideas remaining, we used a **classroom whiteboard** to explicitly list the **CAS and Smart Features** for each concept. We then sought validation from **Professor Vivian**, who provided insights on which ideas had the strongest potential.  
 
 After this process, the **Top 2 Most Interesting Implementations** were identified:  
 1. **Smart Extracurricular Engagement Hub** – A centralized, AI-driven platform to help students find and track extracurricular activities.
