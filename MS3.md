@@ -116,7 +116,7 @@ By applying the **Convergence Step**, we structured our ideas into a prioritized
 To ensure that our **Student Networking & Collaboration App** effectively addresses students' needs, we created an **Empathy Map** based on real student  and event organizers experiences. This framework helps us understand **what users think, see, feel, and do** in relation to extracurricular activities and networking.
 
 ### **Empathy Map - Juan, 19 years old, Bachelor’s Student - Camila Luna**
-* [Empathy Map](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738675761656/96a3f92206d7bdae8bd9926a3e876c1ad03f9742?sender=ue6957ed0a6af324f41564269)
+* [Empathy Map - Juan Luna](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738675761656/96a3f92206d7bdae8bd9926a3e876c1ad03f9742?sender=ue6957ed0a6af324f41564269)
 ![Empathy Map - Juan Luna](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20map_2025-02-07_15-03-08.png)
 
 ### **Empathy Map - María, 18 years old, Mathematics Student - Nicolás Rincón**
@@ -142,8 +142,6 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 ### **Empathy Map - Isabella, 20 years old, Environmental Engineering student - Daniela Camacho**
 * [Empathy Map - Isabella Cabrales](https://app.mural.co/t/workspace84408/m/workspace84408/1738707406089/fede3073f4fe036201f3cf16330ff561f9f53f69?sender=u6fe02a801fd89f1c077e7614)
 ![Empathy map Template_2025-02-07_03-16-20](https://github.com/user-attachments/assets/6c22d3db-c415-4126-b59e-07323fa842e1)
-
-
 
 ## Conclusion  
 
