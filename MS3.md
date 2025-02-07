@@ -170,6 +170,8 @@ As a team, we identified four key personas that represent different types of use
 ![Persona_Template 1 pdf](https://github.com/user-attachments/assets/940b44ed-cbff-471e-8abd-ab1a670fc5ee)
 
 ### **Persona 4 - Users or organizations that charge for activities**
+* [Persona Map - Users or organizations that charge for activities](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738731768035/10506351d8532118d3587bdb123917b32d0de6cc?sender=u6f650ccd6755fb790bb35274)
+![Persona 4 - Users or organizations that charge for activities](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20-%20Payment%20Charger.png)
 
 ## Solution
 Our solution is a mobile app designed to connect users and organizers through a centralized platform for free and paid educational events. The app caters to four types of users: volunteer organizers who host free events, organizers who charge for participation, users attending free events, and users attending paid events. Organizers can easily create events using a simple form, customize whether the event is free or paid, and promote it through personalized notifications and targeted recommendations. Users can discover events based on their preferences, register with a single tap, and integrate them into their mobile calendars. The app supports payment processing for paid events and provides organizers with attendance tracking and feedback collection. Free access is ensured for users attending free events, while organizers can benefit from tools like social media integration and real-time notifications to maximize event visibility and impact.
