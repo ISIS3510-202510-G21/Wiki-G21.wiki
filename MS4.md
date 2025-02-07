@@ -30,6 +30,28 @@ This app ensures **free access** for users attending unpaid events while providi
 ![Analytics Persona](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS4/WhatsApp%20Image%202025-02-07%20at%203.40.45%20PM.jpeg)
 ## 3. Problems-Alternative-Solutions (PAS) Framework
 
+# Problems-Alternative-Solutions (PAS) Framework
+
+The Problems-Alternative-Solutions (PAS) framework helps understand user challenges, their current approaches to solving them, and how the app can provide a more effective solution.
+
+# PAS Table
+
+| **Problem** | **Alternative** | **Solution** |
+|------------|---------------|-------------|
+| **Users struggle to find relevant networking opportunities that align with their career goals.** | They manually browse event listings and attempt to connect with people through social media. | Implement **AI-driven event and networking recommendations** based on interests and career paths. |
+| **Students find it difficult to keep track of upcoming events and deadlines.** | They rely on personal notes, external calendar apps, or try to remember event details. | Provide **in-app calendar integration** and **personalized event reminders** to keep them engaged. |
+| **Event organizers have difficulty attracting participants, especially for paid events.** | They rely on university announcements and social media, but engagement remains low. | Use **targeted notifications and AI-powered event promotion** to reach users most likely to attend. |
+| **Users often register for events but forget to attend due to lack of reminders.** | They set personal reminders on their phones, which are often ignored. | Implement **automated push notifications** and **in-app reminders** to increase attendance. |
+| **Students struggle to connect with like-minded peers beyond events.** | They exchange contact details manually, but conversations rarely continue after the event. | Offer a **smart networking feature** that suggests connections and facilitates post-event interactions. |
+| **Users want to see the value of attending an event before committing.** | They rely on word-of-mouth recommendations, which are not always reliable. | Provide **user reviews, past event highlights, and speaker ratings** within the app. |
+| **Attendees face difficulties in finding event locations or virtual meeting links.** | They manually search for directions or sift through emails for meeting details. | Include **integrated maps and direct meeting links** within the app for seamless navigation. |
+| **Organizers lack insights into attendee engagement and event success.** | They collect feedback manually, leading to limited or biased responses. | Use **real-time event analytics and attendee feedback tools** to optimize future events. |
+| **Students want more personalized event recommendations but don’t have time to search for them.** | They rely on generic event lists, often missing out on relevant opportunities. | Offer **personalized event feeds based on interests, past participation, and career aspirations.** |
+| **Users struggle with payment processes for paid events.** | They use external payment platforms, which can be inconvenient and lead to drop-offs. | Implement **secure in-app payment processing** for a seamless experience. |
+
+This framework helps identify real user challenges and ensures the **Student Networking & Collaboration App** provides targeted, efficient, and user-friendly solutions.
+
+
 ## 4. Context Canva
 ## 5. Business Questions
 ## 6. VD Map
