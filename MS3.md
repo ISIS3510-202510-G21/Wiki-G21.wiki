@@ -119,10 +119,10 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 * [Empathy Map - Juan Luna](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738675761656/96a3f92206d7bdae8bd9926a3e876c1ad03f9742?sender=ue6957ed0a6af324f41564269)
 ![Empathy Map - Juan Luna](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20map_2025-02-07_15-03-08.png)
 
-### **Empathy Map - María, 18 years old, Mathematics Student - Nicolás Rincón**
+### **Empathy Map - Sofia, 36 years old, Training Company Employee - Nicolás Rincón**
 
-* [Empathy Map - María López](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738731768035/10506351d8532118d3587bdb123917b32d0de6cc?sender=u6f650ccd6755fb790bb35274)
-![Nicolás Rincón Empathy Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20map%20v1%20-%20NRS.png)
+* [Empathy Map - Sofía Martínez](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738731768035/10506351d8532118d3587bdb123917b32d0de6cc?sender=u6f650ccd6755fb790bb35274)
+![Nicolás Rincón Empathy Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20-%20Payment%20Charger.png)
 
 ### **Empathy Map - Juan Esteban, 23 years old, Law Student - Juan Manuel Jáuregui**
 
@@ -170,7 +170,7 @@ As a team, we identified four key personas that represent different types of use
 ![Persona_Template 1 pdf](https://github.com/user-attachments/assets/940b44ed-cbff-471e-8abd-ab1a670fc5ee)
 
 ### **Persona 4 - Users or organizations that charge for activities**
-* [Persona Map - Users or organizations that charge for activities](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738731768035/10506351d8532118d3587bdb123917b32d0de6cc?sender=u6f650ccd6755fb790bb35274)
+* [Persona Map - Users or organizations that charge for activities](https://drive.google.com/file/d/1HQlBBq34SMnoBtw9M3W5W2c1h2j5tEm8/view?usp=sharing)
 ![Persona 4 - Users or organizations that charge for activities](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20-%20Payment%20Charger.png)
 
 ## Solution
