@@ -1,4 +1,4 @@
-#### Problem and Solution
+## 1. Problem and Solution
 ## Problem Statement
 To make the final decision for our project, we assessed the realistic implementation feasibility within the course timeline and project scope. After careful discussion, we decided to proceed with the **Student Networking & Collaboration App** because:
 
@@ -25,4 +25,11 @@ Our solution is a **mobile app** designed to connect users and organizers throug
 - **Social Media & Platform Integrations**: The app connects with LinkedIn, university systems, and social media to enhance networking opportunities.  
 
 This app ensures **free access** for users attending unpaid events while providing **valuable tools** for organizers to improve event visibility, audience engagement, and overall impact.
+
+## 2. Analytics Persona
+## 3. Problems-Alternative-Solutions (PAS) Framework
+
+## 4. Context Canva
+## 5. Business Questions
+## 6. VD Map
 
