@@ -1,3 +1,43 @@
+# Overview
+1. **[Introduction](#introduction)**
+2. **[Divergence Step: Generating a Broad Range of Ideas](#divergence-step-generating-a-broad-range-of-ideas)**
+   - [Approach](#approach)
+   - [Identified Challenges](#identified-challenges)
+   - [Brainstormed Ideas](#brainstormed-ideas)
+   - [Evidence of Brainstorming](#evidence-of-brainstorming)
+3. **[Convergence Step: Refining and Selecting the Best Ideas](#convergence-step-refining-and-selecting-the-best-ideas)**
+   - [Introduction](#introduction-1)
+   - [Idea Categorization](#idea-categorization)
+     - [The Long Shot](#the-long-shot)
+     - [The Most Likely to Delight](#the-most-likely-to-delight)
+     - [The Darling](#the-darling)
+     - [The Rational Choice](#the-rational-choice)
+4. **[Final Decision Process: Selecting the Best Idea](#final-decision-process-selecting-the-best-idea)**
+   - [Introduction](#introduction-2)
+   - [Evaluation and Elimination Process](#evaluation-and-elimination-process)
+   - [Selecting the Final Two Ideas](#selecting-the-final-two-ideas)
+   - [Final Decision](#final-decision)
+5. **[Smart Features](#smart-features)**
+   - [Smart Features Image](#smart-features-image)
+6. **[Conclusion](#conclusion)**
+7. **[Empathy Maps & Persona Maps](#empathy-map--persona)**
+   - [Empathy Map: Understanding Our User](#empathy-map-understanding-our-user)
+     - [Empathy Map - Juan Luna (Camila Luna)](#empathy-map---juan-luna-camila-luna)
+     - [Empathy Map - Sofía Martínez (Nicolás Rincón)](#empathy-map---sofía-martínez-nicolás-rincón)
+     - [Empathy Map - Juan Esteban Castañeda (Juan Manuel Jáuregui)](#empathy-map---juan-esteban-castañeda-juan-manuel-jáuregui)
+     - [Empathy Map - Sofía Martínez (Andrés Pérez)](#empathy-map---sofía-martínez-andrés-pérez)
+     - [Empathy Map - Andrea López (Juana Morales)](#empathy-map---andrea-lópez-juana-morales)
+     - [Empathy Map - Isabella Cabrales (Daniela Camacho)](#empathy-map---isabella-cabrales-daniela-camacho)
+   - [Conclusion](#conclusion-1)
+   - [Personas: Types of Users](#personas-types-of-users)
+     - [Persona 1 - Users who want to participate in activities without paying](#persona-1---users-who-want-to-participate-in-activities-without-paying)
+     - [Persona 2 - Users who are willing to pay for activities](#persona-2---users-who-are-willing-to-pay-for-activities)
+     - [Persona 3 - Users who voluntarily offer free activities](#persona-3---users-who-voluntarily-offer-free-activities)
+     - [Persona 4 - Users or organizations that charge for activities](#persona-4---users-or-organizations-that-charge-for-activities)
+8. **[Solution](#solution)**
+
+***
+
 # Brainstorming Process: Enhancing Student Engagement in Extracurricular Activities
 
 ## Introduction
