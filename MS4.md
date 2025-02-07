@@ -31,8 +31,6 @@ This app ensures **free access** for users attending unpaid events while providi
 
 ## 3. Problems-Alternative-Solutions (PAS) Framework
 
-### Problems-Alternative-Solutions (PAS) Framework
-
 The Problems-Alternative-Solutions (PAS) framework helps understand user challenges, their current approaches to solving them, and how the app can provide a more effective solution.
 
 ### PAS Table
