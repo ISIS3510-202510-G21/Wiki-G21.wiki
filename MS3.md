@@ -158,18 +158,18 @@ These insights helped us define key user needs, motivations, goals and pain poin
 
 As a team, we identified four key personas that represent different types of users who would engage with our platform. Understanding these personas is essential for developing a solution that effectively meets their needs, expectations, and motivations. By analyzing their goals, pain points, and behaviors, we can design a platform that provides valuable and engaging experiences while ensuring accessibility and sustainability. These personas serve as a foundation for decision-making, helping us adjust features, content, and user interactions to create a well-rounded and impactful solution.
 
-### **Persona - Users who want to participate in activities without paying**
+### **Persona 1 - Users who want to participate in activities without paying**
 ![Persona_Template 1 pdf](https://github.com/user-attachments/assets/fdb56f2c-2f29-41ed-8ae6-924c4f2c826d)
 
-### **Persona - Users who are willing to pay for activities**
+### **Persona 2 - Users who are willing to pay for activities**
 
 * [Persona Map - Users who are willing to pay for activities](https://app.mural.co/t/construcciondeaplicacionesmo4271/m/construcciondeaplicacionesmo4271/1738769847113/5c4743ddfc9e93c53420566c483c90d5bbca1c9a?sender=ub924ae2588e9268c16221440)
 ![Persona - Users who are willing to pay for activities](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20Users%20who%20are%20willing%20to%20pay%20for%20activities.jpg)
 
-### **Persona - Users who voluntarily offer free activites**
+### **Persona 3 - Users who voluntarily offer free activites**
 ![Persona_Template 1 pdf](https://github.com/user-attachments/assets/940b44ed-cbff-471e-8abd-ab1a670fc5ee)
 
-### **Persona - Users or organizations that charge for activities**
+### **Persona 4 - Users or organizations that charge for activities**
 
 ## Solution
 Our solution is a mobile app designed to connect users and organizers through a centralized platform for free and paid educational events. The app caters to four types of users: volunteer organizers who host free events, organizers who charge for participation, users attending free events, and users attending paid events. Organizers can easily create events using a simple form, customize whether the event is free or paid, and promote it through personalized notifications and targeted recommendations. Users can discover events based on their preferences, register with a single tap, and integrate them into their mobile calendars. The app supports payment processing for paid events and provides organizers with attendance tracking and feedback collection. Free access is ensured for users attending free events, while organizers can benefit from tools like social media integration and real-time notifications to maximize event visibility and impact.
