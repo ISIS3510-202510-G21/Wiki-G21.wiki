@@ -139,7 +139,8 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 
 ### **Empathy Map - Isabella, 20 years old, Environmental Engineering student - Daniela Camacho**
 * [Empathy Map - Isabella Cabrales](https://app.mural.co/t/workspace84408/m/workspace84408/1738707406089/fede3073f4fe036201f3cf16330ff561f9f53f69?sender=u6fe02a801fd89f1c077e7614)
-![Empathy map Template_2025-02-05_19-43-29](https://github.com/user-attachments/assets/24b60ede-55bc-4477-a86f-ff5fe90d4536)
+![Empathy map Template_2025-02-07_03-16-20](https://github.com/user-attachments/assets/6c22d3db-c415-4126-b59e-07323fa842e1)
+
 
 
 ## Conclusion  
@@ -158,6 +159,7 @@ These insights helped us define key user needs, motivations, goals and pain poin
 As a team, we identified four key personas that represent different types of users who would engage with our platform. Understanding these personas is essential for developing a solution that effectively meets their needs, expectations, and motivations. By analyzing their goals, pain points, and behaviors, we can design a platform that provides valuable and engaging experiences while ensuring accessibility and sustainability. These personas serve as a foundation for decision-making, helping us adjust features, content, and user interactions to create a well-rounded and impactful solution.
 
 ### **Persona - Users who want to participate in activities without paying**
+![Persona_Template 1 pdf](https://github.com/user-attachments/assets/fdb56f2c-2f29-41ed-8ae6-924c4f2c826d)
 
 ### **Persona - Users who are willing to pay for activities**
 
