@@ -27,6 +27,7 @@ Our solution is a **mobile app** designed to connect users and organizers throug
 This app ensures **free access** for users attending unpaid events while providing **valuable tools** for organizers to improve event visibility, audience engagement, and overall impact.
 
 ## 2. Analytics Persona
+![Analytics Persona](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS4/WhatsApp%20Image%202025-02-07%20at%203.40.45%20PM.jpeg)
 ## 3. Problems-Alternative-Solutions (PAS) Framework
 
 ## 4. Context Canva
