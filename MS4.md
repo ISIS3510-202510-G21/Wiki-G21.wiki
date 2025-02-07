@@ -1,5 +1,3 @@
-# MicroSprint 4: Problem & Solution Documentation
-
 ## Problem Statement
 To make the final decision for our project, we assessed the realistic implementation feasibility within the course timeline and project scope. After careful discussion, we decided to proceed with the **Student Networking & Collaboration App** because:
 
