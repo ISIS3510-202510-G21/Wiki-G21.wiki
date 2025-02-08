@@ -1,4 +1,37 @@
-## 1. Problem and Solution
+# Overview
+1. **[Brainstorming Process: Enhancing Student Engagement in Extracurricular Activities](#brainstorming-process-enhancing-student-engagement-in-extracurricular-activities)**
+   - [Divergence Step: Generating a Broad Range of Ideas](#divergence-step-generating-a-broad-range-of-ideas)
+     - [Approach](#approach)
+     - [Identified Challenges](#identified-challenges)
+     - [Brainstormed Ideas](#brainstormed-ideas)
+     - [Evidence of Brainstorming](#evidence-of-brainstorming)
+   - [Convergence Step: Refining and Selecting the Best Ideas](#convergence-step-refining-and-selecting-the-best-ideas)
+     - [Introduction](#introduction-1)
+     - [Idea Categorization](#idea-categorization)
+2. **[Final Decision Process: Selecting the Best Idea](#final-decision-process-selecting-the-best-idea)**
+   - [Introduction](#introduction-2)
+   - [Evaluation and Elimination Process](#evaluation-and-elimination-process)
+   - [Selecting the Final Two Ideas](#selecting-the-final-two-ideas)
+   - [Final Decision](#final-decision)
+3. **[Smart Features](#smart-features)**
+4. **[Empathy Maps & Persona Maps](#empathy-map--persona)**
+   - [Empathy Map: Understanding Our User](#empathy-map-understanding-our-user)
+     - [Empathy Map - Juan Luna (Camila Luna)](#empathy-map---juan-19-years-old-bachelors-student---camila-luna)
+     - [Empathy Map - Sofía Martínez (Nicolás Rincón)](#empathy-map---sofia-36-years-old-training-company-employee---nicolás-rincón)
+     - [Empathy Map - Juan Esteban Castañeda (Juan Manuel Jáuregui)](#empathy-map---juan-esteban-23-years-old-law-student---juan-manuel-jáuregui)
+     - [Empathy Map - Sofía Martínez (Andrés Pérez)](#empathy-map---sofia-18-years-old-systems-engineering-student---andrés-pérez)
+     - [Empathy Map - Andrea López (Juana Morales)](#empathy-map---andrea-lópez-21-years-old-administration-student---juana-morales)
+     - [Empathy Map - Isabella Cabrales (Daniela Camacho)](#empathy-map---isabella-20-years-old-environmental-engineering-student---daniela-camacho)
+   - [Personas: Types of Users](#personas-types-of-users)
+     - [Persona 1 - Users who want to participate in activities without paying](#persona-1---users-who-want-to-participate-in-activities-without-paying)
+     - [Persona 2 - Users who are willing to pay for activities](#persona-2---users-who-are-willing-to-pay-for-activities)
+     - [Persona 3 - Users who voluntarily offer free activities](#persona-3---users-who-voluntarily-offer-free-activites)
+     - [Persona 4 - Users or organizations that charge for activities](#persona-4---users-or-organizations-that-charge-for-activities)
+5. **[General Description of the Solution](#general-description-of-the-solution)**
+
+***
+
+# 1. Problem and Solution
 ## Problem Statement
 To make the final decision for our project, we assessed the realistic implementation feasibility within the course timeline and project scope. After careful discussion, we decided to proceed with the **Student Networking & Collaboration App** because:
 
