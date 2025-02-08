@@ -192,7 +192,8 @@ These insights helped us define key user needs, motivations, goals and pain poin
 As a team, we identified four key personas that represent different types of users who would engage with our platform. Understanding these personas is essential for developing a solution that effectively meets their needs, expectations, and motivations. By analyzing their goals, pain points, and behaviors, we can design a platform that provides valuable and engaging experiences while ensuring accessibility and sustainability. These personas serve as a foundation for decision-making, helping us adjust features, content, and user interactions to create a well-rounded and impactful solution.
 
 ### **Persona 1 - Users who want to participate in activities without paying**
-Made by: 
+Made by: Daniela Camacho, Juana Morales & Andrés Pérez
+[Persona Map - Users who want to participate in activities without paying](https://www.canva.com/design/DAGeWLpAJww/hqpPY7k6sAagwRBf4DqkMg/edit?utm_content=DAGeWLpAJww&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 ![Persona_Template 1 pdf](https://github.com/user-attachments/assets/fdb56f2c-2f29-41ed-8ae6-924c4f2c826d)
 
 ### **Persona 2 - Users who are willing to pay for activities**
@@ -201,7 +202,8 @@ Made by:
 ![Persona - Users who are willing to pay for activities](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20Users%20who%20are%20willing%20to%20pay%20for%20activities.jpg)
 
 ### **Persona 3 - Users who voluntarily offer free activites**
-Made by: 
+Made by: Daniela Camacho, Juana Morales & Andrés Pérez
+[Persona Map - Users who voluntarily offer free activites](https://www.canva.com/design/DAGeWLpAJww/hqpPY7k6sAagwRBf4DqkMg/edit?utm_content=DAGeWLpAJww&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 ![Persona_Template 1 pdf](https://github.com/user-attachments/assets/940b44ed-cbff-471e-8abd-ab1a670fc5ee)
 
 ### **Persona 4 - Users or organizations that charge for activities**
