@@ -155,7 +155,7 @@ To ensure that our **Student Networking & Collaboration App** effectively addres
 ### **Empathy Map - Sofia, 36 years old, Training Company Employee - Nicolás Rincón**
 
 * [Empathy Map - Sofía Martínez](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738731768035/10506351d8532118d3587bdb123917b32d0de6cc?sender=u6f650ccd6755fb790bb35274)
-![Nicolás Rincón Empathy Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20-%20Payment%20Charger.png)
+![Nicolás Rincón Empathy Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20map%20-%20NRS%20v2.png)
 
 ### **Empathy Map - Juan Esteban, 23 years old, Law Student - Juan Manuel Jáuregui**
 
