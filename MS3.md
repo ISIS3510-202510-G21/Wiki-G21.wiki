@@ -197,7 +197,7 @@ Made by: Daniela Camacho, Juana Morales & Andrés Pérez
 ![Persona_Template 1 pdf](https://github.com/user-attachments/assets/fdb56f2c-2f29-41ed-8ae6-924c4f2c826d)
 
 ### **Persona 2 - Users who are willing to pay for activities**
-Made by: 
+Made by: Juan Manuel Jauregui
 [Persona Map - Users who are willing to pay for activities](https://app.mural.co/t/construcciondeaplicacionesmo4271/m/construcciondeaplicacionesmo4271/1738769847113/5c4743ddfc9e93c53420566c483c90d5bbca1c9a?sender=ub924ae2588e9268c16221440)
 ![Persona - Users who are willing to pay for activities](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20Users%20who%20are%20willing%20to%20pay%20for%20activities.jpg)
 
