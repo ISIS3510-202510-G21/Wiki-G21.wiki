@@ -1,40 +1,33 @@
 # Overview
-1. **[Introduction](#introduction)**
-2. **[Divergence Step: Generating a Broad Range of Ideas](#divergence-step-generating-a-broad-range-of-ideas)**
-   - [Approach](#approach)
-   - [Identified Challenges](#identified-challenges)
-   - [Brainstormed Ideas](#brainstormed-ideas)
-   - [Evidence of Brainstorming](#evidence-of-brainstorming)
-3. **[Convergence Step: Refining and Selecting the Best Ideas](#convergence-step-refining-and-selecting-the-best-ideas)**
-   - [Introduction](#introduction-1)
-   - [Idea Categorization](#idea-categorization)
-     - [The Long Shot](#the-long-shot)
-     - [The Most Likely to Delight](#the-most-likely-to-delight)
-     - [The Darling](#the-darling)
-     - [The Rational Choice](#the-rational-choice)
-4. **[Final Decision Process: Selecting the Best Idea](#final-decision-process-selecting-the-best-idea)**
+1. **[Brainstorming Process: Enhancing Student Engagement in Extracurricular Activities](#brainstorming-process-enhancing-student-engagement-in-extracurricular-activities)**
+   - [Divergence Step: Generating a Broad Range of Ideas](#divergence-step-generating-a-broad-range-of-ideas)
+     - [Approach](#approach)
+     - [Identified Challenges](#identified-challenges)
+     - [Brainstormed Ideas](#brainstormed-ideas)
+     - [Evidence of Brainstorming](#evidence-of-brainstorming)
+   - [Convergence Step: Refining and Selecting the Best Ideas](#convergence-step-refining-and-selecting-the-best-ideas)
+     - [Introduction](#introduction-1)
+     - [Idea Categorization](#idea-categorization)
+2. **[Final Decision Process: Selecting the Best Idea](#final-decision-process-selecting-the-best-idea)**
    - [Introduction](#introduction-2)
    - [Evaluation and Elimination Process](#evaluation-and-elimination-process)
    - [Selecting the Final Two Ideas](#selecting-the-final-two-ideas)
    - [Final Decision](#final-decision)
-5. **[Smart Features](#smart-features)**
-   - [Smart Features Image](#smart-features-image)
-6. **[Conclusion](#conclusion)**
-7. **[Empathy Maps & Persona Maps](#empathy-map--persona)**
+3. **[Smart Features](#smart-features)**
+4. **[Empathy Maps & Persona Maps](#empathy-map--persona)**
    - [Empathy Map: Understanding Our User](#empathy-map-understanding-our-user)
-     - [Empathy Map - Juan Luna (Camila Luna)](#empathy-map---juan-luna-camila-luna)
-     - [Empathy Map - Sofía Martínez (Nicolás Rincón)](#empathy-map---sofía-martínez-nicolás-rincón)
-     - [Empathy Map - Juan Esteban Castañeda (Juan Manuel Jáuregui)](#empathy-map---juan-esteban-castañeda-juan-manuel-jáuregui)
-     - [Empathy Map - Sofía Martínez (Andrés Pérez)](#empathy-map---sofía-martínez-andrés-pérez)
-     - [Empathy Map - Andrea López (Juana Morales)](#empathy-map---andrea-lópez-juana-morales)
-     - [Empathy Map - Isabella Cabrales (Daniela Camacho)](#empathy-map---isabella-cabrales-daniela-camacho)
-   - [Conclusion](#conclusion-1)
+     - [Empathy Map - Juan Luna (Camila Luna)](#empathy-map---juan-19-years-old-bachelors-student---camila-luna)
+     - [Empathy Map - Sofía Martínez (Nicolás Rincón)](#empathy-map---sofia-36-years-old-training-company-employee---nicolás-rincón)
+     - [Empathy Map - Juan Esteban Castañeda (Juan Manuel Jáuregui)](#empathy-map---juan-esteban-23-years-old-law-student---juan-manuel-jáuregui)
+     - [Empathy Map - Sofía Martínez (Andrés Pérez)](#empathy-map---sofia-18-years-old-systems-engineering-student---andrés-pérez)
+     - [Empathy Map - Andrea López (Juana Morales)](#empathy-map---andrea-lópez-21-years-old-administration-student---juana-morales)
+     - [Empathy Map - Isabella Cabrales (Daniela Camacho)](#empathy-map---isabella-20-years-old-environmental-engineering-student---daniela-camacho)
    - [Personas: Types of Users](#personas-types-of-users)
      - [Persona 1 - Users who want to participate in activities without paying](#persona-1---users-who-want-to-participate-in-activities-without-paying)
      - [Persona 2 - Users who are willing to pay for activities](#persona-2---users-who-are-willing-to-pay-for-activities)
-     - [Persona 3 - Users who voluntarily offer free activities](#persona-3---users-who-voluntarily-offer-free-activities)
+     - [Persona 3 - Users who voluntarily offer free activities](#persona-3---users-who-voluntarily-offer-free-activites)
      - [Persona 4 - Users or organizations that charge for activities](#persona-4---users-or-organizations-that-charge-for-activities)
-8. **[Solution](#solution)**
+5. **[General Description of the Solution](#general-description-of-the-solution)**
 
 ***
 
@@ -213,5 +206,5 @@ As a team, we identified four key personas that represent different types of use
 * [Persona Map - Users or organizations that charge for activities](https://drive.google.com/file/d/1HQlBBq34SMnoBtw9M3W5W2c1h2j5tEm8/view?usp=sharing)
 ![Persona 4 - Users or organizations that charge for activities](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Persona%20-%20Payment%20Charger.png)
 
-## Solution
+## General Description of the Solution
 Our solution is a mobile app designed to connect users and organizers through a centralized platform for free and paid educational events. The app caters to four types of users: volunteer organizers who host free events, organizers who charge for participation, users attending free events, and users attending paid events. Organizers can easily create events using a simple form, customize whether the event is free or paid, and promote it through personalized notifications and targeted recommendations. Users can discover events based on their preferences, register with a single tap, and integrate them into their mobile calendars. The app supports payment processing for paid events and provides organizers with attendance tracking and feedback collection. Free access is ensured for users attending free events, while organizers can benefit from tools like social media integration and real-time notifications to maximize event visibility and impact.
