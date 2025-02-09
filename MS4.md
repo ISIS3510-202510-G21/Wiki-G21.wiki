@@ -84,7 +84,7 @@ The Problems-Alternative-Solutions (PAS) framework helps understand user challen
 This framework helps identify real user challenges and ensures the **Student Networking & Collaboration App** provides targeted, efficient, and user-friendly solutions.
 
 
-## 4. Context Canva
+## 4. Context Canvas
 ## 5. Business Questions
 ## 6. VD Map
 
