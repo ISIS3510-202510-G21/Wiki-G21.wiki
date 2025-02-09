@@ -1,37 +1,16 @@
 # Overview
-1. **[Brainstorming Process: Enhancing Student Engagement in Extracurricular Activities](#brainstorming-process-enhancing-student-engagement-in-extracurricular-activities)**
-   - [Divergence Step: Generating a Broad Range of Ideas](#divergence-step-generating-a-broad-range-of-ideas)
-     - [Approach](#approach)
-     - [Identified Challenges](#identified-challenges)
-     - [Brainstormed Ideas](#brainstormed-ideas)
-     - [Evidence of Brainstorming](#evidence-of-brainstorming)
-   - [Convergence Step: Refining and Selecting the Best Ideas](#convergence-step-refining-and-selecting-the-best-ideas)
-     - [Introduction](#introduction-1)
-     - [Idea Categorization](#idea-categorization)
-2. **[Final Decision Process: Selecting the Best Idea](#final-decision-process-selecting-the-best-idea)**
-   - [Introduction](#introduction-2)
-   - [Evaluation and Elimination Process](#evaluation-and-elimination-process)
-   - [Selecting the Final Two Ideas](#selecting-the-final-two-ideas)
-   - [Final Decision](#final-decision)
-3. **[Smart Features](#smart-features)**
-4. **[Empathy Maps & Persona Maps](#empathy-map--persona)**
-   - [Empathy Map: Understanding Our User](#empathy-map-understanding-our-user)
-     - [Empathy Map - Juan Luna (Camila Luna)](#empathy-map---juan-19-years-old-bachelors-student---camila-luna)
-     - [Empathy Map - Sofía Martínez (Nicolás Rincón)](#empathy-map---sofia-36-years-old-training-company-employee---nicolás-rincón)
-     - [Empathy Map - Juan Esteban Castañeda (Juan Manuel Jáuregui)](#empathy-map---juan-esteban-23-years-old-law-student---juan-manuel-jáuregui)
-     - [Empathy Map - Sofía Martínez (Andrés Pérez)](#empathy-map---sofia-18-years-old-systems-engineering-student---andrés-pérez)
-     - [Empathy Map - Andrea López (Juana Morales)](#empathy-map---andrea-lópez-21-years-old-administration-student---juana-morales)
-     - [Empathy Map - Isabella Cabrales (Daniela Camacho)](#empathy-map---isabella-20-years-old-environmental-engineering-student---daniela-camacho)
-   - [Personas: Types of Users](#personas-types-of-users)
-     - [Persona 1 - Users who want to participate in activities without paying](#persona-1---users-who-want-to-participate-in-activities-without-paying)
-     - [Persona 2 - Users who are willing to pay for activities](#persona-2---users-who-are-willing-to-pay-for-activities)
-     - [Persona 3 - Users who voluntarily offer free activities](#persona-3---users-who-voluntarily-offer-free-activites)
-     - [Persona 4 - Users or organizations that charge for activities](#persona-4---users-or-organizations-that-charge-for-activities)
-5. **[General Description of the Solution](#general-description-of-the-solution)**
+1. [Problem and Solution Short Descriptions](#problem-and-solution-short-descriptions)
+   - [Problem Statement](#problem-statement)
+   - [Proposed Solution](#proposed-solution)
+2. [Analytics Persona](#analytics-persona)
+3. [Problems-Alternative-Solutions (PAS) Diagram](#problems-alternative-solutions-pas-diagram)
+4. [Context Canvas](#context-canvas)
+5. [Business Questions](#business-questions)
+6. [VD Map](#vd-map)
 
 ***
 
-# 1. Problem and Solution
+# Problem and Solution Short Descriptions
 ## Problem Statement
 To make the final decision for our project, we assessed the realistic implementation feasibility within the course timeline and project scope. After careful discussion, we decided to proceed with the **Student Networking & Collaboration App** because:
 
@@ -59,14 +38,14 @@ Our solution is a **mobile app** designed to connect users and organizers throug
 
 This app ensures **free access** for users attending unpaid events while providing **valuable tools** for organizers to improve event visibility, audience engagement, and overall impact.
 
-## 2. Analytics Persona
+# Analytics Persona
 ![Analytics Persona](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS4/WhatsApp%20Image%202025-02-07%20at%203.40.45%20PM.jpeg)
 
-## 3. Problems-Alternative-Solutions (PAS) Framework
+# Problems-Alternative-Solutions (PAS) Diagram
 
-The Problems-Alternative-Solutions (PAS) framework helps understand user challenges, their current approaches to solving them, and how the app can provide a more effective solution.
+The Problems-Alternative-Solutions (PAS) diagram helps understand user challenges, their current approaches to solving them, and how the app can provide a more effective solution.
 
-### PAS Table
+## PAS Table
 
 | **Problem** | **Alternative** | **Solution** |
 |------------|---------------|-------------|
@@ -84,7 +63,11 @@ The Problems-Alternative-Solutions (PAS) framework helps understand user challen
 This framework helps identify real user challenges and ensures the **Student Networking & Collaboration App** provides targeted, efficient, and user-friendly solutions.
 
 
-## 4. Context Canvas
-## 5. Business Questions
-## 6. VD Map
+# Context Canvas
+You can access the Context Canvas created by the team in the [following link](https://www.canva.com/design/DAGebdKyBG4/id0A96GBZ30qK5YodZS9Dw/view?utm_content=DAGebdKyBG4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h5eabb29421).
+![Context Canvas](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS4/ISIS3510%20-%20202510%20-%20Context%20Canva%20-%20G21.png)
+
+# Business Questions
+
+# VD Map
 
