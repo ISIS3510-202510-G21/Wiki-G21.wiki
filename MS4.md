@@ -65,6 +65,7 @@ This framework helps identify real user challenges and ensures the **Student Net
 
 # Context Canvas
 You can access the Context Canvas created by the team in the [following link](https://www.canva.com/design/DAGebdKyBG4/id0A96GBZ30qK5YodZS9Dw/view?utm_content=DAGebdKyBG4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h5eabb29421).
+
 ![Context Canvas](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS4/ISIS3510%20-%20202510%20-%20Context%20Canva%20-%20G21.png)
 
 # Business Questions
