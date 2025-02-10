@@ -76,5 +76,36 @@ You can access the Context Canvas created by the team in the [following link](ht
 - In which platform and OS version has the app experienced the most crashes in the last 30 days?
 Type 1 Justification: This question is critical for the development team as it provides actionable insights into the app's stability across different platforms and OS versions. By identifying the specific environments where the app is most prone to crashes, the development team can prioritize troubleshooting efforts, deploy targeted fixes, and optimize performance. This type of telemetry data is indispensable for maintaining the app's reliability and ensuring a seamless user experience, ultimately reducing user churn caused by technical issues. 
 
+## Type 2 – Direct User Experience Improvement (4 questions)
+- Question: What types of events are most searched and registered by users?
+Type 2 Justification: Understanding which types of events attract the most interest helps optimize event recommendations and improve user engagement. It allows for better categorization and personalization, ensuring users find relevant opportunities that match their skill-building needs.
+
+- Question: How many users enable and actively use push notifications for event reminders?
+Type 2 Justification: This question assesses the effectiveness of notifications in user engagement. If a low percentage of users utilize push notifications, improvements in notification design or alternative reminder methods might be necessary.
+
+- Question: What percentage of users revisit an event’s details before registering?
+Type 2 Justification: If users frequently check an event’s information multiple times before registering, it may indicate that they need more clarity or additional details. This insight can guide content optimization to improve event conversion rates.
+
+- Question: What are the main factors influencing whether a registered user actually attends an event?
+Type 2 Justification: By understanding the reasons behind attendance drop-offs, the app can implement targeted solutions such as better scheduling, follow-up reminders, or incentive systems to increase event participation.
+
+## Type 3 – Feature Analysis (3 questions)
+- Question: What features of the app are used the least and could be removed or improved?
+Type 3 Justification: Identifying underutilized features allows for app optimization by either enhancing them to increase engagement or eliminating them to streamline the user experience. This ensures that development resources are focused on high-impact functionalities.
+
+- Question: Do users actively engage with the gamification system (rewards for participating in events)?
+Type 3 Justification: Gamification is designed to drive user engagement. If users do not interact with it, adjustments such as better incentives, improved visibility, or alternative engagement strategies might be needed.
+
+- Question: What are the most valued features by event organizers within the platform?
+Type 3 Justification: Event organizers are key stakeholders in the app. Understanding which tools they find most useful can help refine the app’s offerings and attract more organizers to actively use the platform.
+
+## Type 4 – Data Monetization & Business Benefits (1 question)
+- Question: What event and skill-building trends can be identified from app usage data that may be valuable for universities or companies?
+Type 4 Justification: Identifying emerging trends in skill-building activities can provide valuable insights for universities, employers, and training institutions. This information could be leveraged for partnerships, sponsorships, or content curation, offering potential revenue opportunities.
+
+## Type 5 – Mixed Category (1 question)
+- Question: How does integration with social media and messaging platforms impact event participation and user retention?
+Type 5 Justification: This question combines aspects of telemetry, feature analysis, and user engagement. It helps evaluate the effectiveness of social media integrations in driving user activity. Understanding these interactions can inform future partnership opportunities, marketing strategies, and feature enhancements to maximize retention and participation.
+
 # VD Map
 
