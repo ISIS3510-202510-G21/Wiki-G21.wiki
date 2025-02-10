@@ -72,5 +72,9 @@ You can access the Context Canvas created by the team in the [following link](ht
 
 # Business Questions
 
+## Type 1 – Telemetry of the application (1 question)
+- In which platform and OS version has the app experienced the most crashes in the last 30 days?
+Type 1 Justification: This question is critical for the development team as it provides actionable insights into the app's stability across different platforms and OS versions. By identifying the specific environments where the app is most prone to crashes, the development team can prioritize troubleshooting efforts, deploy targeted fixes, and optimize performance. This type of telemetry data is indispensable for maintaining the app's reliability and ensuring a seamless user experience, ultimately reducing user churn caused by technical issues. 
+
 # VD Map
 
