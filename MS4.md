@@ -74,38 +74,38 @@ You can access the Context Canvas created by the team in the [following link](ht
 
 ## Type 1 – Telemetry of the application (1 question)
 - What is the app's crash rate across different devices and operating system versions?
- * **Type 1 Justification:** This question is essential for the development team as it provides key insights into the app’s stability across various platforms and OS versions. Identifying the devices and versions with the highest crash rates allows developers to prioritize bug fixes, optimize performance, and enhance user experience. By reducing technical failures, user frustration is minimized, preventing app uninstalls and ensuring its reliability in the market.
+**Type 1 Justification:** This question is essential for the development team as it provides key insights into the app’s stability across various platforms and OS versions. Identifying the devices and versions with the highest crash rates allows developers to prioritize bug fixes, optimize performance, and enhance user experience. By reducing technical failures, user frustration is minimized, preventing app uninstalls and ensuring its reliability in the market.
 
 ## Type 2 – Direct User Experience Improvement (4 questions)
 - What types of events are most searched and registered by users?
-Type 2 Justification: Understanding which types of events attract the most interest helps optimize event recommendations and improve user engagement. It allows for better categorization and personalization, ensuring users find relevant opportunities that match their skill-building needs.
+**Type 2 Justification: **Understanding which types of events attract the most interest helps optimize event recommendations and improve user engagement. It allows for better categorization and personalization, ensuring users find relevant opportunities that match their skill-building needs.
 
 - How many users enable and actively use push notifications for event reminders?
-Type 2 Justification: This question assesses the effectiveness of notifications in user engagement. If a low percentage of users utilize push notifications, improvements in notification design or alternative reminder methods might be necessary.
+**Type 2 Justification:** This question assesses the effectiveness of notifications in user engagement. If a low percentage of users utilize push notifications, improvements in notification design or alternative reminder methods might be necessary.
 
 - What percentage of users revisit an event’s details before registering?
-Type 2 Justification: If users frequently check an event’s information multiple times before registering, it may indicate that they need more clarity or additional details. This insight can guide content optimization to improve event conversion rates.
+**Type 2 Justification:** If users frequently check an event’s information multiple times before registering, it may indicate that they need more clarity or additional details. This insight can guide content optimization to improve event conversion rates.
 
 - What are the main factors influencing whether a registered user actually attends an event?
-Type 2 Justification: By understanding the reasons behind attendance drop-offs, the app can implement targeted solutions such as better scheduling, follow-up reminders, or incentive systems to increase event participation.
+**Type 2 Justification:** By understanding the reasons behind attendance drop-offs, the app can implement targeted solutions such as better scheduling, follow-up reminders, or incentive systems to increase event participation.
 
 ## Type 3 – Feature Analysis (3 questions)
 - What features of the app are used the least and could be removed or improved?
-Type 3 Justification: Identifying underutilized features allows for app optimization by either enhancing them to increase engagement or eliminating them to streamline the user experience. This ensures that development resources are focused on high-impact functionalities.
+**Type 3 Justification:** Identifying underutilized features allows for app optimization by either enhancing them to increase engagement or eliminating them to streamline the user experience. This ensures that development resources are focused on high-impact functionalities.
 
 - Do users actively engage with the gamification system (rewards for participating in events)?
-Type 3 Justification: Gamification is designed to drive user engagement. If users do not interact with it, adjustments such as better incentives, improved visibility, or alternative engagement strategies might be needed.
+**Type 3 Justification:** Gamification is designed to drive user engagement. If users do not interact with it, adjustments such as better incentives, improved visibility, or alternative engagement strategies might be needed.
 
 - What are the most valued features by event organizers within the platform?
-Type 3 Justification: Event organizers are key stakeholders in the app. Understanding which tools they find most useful can help refine the app’s offerings and attract more organizers to actively use the platform.
+**Type 3 Justification:** Event organizers are key stakeholders in the app. Understanding which tools they find most useful can help refine the app’s offerings and attract more organizers to actively use the platform.
 
 ## Type 4 – Data Monetization & Business Benefits (1 question)
 - What event and skill-building trends can be identified from app usage data that may be valuable for universities or companies?
-Type 4 Justification: Identifying emerging trends in skill-building activities can provide valuable insights for universities, employers, and training institutions. This information could be leveraged for partnerships, sponsorships, or content curation, offering potential revenue opportunities.
+**Type 4 Justification:** Identifying emerging trends in skill-building activities can provide valuable insights for universities, employers, and training institutions. This information could be leveraged for partnerships, sponsorships, or content curation, offering potential revenue opportunities.
 
 ## Type 5 – Mixed Category (1 question)
 - How does integration with social media and messaging platforms impact event participation and user retention?
-Type 5 Justification: This question combines aspects of telemetry, feature analysis, and user engagement. It helps evaluate the effectiveness of social media integrations in driving user activity. Understanding these interactions can inform future partnership opportunities, marketing strategies, and feature enhancements to maximize retention and participation.
+**Type 5 Justification:** This question combines aspects of telemetry, feature analysis, and user engagement. It helps evaluate the effectiveness of social media integrations in driving user activity. Understanding these interactions can inform future partnership opportunities, marketing strategies, and feature enhancements to maximize retention and participation.
 
 # VD Map
 
