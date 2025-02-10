@@ -78,7 +78,7 @@ You can access the Context Canvas created by the team in the [following link](ht
 
 ## Type 2 – Direct User Experience Improvement (4 questions)
 - What types of events are most searched and registered by users?
-**Type 2 Justification: **Understanding which types of events attract the most interest helps optimize event recommendations and improve user engagement. It allows for better categorization and personalization, ensuring users find relevant opportunities that match their skill-building needs.
+**Type 2 Justification:** Understanding which types of events attract the most interest helps optimize event recommendations and improve user engagement. It allows for better categorization and personalization, ensuring users find relevant opportunities that match their skill-building needs.
 
 - How many users enable and actively use push notifications for event reminders?
 **Type 2 Justification:** This question assesses the effectiveness of notifications in user engagement. If a low percentage of users utilize push notifications, improvements in notification design or alternative reminder methods might be necessary.
