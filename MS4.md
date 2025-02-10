@@ -74,7 +74,7 @@ You can access the Context Canvas created by the team in the [following link](ht
 
 ## Type 1 – Telemetry of the application (1 question)
 - What is the app's crash rate across different devices and operating system versions?
-* * **Type 1 Justification:** This question is essential for the development team as it provides key insights into the app’s stability across various platforms and OS versions. Identifying the devices and versions with the highest crash rates allows developers to prioritize bug fixes, optimize performance, and enhance user experience. By reducing technical failures, user frustration is minimized, preventing app uninstalls and ensuring its reliability in the market.
+ * **Type 1 Justification:** This question is essential for the development team as it provides key insights into the app’s stability across various platforms and OS versions. Identifying the devices and versions with the highest crash rates allows developers to prioritize bug fixes, optimize performance, and enhance user experience. By reducing technical failures, user frustration is minimized, preventing app uninstalls and ensuring its reliability in the market.
 
 ## Type 2 – Direct User Experience Improvement (4 questions)
 - What types of events are most searched and registered by users?
