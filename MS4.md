@@ -81,9 +81,9 @@ You can access the Context Canvas created by the team in the [following link](ht
    - **Type 2 Justification:** Understanding which types of events attract the most interest helps optimize event recommendations and improve user engagement. It allows for better categorization and personalization, ensuring users find relevant opportunities that match their skill-building needs.
 
 - How many users actively use push notifications for event reminders?
-   - **Type 2 Justification:** This question assesses the effectiveness of notifications in user engagement. If a low percentage of users utilize push notifications, improvements in notification design or alternative reminder methods might be necessary.
+   - **Type 2 Justification:** This question assesses the effectiveness of notifications in user engagement. If a low percentage of users utilize push notifications, improvements in notification design or alternative reminder methods might be necessary in order to improve the user´s experience with this feature.
 
-- What percentage of users revisit an event’s details before registering?
+- What percentage of users visit an event’s details before registering?
    - **Type 2 Justification:** If users frequently check an event’s information multiple times before registering, it may indicate that they need more clarity or additional details. This insight can guide content optimization to improve event conversion rates.
 
 - What are the main factors influencing whether a registered user actually attends an event?
