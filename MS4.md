@@ -100,8 +100,8 @@ You can access the Context Canvas created by the team in the [following link](ht
    - **Type 3 Justification:** Event organizers are key stakeholders in the app. Understanding which tools they find most useful can help refine the app’s offerings and attract more organizers to actively use the platform.
 
 ## Type 4 – Data Monetization & Business Benefits (1 question)
-- What event and skill-building trends can be identified from app usage data that may be valuable for universities or companies?
-   - **Type 4 Justification:** Identifying emerging trends in skill-building activities can provide valuable insights for universities, employers, and training institutions. This information could be leveraged for partnerships, sponsorships, or content curation, offering potential revenue opportunities.
+- What skills are most frequently associated with the highest-attended events?
+   - **Type 4 Justification:** Identifying which skills are linked to the most popular events provides valuable insights into current learning trends and professional interests. This information can be leveraged by universities, employers, and training institutions to align their offerings with industry demands, develop targeted programs, and explore partnership or sponsorship opportunities. Understanding these trends also helps position the app as a key resource for skill development.
 
 ## Type 5 – Mixed Category (1 question)
 - How does integration with social media and messaging platforms impact event participation and user retention?
