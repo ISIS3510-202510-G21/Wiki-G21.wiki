@@ -93,8 +93,8 @@ You can access the Context Canvas created by the team in the [following link](ht
 - What features of the app are used the least and could be removed or improved?
    - **Type 3 Justification:** Identifying underutilized features allows for app optimization by either enhancing them to increase engagement or eliminating them to streamline the user experience. This ensures that development resources are focused on high-impact functionalities.
 
-- Do users actively engage with the gamification system (rewards for participating in events)?
-   - **Type 3 Justification:** Gamification is designed to drive user engagement. If users do not interact with it, adjustments such as better incentives, improved visibility, or alternative engagement strategies might be needed.
+- What is the most common user action within the app, and how does it impact overall engagement?
+   - **Type 3 Justification:** Identifying the most frequent user actions helps understand how users interact with the app and which features drive engagement. This insight allows the development team to optimize the user experience, enhance key functionalities, and refine less-used features to better align with user behavior and expectations.
 
 - What are the most valued features by event organizers within the platform?
    - **Type 3 Justification:** Event organizers are key stakeholders in the app. Understanding which tools they find most useful can help refine the app’s offerings and attract more organizers to actively use the platform.
