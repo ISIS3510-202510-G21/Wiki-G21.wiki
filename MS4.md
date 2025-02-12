@@ -108,4 +108,5 @@ You can access the Context Canvas created by the team in the [following link](ht
    - **Type 5 Justification:** This question combines aspects of user experience and feature analysis. It helps evaluate the effectiveness of AI-based recommendations in driving student engagement and event participation. Understanding how users interact with this feature can inform improvements in usability, ensuring they provide real value and are intuitive to use. Additionally, analyzing engagement trends can guide decisions on feature expansion, modification, or potential removal, ensuring that development efforts are focused on elements that enhance participation. These insights support strategic enhancements that maximize user satisfaction and optimize the app’s networking experience.
 
 # VD Map
+![AIL3 - VD MAP](https://github.com/user-attachments/assets/f1bd9e7d-17c9-4c7d-a895-2f87ebbe1edf)
 
