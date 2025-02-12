@@ -73,8 +73,8 @@ You can access the Context Canvas created by the team in the [following link](ht
 # Business Questions
 
 ## Type 1 – Telemetry of the application (1 question)
-- What is the app's crash rate across different devices and operating system versions?
-   - **Type 1 Justification:** FALTA
+- Which app feature experiences the most crashes or unexpected failures?
+   - **Type 1 Justification:** This question is essential for identifying the most crash-prone feature in the app, allowing the development team to prioritize fixes and improvements in critical functionalities. By reducing errors in the most problematic sections, the overall stability of the app is optimized, enhancing user experience and lowering the abandonment rate.
 
 ## Type 2 – Direct User Experience Improvement (4 questions)
 - What types of events are most searched and registered by users?
