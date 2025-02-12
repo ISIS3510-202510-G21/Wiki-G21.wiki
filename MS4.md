@@ -87,7 +87,7 @@ You can access the Context Canvas created by the team in the [following link](ht
    - **Type 2 Justification:** If users frequently check an event’s information multiple times before registering, it may indicate that they need more clarity or additional details. This insight can guide content optimization to improve event conversion rates.
 
 - What are the main factors influencing whether a registered user actually attends an event?
-   - **Type 2 Justification:** By understanding the reasons behind attendance drop-offs, the app can implement targeted solutions such as better scheduling, follow-up reminders, or incentive systems to increase event participation.
+   - **Type 2 Justification:** This question helps identify key factors that affect user attendance, which will be used to develop a recommendation system that aligns event suggestions with these factors. By understanding what influences attendance, the app can suggest events that are more relevant and appealing to users, increasing participation and improving the overall user experience.
 
 ## Type 3 – Feature Analysis (3 questions)
 - What features of the app are used the least and could be removed or improved?
