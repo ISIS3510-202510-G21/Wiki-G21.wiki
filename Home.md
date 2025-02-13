@@ -25,11 +25,6 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 * ### [MS3](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/MS3)
 * ### [MS4](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/MS4)
 
-### **App Reports**
-
-* ### [App Report 1 (NAME) - Kotlin SubTeam]()
-* ### [App Report 1 (NAME) - Dart SubTeam]()
-
 ### **Final Deliverable**
 
 * ### [Sprint 1]()
@@ -44,11 +39,6 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 * ### [MS6]()
 * ### [MS7]()
 * ### [MS8]()
-
-### **App Reports**
-
-* ### [App Report 2 (NAME) - Kotlin SubTeam]()
-* ### [App Report 2 (NAME) - Dart SubTeam]()
 
 ### **Final Deliverable**
 
@@ -65,11 +55,6 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 * ### [MS11]()
 * ### [MS12]()
 
-### **App Reports**
-
-* ### [App Report 3 (NAME) - Kotlin SubTeam]()
-* ### [App Report 3 (NAME) - Dart SubTeam]()
-
 ### **Final Deliverable**
 
 * ### [Sprint 3]()
@@ -84,11 +69,6 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 * ### [MS14]()
 * ### [MS15]()
 * ### [MS16]()
-
-### **App Reports**
-
-* ### [App Report 4 (NAME) - Kotlin SubTeam]()
-* ### [App Report 4 (NAME) - Dart SubTeam]()
 
 ### **Final Deliverable**
 
