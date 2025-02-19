@@ -154,6 +154,90 @@ These insights helped us define key user needs, motivations, goals and pain poin
 
 # Functional Scenarios
 
+1. Volunteer organizer creates a free event
+
+User Story: As a university professor, I want to create a free workshop event, so that students can learn about contract law.
+Persona: Maria, a university professor, wants to host a free workshop on contract law.
+Execution Context: Maria logs into the app and navigates to the "Create Event" section.
+System Reaction: The app provides a simple form where Maria fills in details like event name, date, location, and description. She marks it as "Free" and submits it. The system confirms creation and makes the event discoverable to users.
+
+2. Paid organizer sets up premium event
+
+User Story: As a career coach, I want to create a paid event, so that I can offer premium content and charge attendees.
+Persona: Alejandra, a career coach, wants to organize a paid webinar on negotiation skills.
+Execution Context: Alejandra selects "Create Paid Event," sets the price, and chooses available payment methods.
+System Reaction: The app validates pricing information and generates a secure payment link. Once submitted, the event is listed under "Upcoming Paid Events."
+
+3. Free attendee registers for an event
+
+User Story: As a student, I want to register for a free event, so that I can learn new skills at no cost.
+Persona: Juliana, a law student, wants to attend Maria’s contract law workshop.
+Execution Context: Juliana searches for free law-related events and finds Maria’s workshop.
+System Reaction: The app allows Juliana to register with a single tap. She receives a confirmation email and the event is added to her mobile calendar.
+
+4. Paid attendee purchases a ticket
+
+User Story: As a professional, I want to purchase a ticket for a paid event, so that I can gain valuable insights from experts.
+Persona: David, a young professional, wants to attend Alex’s paid webinar.
+Execution Context: David clicks "Register", selects a payment method, and completes the transaction.
+System Reaction: The app processes the payment securely, confirms the booking, and sends an e-ticket via email.
+
+5. AI-Driven event recommendation
+
+User Story: As a user, I want to receive event recommendations, so that I can easily find events that match my interests.
+Persona: Laura, a marketing graduate, is looking for career development events.
+Execution Context: Laura logs into the app and explores suggested events.
+System Reaction: The app analyzes her interests and past attendance, then recommends relevant events. Laura clicks on a suggestion to register.
+
+6. Organizers send targeted notifications
+
+User Story: As an event organizer, I want to send notifications to attendees, so that I can remind them about the event and increase participation.
+Persona: Marcelo, a business strategist, wants to remind attendees about his webinar.
+Execution Context: Marcelo accesses the event dashboard and selects "Send Reminder."
+System Reaction: The app sends push notifications and emails to all registered attendees.
+
+7. Attendees check-in at an event
+
+User Story: As an attendee, I want to check in at an event, so that my attendance is recorded and I can access the venue.
+Persona: Emma, a workshop attendee, arrives at the venue.
+Execution Context: Emma opens the app and taps "Check-In" using a QR code at the event entrance.
+System Reaction: The app verifies her registration and marks her attendance.
+
+8. Organizers collect event feedback
+
+User Story: As an event organizer, I want to collect feedback, so that I can improve future events based on attendee experiences.
+Persona: Maria, the professor, wants feedback on her contract law workshop.
+Execution Context: After the event, Maria activates the "Collect Feedback" feature.
+System Reaction: The app sends attendees a short survey via push notifications and emails.
+
+9. Social media sharing for event promotion
+
+User Story: As an event organizer, I want to share my event on social media, so that I can reach a wider audience and increase attendance.
+Persona: Alejandra, the career coach, wants to reach more attendees for his webinar.
+Execution Context: Alejandra taps "Share" and selects LinkedIn.
+System Reaction: The app generates a shareable post with event details and a registration link.
+
+10. Users search and filter events
+
+User Story: As a professional, I want to search and filter events, so that I can find the most relevant events quickly.
+Persona: Daniel, a working professional, is looking for weekend leadership workshops.
+Execution Context: Daniel applies filters for “Leadership,” “Paid,” and “Weekends.”
+System Reaction: The app displays only events that match his criteria.
+
+11. Organizers manage event attendance in real time
+
+User Story: As an event organizer, I want to track attendance in real time, so that I can monitor engagement and manage event logistics effectively.
+Persona: Luisa, an event coordinator, wants to monitor check-ins for a seminar.
+Execution Context: Luisa opens the event dashboard and views attendance statistics.
+System Reaction: The app updates in real-time, showing checked-in attendees and pending arrivals.
+
+12. Attendees sync events with mobile calendar
+
+User Story: As a student, I want to sync events with my phone’s calendar, so that I can easily manage my schedule and receive reminders.
+Persona: Jacobo, a student, wants to keep track of his registered events on his phone.
+Execution Context: Jacobo enables calendar sync in the app settings.
+System Reaction: The app automatically adds registered events to Jacob’s mobile calendar and sets reminders based on event start times.
+
 ---
 
 # Quality Scenarios
