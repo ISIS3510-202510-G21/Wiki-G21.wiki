@@ -18,6 +18,8 @@
    - [Type 4 - Data Monetization & Business Benefits (2 questions)](#type-4--data-monetization-&-business-benefits-2-questions)
    - [Type 5 - Mixed Category (2 questions)](#type-5--mixed-category-2-questions)
 7. [VD Map](#vd-map)
+8. [Functional Scenarios](#functional-scenarios)
+9. [Quality Scenarios](#quality-scenarios)
 
 ---
 
@@ -68,3 +70,13 @@
 ---
 
 # VD Map
+
+---
+
+# Functional Scenarios
+
+---
+
+# Quality Scenarios
+
+---
