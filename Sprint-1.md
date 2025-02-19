@@ -6,6 +6,7 @@
    - [Revenue Model](#revenue-model)
    - [Value Proposal](#value-proposal)
 2. [Problems-Alternatives-Solutions (PAS) Diagram](#problems-alternatives-solutions-pas-diagram)
+3. [Context Canvas](#context-canvas)
 
 ---
 
@@ -22,3 +23,7 @@
 ---
 
 # Problems-Alternatives-Solutions (PAS) Diagram
+
+---
+
+# Context Canvas
