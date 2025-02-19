@@ -17,6 +17,7 @@
    - [Type 3 - Feature Analysis (4 questions)](#type-3--feature-analysis-4-questions)
    - [Type 4 - Data Monetization & Business Benefits (2 questions)](#type-4--data-monetization-&-business-benefits-2-questions)
    - [Type 5 - Mixed Category (2 questions)](#type-5--mixed-category-2-questions)
+7. [VD Map](#vd-map)
 
 ---
 
@@ -66,3 +67,4 @@
 
 ---
 
+# VD Map
