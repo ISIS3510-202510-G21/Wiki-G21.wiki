@@ -48,6 +48,14 @@
 
 ## Prospective Personas
 
+### Persona 1 - Users who want to participate in activities without paying
+
+### Persona 2 - Users who are willing to pay for activities
+
+### Persona 3 - Users who voluntarily offer free activities
+
+### Persona 4 - Users or organizations that charge for activities
+
 ## Analytics Persona
 
 ---
