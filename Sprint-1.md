@@ -154,6 +154,15 @@ These insights helped us define key user needs, motivations, goals and pain poin
 
 # Functional Scenarios
 
+This section provides 12 functional scenarios that demonstrate how different users interact with the app. Each scenario follows a user-centric design thinking approach, ensuring that functionalities align with real user needs.  
+
+Each scenario includes:  
+- **User Story**: A short description of the user's goal.  
+- **Persona & Context**: A relatable user persona and their journey.  
+- **System Reaction**: How the app responds to the user's actions.  
+
+These scenarios provide a clear view of the app’s core functionalities, helping to refine user experience and system behavior.  
+
 | **#** | **Scenario** | **User Story** | **Persona & Context** | **System Reaction** |
 |---|---|---|---|---|
 | 1 | **Volunteer Organizer Creates a Free Event** | As a university professor, I want to create a free workshop event, so that students can learn about contract law. | Maria, a university professor, logs into the app and navigates to "Create Event." | The app provides a form where Maria fills in event details, marks it as "Free," and submits. The event becomes discoverable. |
