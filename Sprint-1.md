@@ -7,6 +7,9 @@
    - [Value Proposal](#value-proposal)
 2. [Problems-Alternatives-Solutions (PAS) Diagram](#problems-alternatives-solutions-pas-diagram)
 3. [Context Canvas](#context-canvas)
+4. [Personas](#personas)
+   - [Prospective Personas](#prospective-personas)
+   - [Analytics Persona](#analytics-persona)
 
 ---
 
@@ -27,3 +30,14 @@
 ---
 
 # Context Canvas
+
+---
+
+# Personas
+
+## Prospective Personas
+
+## Analytics Persona
+
+---
+
