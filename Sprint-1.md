@@ -20,6 +20,7 @@
 7. [VD Map](#vd-map)
 8. [Functional Scenarios](#functional-scenarios)
 9. [Quality Scenarios](#quality-scenarios)
+10. [Ethics Video](#ethics-video)
 
 ---
 
@@ -80,3 +81,5 @@
 # Quality Scenarios
 
 ---
+
+# Ethics Video
