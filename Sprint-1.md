@@ -15,6 +15,13 @@
      - [Persona 4 - Users or organizations that charge for activities](#persona-4---users-or-organizations-that-charge-for-activities)
    - [Analytics Persona](#analytics-persona)
 5. [Empathy Maps](#empathy-maps)
+   - [Empathy Map - Juan, 19 years old, Bachelor’s Student - Camila Luna](#empathy-map---juan-19-years-old-bachelors-student---camila-luna)
+   - [Empathy Map - Sofia, 36 years old, Training Company Employee - Nicolás Rincón](#empathy-map---sofia-36-years-old-training-company-employee---nicolas-rincon)
+   - [Empathy Map - Juan Esteban, 23 years old, Law Student - Juan Manuel Jáuregui](#empathy-map---juan-esteban-23-years-old-law-student---juan-manuel-jauregui)
+   - [Empathy Map - Sofia, 18 years old, Systems Engineering Student - Andrés Pérez](#empathy-map---sofia-18-years-old-systems-engineering-student---andres-perez)
+   - [Empathy Map - Andrea López, 21 years old, Administration Student - Juana Morales](#empathy-map---andrea-lopez-21-years-old-administration-student---juana-morales)
+   - [Empathy Map - Isabella, 20 years old, Environmental Engineering Student - Daniela Camacho](#empathy-map---isabella-20-years-old-environmental-engineering-student---daniela-camacho)
+   - [Conclusion](#conclusion)
 6. [Business Questions](#business-questions)
    - [Type 1 - Telemetry of the Application (2 questions)](#type-1---telemetry-of-the-application-2-questions)
    - [Type 2 - Direct User Experience Improvement (4 questions)](#type-2---direct-user-experience-improvement-4-questions)
@@ -86,31 +93,31 @@ Made by: Camila Luna and Nicolás Rincón
 
 To ensure that our **Student Networking & Collaboration App** effectively addresses students' needs, we created many **Empathy Maps** based on real student and event organizers experiences. This framework helps us understand **what users think, see, feel, and do** in relation to extracurricular activities and networking.
 
-## **Empathy Map - Juan, 19 years old, Bachelor’s Student - Camila Luna**
+## Empathy Map - Juan, 19 years old, Bachelor’s Student - Camila Luna
 * [Empathy Map - Juan Luna](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738675761656/96a3f92206d7bdae8bd9926a3e876c1ad03f9742?sender=ue6957ed0a6af324f41564269)
 ![Empathy Map - Juan Luna](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20map_2025-02-07_15-03-08.png)
 
-## **Empathy Map - Sofia, 36 years old, Training Company Employee - Nicolás Rincón**
+## Empathy Map - Sofia, 36 years old, Training Company Employee - Nicolás Rincón
 
 * [Empathy Map - Sofía Martínez](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738731768035/10506351d8532118d3587bdb123917b32d0de6cc?sender=u6f650ccd6755fb790bb35274)
 ![Nicolás Rincón Empathy Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20map%20-%20NRS%20v2.png)
 
-## **Empathy Map - Juan Esteban, 23 years old, Law Student - Juan Manuel Jáuregui**
+## Empathy Map - Juan Esteban, 23 years old, Law Student - Juan Manuel Jáuregui
 
 * [Empathy Map - Juan Esteban Castañeda](https://app.mural.co/t/construcciondeaplicacionesmo4271/m/construcciondeaplicacionesmo4271/1738684010005/7a3e3c3e4fef962a4980cee0f0ad9f726d8eefae?sender=ub924ae2588e9268c16221440)
 ![Juan Manuel Jauregui Empathy Map](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS3/Empathy%20Map%20-%20JMJ%20v1.png)
 
-## **Empathy Map - Sofia, 18 years old, Systems Engineering Student - Andrés Pérez**
+## Empathy Map - Sofia, 18 years old, Systems Engineering Student - Andrés Pérez
 
 * [Empathy Map - Sofía Martínez](https://app.mural.co/t/movilesfelipe1556/m/movilesfelipe1556/1738683175899/c09dfe51593785915cd8e25d185ad7c797d2dd0c?sender=u4d96dca2a52dc89f15f85865)
 ![Empathy map - Sofía Martínez_2025-02-04_18-25-45](https://github.com/user-attachments/assets/9e9cd7bd-6370-43a8-8e47-a4ff2e1b0c19)
 
-## **Empathy Map - Andrea López, 21 years old, Administration Student - Juana Morales**
+## Empathy Map - Andrea López, 21 years old, Administration Student - Juana Morales
 
 * [Empathy Map - Andrea López](https://app.mural.co/t/mobileappsg21s21846/m/mobileappsg21s21846/1738616024066/510db8344ce0d4b4647d9513f280723786205ae9?sender=ue8070dbcdfd79ce123184758)
 ![Juana Morales - Empathy Map_2025-02-06_17-17-24](https://github.com/user-attachments/assets/c8671412-6ad2-4d8e-813a-9a2e88a9c390)
 
-## **Empathy Map - Isabella, 20 years old, Environmental Engineering student - Daniela Camacho**
+## Empathy Map - Isabella, 20 years old, Environmental Engineering Student - Daniela Camacho
 * [Empathy Map - Isabella Cabrales](https://app.mural.co/t/workspace84408/m/workspace84408/1738707406089/fede3073f4fe036201f3cf16330ff561f9f53f69?sender=u6fe02a801fd89f1c077e7614)
 ![Empathy map Template_2025-02-07_03-16-20](https://github.com/user-attachments/assets/6c22d3db-c415-4126-b59e-07323fa842e1)
 
