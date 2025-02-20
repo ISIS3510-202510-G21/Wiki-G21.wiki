@@ -67,8 +67,6 @@ This app should ensure free access for users attending unpaid events while provi
 ## Revenue Model
 To ensure the **sustainability and scalability** of the platform while maintaining accessibility for users who seek **free and paid skill-development opportunities**, the app will generate revenue through a **multi-tiered monetization strategy** focused on **event organizers**. The revenue model consists of **three key components**:
 
----
-
 ## 1. Event Posting Fee
 ### **Description**  
 Organizers are required to pay a **small fee** to post an event on the platform. This ensures that only serious event hosts list their opportunities, reducing spam and maintaining the quality of listings.
@@ -81,7 +79,6 @@ Organizers are required to pay a **small fee** to post an event on the platform.
 - Ensures a steady stream of revenue while keeping costs low for individual organizers.
 - Provides an incentive for event organizers to opt for premium visibility, increasing event reach.
 
----
 
 ## 2. Visibility Boost Fee
 ### **Description**  
@@ -98,7 +95,6 @@ Organizers can **pay for increased visibility** within the app, ensuring their e
 - Provides a **flexible pricing model** that accommodates both small-scale and large-scale events.  
 - Helps the platform generate revenue without creating a financial barrier for smaller organizers.  
 
----
 
 ## 3. Ticket Sales Commission
 ### **Description**  
@@ -114,7 +110,6 @@ For paid events, the app takes a **commission** on each ticket sold through the 
 - The **commission-based model aligns the platform’s success with event success**, creating a **shared incentive for growth**.  
 - Organizers benefit from **seamless payment processing and financial tracking**, reducing administrative burdens.  
 
----
 
 ## Value Proposal
 
