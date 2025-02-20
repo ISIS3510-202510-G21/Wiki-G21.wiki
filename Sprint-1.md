@@ -219,6 +219,18 @@ These scenarios provide a clear view of the app’s core functionalities, helpin
 
 # Quality Scenarios
 
+This section presents 12 quality scenarios that address key performance, usability, accessibility, security, and reliability concerns for the app. These scenarios are designed to anticipate real-world conditions and ensure a seamless user experience under different circumstances.
+
+Each scenario includes:
+
+- Scenario Name: A brief description of the specific challenge.
+- Quality Attributes: Quality attributes involved in the scenario.
+- App Status & Context: The current state of the app when the scenario occurs.
+- Changes in the Context: External conditions that affect the system’s behavior (includes what the persona is doing).
+- System Reaction: How the system reacts to changes in context
+
+These scenarios help identify potential risks and optimize the app's robustness, ensuring it performs properly under various conditions while delivering a consistent and reliable experience to users. 
+
 |  **#** |                      **Scenario**                     |         **Quality attributes**         |                                                   **App status and context**                                                  |                                                              **Changes in the context**                                                             |                                                                                     **System reaction**                                                                                    |
 |:------:|:-----------------------------------------------------:|:--------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |  **1** |     **Limited Internet Access for Event Browsing**    | Connectivity, Resilience, Usability    | The user is browsing upcoming events in the app, checking details and deciding which to attend.                               | The user enters an area with a poor internet connection (e.g., a subway station), making event details load slowly or not at all.                   | The app preloads event details when an internet connection is available, enabling offline browsing of previously accessed events. A notification informs the user of limited connectivity. |
