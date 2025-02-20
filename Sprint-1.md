@@ -71,11 +71,11 @@ To ensure the **sustainability and scalability** of the platform while maintaini
 **Description**  
 Organizers are required to pay a **small fee** to post an event on the platform. This ensures that only serious event hosts list their opportunities, reducing spam and maintaining the quality of listings.
 
-**Pricing Structure**
+**Pricing Structure:**
 - **Basic Listing – $5 per event** → The event appears in the platform's event catalog and is searchable by users.  
 - **Premium Listing – $15 per event** → The event is highlighted in search results, receives increased visibility in relevant categories, and appears in a "Featured" section.
 
-**Rationale**
+**Rationale:**
 - Ensures a steady stream of revenue while keeping costs low for individual organizers.
 - Provides an incentive for event organizers to opt for premium visibility, increasing event reach.
 
@@ -84,13 +84,13 @@ Organizers are required to pay a **small fee** to post an event on the platform.
 **Description**  
 Organizers can **pay for increased visibility** within the app, ensuring their events appear prominently in **recommended sections, featured spots, and push notifications**.
 
-**Pricing Tiers**
+**Pricing Tiers:**
 - **Standard Visibility** *(Included in posting fee)* – Event appears in chronological order within its category.  
 - **Boosted Visibility – $10 per week** – Prioritized in search results and category pages.  
 - **Featured Event – $25 per week** – Highlighted on the homepage, recommended to targeted users based on their interests.  
 - **Exclusive Promotion – $50 per week** – Includes push notifications to interested users, top placement in user feeds, and optional social media promotion.  
 
-**Rationale**
+**Rationale:**
 - Allows event organizers to **control their marketing budget** and optimize exposure.  
 - Provides a **flexible pricing model** that accommodates both small-scale and large-scale events.  
 - Helps the platform generate revenue without creating a financial barrier for smaller organizers.  
@@ -100,12 +100,12 @@ Organizers can **pay for increased visibility** within the app, ensuring their e
 **Description**  
 For paid events, the app takes a **commission** on each ticket sold through the platform. This ensures that revenue scales with event success.
 
-**Proposed Commission Structure**
+**Proposed Commission Structure:**
 - **10% commission on tickets under $10**  
 - **8% commission on tickets between $10 - $50**  
 - **5% commission on tickets above $50**  
 
-**Rationale**
+**Rationale:**
 - A **tiered commission** structure encourages event organizers to host **higher-value events** while keeping costs reasonable for smaller workshops.  
 - The **commission-based model aligns the platform’s success with event success**, creating a **shared incentive for growth**.  
 - Organizers benefit from **seamless payment processing and financial tracking**, reducing administrative burdens.  
