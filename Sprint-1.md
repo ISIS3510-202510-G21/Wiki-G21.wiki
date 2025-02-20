@@ -206,7 +206,8 @@ These insights helped us define key user needs, motivations, goals and pain poin
 
 # Business Questions
 
-## Type 1 – Telemetry of the application (2 questions)
+## Type 1 – Telemetry of the Application (2 questions)
+
 - Which app feature experiences the most crashes or unexpected failures?
    - **Type 1 Justification:** This question is essential for identifying the most crash-prone feature in the app, allowing the development team to prioritize fixes and improvements in critical functionalities. By reducing errors in the most problematic sections, the overall stability of the app is optimized, enhancing user experience and lowering the abandonment rate.
 
@@ -214,6 +215,7 @@ These insights helped us define key user needs, motivations, goals and pain poin
    - **Type 1 Justification:** This question helps identify performance bottlenecks within the app, allowing the development team to prioritize optimizations and improve response times. Slow features can negatively impact user experience and engagement, leading to frustration and potential drop-off. By identifying these delays, the team can make targeted improvements to ensure a smoother and more efficient app experience.
 
 ## Type 2 – Direct User Experience Improvement (4 questions)
+
 - What types of events are most searched and then registered by users?
    - **Type 2 Justification:** Understanding which types of events attract the most interest helps optimize event recommendations and improve user engagement. It allows for better categorization and personalization, ensuring users find relevant opportunities that match their skill-building needs.
 
@@ -227,6 +229,7 @@ These insights helped us define key user needs, motivations, goals and pain poin
    - **Type 2 Justification:** This question helps identify key factors that affect user attendance, which will be used to develop a recommendation system that aligns event suggestions with these factors. By understanding what influences attendance, the app can suggest events that are more relevant and appealing to users, increasing participation and improving the overall user experience.
 
 ## Type 3 – Feature Analysis (4 questions)
+
 - What features of the app are used the least and could be removed or improved?
    - **Type 3 Justification:** Identifying underutilized features allows for app optimization by either enhancing them to increase engagement or eliminating them to streamline the user experience. This ensures that development resources are focused on high-impact functionalities.
 
@@ -240,6 +243,7 @@ These insights helped us define key user needs, motivations, goals and pain poin
    - **Type 3 Justification:** This question helps assess whether event organizers actively use tracking and feedback tools to measure event success. If engagement with these features is low, it may indicate a need for better visibility, usability improvements, or additional incentives to encourage usage. Understanding how these tools are used can help refine them to better meet organizers' needs, ensuring they provide real value.
 
 ## Type 4 – Data Monetization & Business Benefits (2 questions)
+
 - What skills are most frequently associated with the highest-attended events?
    - **Type 4 Justification:** Identifying which skills are linked to the most popular events provides valuable insights into current learning trends and professional interests. This information can be leveraged by universities, employers, and training institutions to align their offerings with industry demands, develop targeted programs, and explore partnership or sponsorship opportunities. Understanding these trends also helps position the app as a key resource for skill development.
 
@@ -247,6 +251,7 @@ These insights helped us define key user needs, motivations, goals and pain poin
    - **Type 4 Justification:** Understanding which event categories drive the most participation helps identify potential sponsorship and funding opportunities. Organizations looking to support skill-building initiatives can use this data to align their contributions with high-impact events, benefiting both sponsors and users. This insight enables the platform to strategically position events for monetization while enhancing educational and networking opportunities.
 
 ## Type 5 – Mixed Category (2 questions)
+
 - How do AI-based recommendations influence student engagement and event participation rates?
    - **Type 5 Justification:** This question combines aspects of user experience and feature analysis. It helps evaluate the effectiveness of AI-based recommendations in driving student engagement and event participation. Understanding how users interact with this feature can inform improvements in usability, ensuring they provide real value and are intuitive to use. Additionally, analyzing engagement trends can guide decisions on feature expansion, modification, or potential removal, ensuring that development efforts are focused on elements that enhance participation. These insights support strategic enhancements that maximize user satisfaction and optimize the app’s networking experience.
 
