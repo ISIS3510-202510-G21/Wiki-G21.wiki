@@ -206,7 +206,7 @@ These insights helped us define key user needs, motivations, goals and pain poin
 
 # Business Questions
 
-## Type 1 – Telemetry of the application (2 question)
+## Type 1 – Telemetry of the application (2 questions)
 - Which app feature experiences the most crashes or unexpected failures?
    - **Type 1 Justification:** This question is essential for identifying the most crash-prone feature in the app, allowing the development team to prioritize fixes and improvements in critical functionalities. By reducing errors in the most problematic sections, the overall stability of the app is optimized, enhancing user experience and lowering the abandonment rate.
 
@@ -239,14 +239,14 @@ These insights helped us define key user needs, motivations, goals and pain poin
 - How often do event organizers use the attendee tracking and feedback collection tools?
    - **Type 3 Justification:** This question helps assess whether event organizers actively use tracking and feedback tools to measure event success. If engagement with these features is low, it may indicate a need for better visibility, usability improvements, or additional incentives to encourage usage. Understanding how these tools are used can help refine them to better meet organizers' needs, ensuring they provide real value.
 
-## Type 4 – Data Monetization & Business Benefits (2 question)
+## Type 4 – Data Monetization & Business Benefits (2 questions)
 - What skills are most frequently associated with the highest-attended events?
    - **Type 4 Justification:** Identifying which skills are linked to the most popular events provides valuable insights into current learning trends and professional interests. This information can be leveraged by universities, employers, and training institutions to align their offerings with industry demands, develop targeted programs, and explore partnership or sponsorship opportunities. Understanding these trends also helps position the app as a key resource for skill development.
 
 - What event categories generate the highest user engagement and could attract external sponsorships?
    - **Type 4 Justification:** Understanding which event categories drive the most participation helps identify potential sponsorship and funding opportunities. Organizations looking to support skill-building initiatives can use this data to align their contributions with high-impact events, benefiting both sponsors and users. This insight enables the platform to strategically position events for monetization while enhancing educational and networking opportunities.
 
-## Type 5 – Mixed Category (2 question)
+## Type 5 – Mixed Category (2 questions)
 - How do AI-based recommendations influence student engagement and event participation rates?
    - **Type 5 Justification:** This question combines aspects of user experience and feature analysis. It helps evaluate the effectiveness of AI-based recommendations in driving student engagement and event participation. Understanding how users interact with this feature can inform improvements in usability, ensuring they provide real value and are intuitive to use. Additionally, analyzing engagement trends can guide decisions on feature expansion, modification, or potential removal, ensuring that development efforts are focused on elements that enhance participation. These insights support strategic enhancements that maximize user satisfaction and optimize the app’s networking experience.
 
