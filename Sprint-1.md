@@ -39,6 +39,8 @@
 
 ## Selected Problem
 
+**Problem: ** The lack of opportunities for students in the university context to develop practical skills outside their academic programs.
+
 There are limited opportunities for students in the University context to develop practical skills outside their academic programs. Skills like leadership, teamwork, coding, public speaking, or entrepreneurship are crucial for career readiness and professional growth, yet there is no centralized platform that helps to find workshops, competitions, or projects to enhance these abilities. Extending this scenario outside of the student-only scope, people do not necessarily know others who share their vision and interest regarding skill-development outside of a career path or even complementary to it. As a result, there is little to no engagement and participation in events or courses that are hosted in order to help in the development and enhancement of several of the aforementioned skills. In fact, some of these events are poorly communicated or promoted to audiences that may have little or no interest in them at all.
 
 ## Our Solution
