@@ -262,6 +262,9 @@ These insights helped us define key user needs, motivations, goals and pain poin
 
 # VD Map
 
+![AIL3_-_VD_MAP_(1) 1](https://github.com/user-attachments/assets/f60d6e34-ed49-4225-8666-d870fc4b7e93)
+
+
 ---
 
 # Functional Scenarios
