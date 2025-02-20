@@ -223,11 +223,11 @@ This section presents 12 quality scenarios that address key performance, usabili
 
 Each scenario includes:
 
-- Scenario Name: A brief description of the specific challenge.
-- Quality Attributes: Quality attributes involved in the scenario.
-- App Status & Context: The current state of the app when the scenario occurs.
-- Changes in the Context: External conditions that affect the system’s behavior (includes what the persona is doing).
-- System Reaction: How the system reacts to changes in context
+- **Scenario Name:** A brief description of the specific challenge.
+- **Quality Attributes:** Quality attributes involved in the scenario.
+- **App Status & Context:** The current state of the app when the scenario occurs.
+- **Changes in the Context:** External conditions that affect the system’s behavior (includes what the persona is doing).
+- **System Reaction:** How the system reacts to changes in context
 
 These scenarios help identify potential risks and optimize the app's robustness, ensuring it performs properly under various conditions while delivering a consistent and reliable experience to users. 
 
