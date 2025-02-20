@@ -2,7 +2,6 @@
 
 1. [Proposed Solution](#proposed-solution)
    - [Selected Problem](#selected-problem)
-There are limited opportunities for students in the University context to develop practical skills outside their academic programs. Skills like leadership, teamwork, coding, public speaking, or entrepreneurship are crucial for career readiness and professional growth, yet there is no centralized platform that helps to find workshops, competitions, or projects to enhance these abilities. Extending this scenario outside of the student-only scope, people do not necessarily know others who share their vision and interest regarding skill-development outside of a career path or even complementary to it. As a result, there is little to no engagement and participation in events or courses that are hosted in order to help in the development and enhancement of several of the aforementioned skills. In fact, some of these events are poorly communicated or promoted to audiences that may have little or no interest in them at all.
    - [Our Solution](#our-solution)
    - [Revenue Model](#revenue-model)
    - [Value Proposal](#value-proposal)
@@ -40,7 +39,28 @@ There are limited opportunities for students in the University context to develo
 
 ## Selected Problem
 
+There are limited opportunities for students in the University context to develop practical skills outside their academic programs. Skills like leadership, teamwork, coding, public speaking, or entrepreneurship are crucial for career readiness and professional growth, yet there is no centralized platform that helps to find workshops, competitions, or projects to enhance these abilities. Extending this scenario outside of the student-only scope, people do not necessarily know others who share their vision and interest regarding skill-development outside of a career path or even complementary to it. As a result, there is little to no engagement and participation in events or courses that are hosted in order to help in the development and enhancement of several of the aforementioned skills. In fact, some of these events are poorly communicated or promoted to audiences that may have little or no interest in them at all.
+
 ## Our Solution
+
+Our solution is a mobile app designed to connect users and organizers interactively through a centralized platform for free and paid skill-development events (and courses). The app caters to four main types of users:  
+
+1. **Volunteer organizers** – host free events.  
+2. **Paid organizers** – charge for event participation.  
+3. **Free event attendees** – join events without cost.  
+4. **Paid event attendees** – register for premium events.  
+
+### Features & Functionality:
+- **Event Creation & Management**: Organizers can create events using a simple form and specify whether the event is free or paid.  
+- **Personalized Discovery**: Users can find events based on their preferences with AI-driven recommendations.  
+- **One-Tap Registration**: Seamless registration process for users with mobile calendar integration.  
+- **Payment Processing**: Secure handling of payments for paid events.  
+- **Engagement Tools**: Organizers can send targeted notifications and promotions to maximize attendance.  
+- **Attendance & Feedback Tracking**: Organizers can monitor participation and collect feedback for event improvements.  
+- **Social Media & Platform Integrations**: The app connects with LinkedIn, university systems, and social media to enhance networking opportunities.  
+
+This app should ensure free access for users attending unpaid events while providing valuable tools for organizers to improve event visibility, audience engagement, and overall impact.
+
 
 ## Revenue Model
 
