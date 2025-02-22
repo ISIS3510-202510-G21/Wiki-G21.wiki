@@ -117,11 +117,34 @@ For paid events, the app takes a **commission** on each ticket sold through the 
 
 ---
 
-# Problems-Alternatives-Solutions (PAS) Diagram
+# Problems-Alternative-Solutions (PAS) Diagram
+
+The Problems-Alternative-Solutions (PAS) diagram helps understand user challenges, their current approaches to solving them, and how the app can provide a more effective solution.
+
+## PAS Table
+| **Problem** | **Alternative** | **Solution** |
+|---------|------------|----------|
+| Users struggle to find relevant networking opportunities that align with their career goals. | They manually browse event listings and attempt to connect with people through social media. | Implement AI-driven event and networking recommendations based on interests and career paths. |
+| Users find it difficult to keep track of upcoming events. | They rely on personal notes, external calendar apps, or try to remember event details. | Provide in-app calendar integration and personalized event reminders to keep them engaged. |
+| Event organizers have difficulty attracting participants, especially for paid events. | They rely on university announcements and social media, but engagement remains low. | Use targeted notifications and AI-powered event promotion to reach users most likely to attend. |
+| Users often register for events but forget to attend due to lack of reminders. | They set personal reminders on their phones, which are often ignored. | Implement automated push notifications and in-app reminders to increase attendance. |
+| People struggle to connect with like-minded peers beyond events. | They exchange contact details manually, but conversations rarely continue after the event. | Offer a smart networking feature that suggests connections and facilitates post-event interactions. |
+| Users want to see the value of attending an event before committing. | They rely on word-of-mouth recommendations, which are not always reliable. | Provide user reviews, past event highlights, and speaker ratings within the app. |
+| Attendees face difficulties in finding event locations or virtual meeting links. | They manually search for directions or sift through emails for meeting details. | Include integrated maps and direct meeting links within the app for seamless navigation. |
+| Organizers lack insights into attendee engagement and event success. | They collect feedback manually, leading to limited or biased responses. | Use real-time event analytics and attendee feedback tools to optimize future events. |
+| Users want more personalized event recommendations but don’t have time to search for them. | They rely on generic event lists, often missing out on relevant opportunities. | Offer personalized event feeds based on interests, past participation, and career aspirations. |
+| Attendees struggle with payment processes for paid events. | They use external payment platforms, which can be inconvenient and lead to drop-offs. | Implement secure in-app payment processing for a seamless experience. |
+| Organizers of events struggle to attract the right audience, as their events often get lost in generalized event listings. | They manually promote through WhatsApp groups and personal networks, but this is time-consuming and reaches a limited audience. | Implement interest-based filtering and smart event recommendations, ensuring users see events that match their specific skills and goals. |
+| After attending an event, attendees struggle to stay connected with speakers, organizers, or attendees, making it difficult to continue learning or networking. | They rely on manually exchanging contact information or searching for speakers/attendees on social media, which is time-consuming and often unsuccessful. | Implement post-event discussion forums and direct messaging within the app, allowing attendees to continue engaging, ask follow-up questions, and network easily. |
 
 ---
 
 # Context Canvas
+You can access the Context Canvas created by the team in the [following link](https://www.canva.com/design/DAGebdKyBG4/id0A96GBZ30qK5YodZS9Dw/view?utm_content=DAGebdKyBG4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h5eabb29421).
+
+Based on the received feedback, the context canvas was updated and complemented on the environmental conditions for the app usage by the different highlighted personas. Based on these changes, sections such as the information queried from the phone were also updated.
+
+![Context Canvas](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/ISIS3510%20-%20202510%20-%20Context%20Canva%20-%20G21.png)
 
 ---
 
