@@ -354,6 +354,7 @@ These scenarios help identify potential risks and optimize the app's robustness,
 # Ethics Video
 
 You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/pzT2tJ6EBhM) directly.
+
 [![Ethics Video - Sprint 1](https://img.youtube.com/vi/pzT2tJ6EBhM/0.jpg)](https://youtu.be/pzT2tJ6EBhM)
 
 ---
