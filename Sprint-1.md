@@ -364,6 +364,32 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 # Contribution per Team Member
 
 1. **Daniela Camacho**
+  - MS2
+     - Interview Structure for Problem #3: Food Waste (Business Perspective)
+     - Interview and Summary + Insights
+     - Contributed to Journey Map (Skill Development)
+     - Contributed to Brainstorming Process (Skill Development)
+     - Participated in Prototyping Video (Part Prototype home page)
+     
+  - MS3 
+
+     - Empathy Map (Isabella Cabrales, 20 years old, Environmental Engineering Student)
+     - Contributed to Persona Map (Persona 1- Users who want to participate in activities without payings)
+     - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities)
+
+  - MS4
+
+     - Make the vd map according to the business questions
+     - Contributed to Context Canvas (Backend services - constraints, persona, App)
+
+  - Final Deliverable
+
+     - Complete the vd map with the extra 4 business questions
+     - Contributed to Persona Map (Persona 1 - Users who want to participate in activities without paying) _{{inherited from MS3}}_
+     - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities) _{{inherited from MS3}}_
+     - Empathy Map (Isabella Cabrales, 20 years old, Environmental Engineering Student) _{{inherited from MS3}}_
+     - Participated in Ethics Video (Part 1 TeamWorkEthical Implications)
+
 
 2. **Juan Manuel Jáuregui**
 
