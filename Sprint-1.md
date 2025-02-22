@@ -375,7 +375,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Contributed Brainstorming process "Los Andes Parking"
      - Part of the prototype video
      
-  - MS3 
+- MS3 
      - Divergence step
      - Convergence step
      - Final Decision Process
@@ -383,12 +383,12 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Empathy Map (Juan Luna, 19 years old, Finances Student)
      - Contributed to Persona Map (Persona 4- Users or organizations that 
        charge for activities)
-  - MS4
+- MS4
      - Problem decription
      - Solution description
      - Analitycs Persona
      - Contributed to writing 10 PAS
-  - Final Deliverable
+- Final Deliverable
      - Contributed to build PAS
      - Contributed to Persona 4- Users or organizations that 
        charge for activities _{{inherited from MS3}}_
