@@ -372,8 +372,12 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Interview Structure for Problem #3: Food Waste (Clients Perspective)
      - Interview and Summary + Insights
      - Contributed to Journey Map (Skill Development)
+     - Contributed to Brainstorming Process (Skill Development)
+     - Participated in Prototyping Video (Part Context)
+     
   - MS3 
      - Empathy Map (Andrea López, 21 years old, Administration Student)
+     - Contributed to Persona Map (Persona 1- Users who want to participate in activities without payings)
      - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities)
   - MS4
      - Wrote Business Questions
@@ -381,6 +385,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Contributed to Context Canvas (Problem + Solution Statement + Persona 3)
   - Final Deliverable
      - Wrote Business Questions + 4 Questions Extra for completed final deliverable
+     - Contributed to Persona Map (Persona 1 - Users who want to participate in activities without paying) _{{inherited from MS3}}_
      - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities) _{{inherited from MS3}}_
      - Empathy Map (Andrea López, 21 years old, Administration Student) _{{inherited from MS3}}_
      - Participated in Ethics Video (Part 2 - Social and Environmental Impact)
@@ -410,3 +415,27 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 
 6. **Andrés Felipe Pérez**
+ - MS2 
+     - Interview Structure for Problem 4: Skill Development
+     - Interview and Summary + Insights
+     - Contributed to Journey Map (Skill Development)
+     - Contributed to Brainstorming Process (Skill Development)
+     - Participated in Prototyping Video (Part Interviews)
+  - MS3 
+     - Empathy Map (Sofia, 18 years old, Systems Engineering Student )
+     - Contributed to Persona Map (Persona 1- Users who want to participate in activities without payings)
+     - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities)
+  - MS4
+     - Contributed to review the Business Questions
+     - Contributed to fix a Business Question (What are the main factors influencing whether a registered user actually attends an event?)
+     - Contributed to writing 2 PAS
+
+  - Final Deliverable
+     - I helped copy and paste the Selected Problem and Our Solution (from MS4)
+     - Wrote the Revenue Model and the Value Proposal
+     - Wrote the Quality Scenarios
+     - Contributed to Persona Map (Persona 1 - Users who want to participate in activities without paying) _{{inherited from MS3}}_
+     - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities) _{{inherited from MS3}}_
+     - Empathy Map (Sofia, 18 years old, Systems Engineering Student) _{{inherited from MS3}}_
+     - Participated in Ethics Video (Part 2 - Social and Environmental Impact)
+
