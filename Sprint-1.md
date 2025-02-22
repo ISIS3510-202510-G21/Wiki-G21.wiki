@@ -541,7 +541,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
   - MS4
 
-     - Contributed to review the Business Questions
+     - Contributed to Business Questions
      - Contributed to fix a Business Question (What are the main factors influencing whether a registered user actually attends an event?)
      - Contributed to writing 2 PAS
 
