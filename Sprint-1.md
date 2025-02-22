@@ -368,6 +368,23 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 3. **María Camila Luna**
 
 4. **Juana Morales**
+ - MS2 
+     - Interview Structure for Problem #3: Food Waste (Clients Perspective)
+     - Interview and Summary + Insights
+     - Contributed to Journey Map (Skill Development)
+  - MS3 
+     - Empathy Map (Andrea López, 21 years old, Administration Student)
+     - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities)
+  - MS4
+     - Wrote Business Questions
+     - Contributed to writing 2 PAS
+     - Contributed to Context Canvas (Persona 3)
+  - Final Deliverable
+     - Wrote Business Questions + 4 Questions Extra for completed final deliverable
+     - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities) _{{inherited from MS3}}_
+     - Empathy Map (Andrea López, 21 years old, Administration Student) _{{inherited from MS3}}_
+     - Participated in Ethics Video (Part 2 - Social and Environmental Impact)
+
 
 5. **Nicolás Rincón**
   - MS2 
