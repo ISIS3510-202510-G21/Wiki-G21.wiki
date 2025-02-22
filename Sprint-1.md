@@ -378,7 +378,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
   - MS4
      - Wrote Business Questions
      - Contributed to writing 2 PAS
-     - Contributed to Context Canvas (Persona 3)
+     - Contributed to Context Canvas (Problem + Solution Statement + Persona 3)
   - Final Deliverable
      - Wrote Business Questions + 4 Questions Extra for completed final deliverable
      - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities) _{{inherited from MS3}}_
