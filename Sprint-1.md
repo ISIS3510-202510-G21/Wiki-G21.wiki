@@ -181,6 +181,8 @@ Made by: Camila Luna and Nicolás Rincón
 
 ## Analytics Persona
 
+![Analytics Persona](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%201/MS4/WhatsApp%20Image%202025-02-07%20at%203.40.45%20PM.jpeg)
+
 ---
 
 # Empathy Maps
@@ -364,6 +366,26 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 1. **Daniela Camacho**
 
 2. **Juan Manuel Jáuregui**
+  - MS2 
+     - Core Interview Questions Problem #2: Finding an Available Parking Lot Close to College
+     - Interview and Summary + Insights
+     - Contributed to the Brainstorming Process of "Los Andes Parking App"
+     - Added the Brainstorming Process to the Wiki page
+     - Participated in the Prototype Video
+  - MS3 
+     - Empathy Map (Juan Esteban, 23 years old, Law Student)
+     - Conclusions Empathy Maps (Defining Personas)
+     - Persona Map (Persona 2 - Users who are willing to pay for activities)
+  - MS4
+     - Contributed to Context Canvas (Problem + Solution Statement + Other apps the app talks to + Apps that do similar things + Information queried + Backend Services + Backend Constraints + App Constraints + Persona Constraints + Environmental Conditions + Persona 2)
+     - Contributed to Business Questions
+  - Final Deliverable
+     - Contributed to Persona Map (Persona 2 - Users who are willing to pay for activites _{{inherited from MS3}}_
+     - Added Persona Maps (Prospective and Analytics) on report Wiki page
+     - Empathy Map (Juan Esteban, 23 years old, Law Student) _{{inherited from MS3}}_
+     - Added Empathy Maps on report Wiki page
+     - Wrote the Functional Scenarios
+     - Participated in Ethics Video (Presentation, Content, Introduction, Part 1 - Ethical implications of teamwork, Conclusions)
 
 3. **María Camila Luna**
 - MS2 
