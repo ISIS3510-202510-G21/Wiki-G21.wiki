@@ -366,6 +366,38 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 2. **Juan Manuel Jáuregui**
 
 3. **María Camila Luna**
+- MS2 
+     - Core Interview Questions Problem 1: Gastronomic Offer Close to College
+     - Core Interview Questions Problem 2: Finding an Available Parking Lot 
+       Close to College
+     - Interview for problem 1
+     - Journey Map "Los Andes Parking"
+     - Contributed Brainstorming process "Los Andes Parking"
+     - Part of the prototype video
+     
+  - MS3 
+     - Divergence step
+     - Convergence step
+     - Final Decision Process
+     - Smart Features
+     - Empathy Map (Juan Luna, 19 years old, Finances Student)
+     - Contributed to Persona Map (Persona 4- Users or organizations that 
+       charge for activities)
+  - MS4
+     - Problem decription
+     - Solution description
+     - Analitycs Persona
+     - Contributed to writing 10 PAS
+  - Final Deliverable
+     - Contributed to build PAS
+     - Contributed to Persona 4- Users or organizations that 
+       charge for activities _{{inherited from MS3}}_
+     - Contributed to Analytics Persona- Users or organizations that 
+       charge for activities _{{inherited from MS4}}_
+     - Contributed to Empathy Map (Juan, 19 years old, bachelor student) _{{inherited from MS3}}_
+     - Contributed to ethics video
+     - Participated in Ethics Video (Part 3 - Ethical implications of our 
+       solution)
 
 4. **Juana Morales**
  - MS2 
