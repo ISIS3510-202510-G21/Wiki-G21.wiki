@@ -366,20 +366,28 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 1. **Daniela Camacho**
 
 2. **Juan Manuel Jáuregui**
+
   - MS2 
+
      - Core Interview Questions Problem #2: Finding an Available Parking Lot Close to College
      - Interview and Summary + Insights
      - Contributed to the Brainstorming Process of "Los Andes Parking App"
      - Added the Brainstorming Process to the Wiki page
      - Participated in the Prototype Video
+
   - MS3 
+
      - Empathy Map (Juan Esteban, 23 years old, Law Student)
      - Conclusions Empathy Maps (Defining Personas)
      - Persona Map (Persona 2 - Users who are willing to pay for activities)
+
   - MS4
+
      - Contributed to Context Canvas (Problem + Solution Statement + Other apps the app talks to + Apps that do similar things + Information queried + Backend Services + Backend Constraints + App Constraints + Persona Constraints + Environmental Conditions + Persona 2)
      - Contributed to Business Questions
+
   - Final Deliverable
+
      - Contributed to Persona Map (Persona 2 - Users who are willing to pay for activites _{{inherited from MS3}}_
      - Added Persona Maps (Prospective and Analytics) on report Wiki page
      - Empathy Map (Juan Esteban, 23 years old, Law Student) _{{inherited from MS3}}_
@@ -388,7 +396,9 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Participated in Ethics Video (Presentation, Content, Introduction, Part 1 - Ethical implications of teamwork, Conclusions)
 
 3. **María Camila Luna**
+
 - MS2 
+
      - Core Interview Questions Problem 1: Gastronomic Offer Close to College
      - Core Interview Questions Problem 2: Finding an Available Parking Lot 
        Close to College
@@ -398,6 +408,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Part of the prototype video
      
 - MS3 
+
      - Divergence step
      - Convergence step
      - Final Decision Process
@@ -406,11 +417,14 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Contributed to Persona Map (Persona 4- Users or organizations that 
        charge for activities)
 - MS4
+
      - Problem decription
      - Solution description
      - Analitycs Persona
      - Contributed to writing 10 PAS
+
 - Final Deliverable
+
      - Contributed to build PAS
      - Contributed to Persona 4- Users or organizations that 
        charge for activities _{{inherited from MS3}}_
@@ -422,7 +436,9 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        solution)
 
 4. **Juana Morales**
+
  - MS2 
+
      - Interview Structure for Problem #3: Food Waste (Clients Perspective)
      - Interview and Summary + Insights
      - Contributed to Journey Map (Skill Development)
@@ -430,14 +446,19 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Participated in Prototyping Video (Part Context)
      
   - MS3 
+
      - Empathy Map (Andrea López, 21 years old, Administration Student)
      - Contributed to Persona Map (Persona 1- Users who want to participate in activities without payings)
      - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities)
+
   - MS4
+
      - Wrote Business Questions
      - Contributed to writing 2 PAS
      - Contributed to Context Canvas (Problem + Solution Statement + Persona 3)
+
   - Final Deliverable
+
      - Wrote Business Questions + 4 Questions Extra for completed final deliverable
      - Contributed to Persona Map (Persona 1 - Users who want to participate in activities without paying) _{{inherited from MS3}}_
      - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities) _{{inherited from MS3}}_
@@ -446,18 +467,26 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 
 5. **Nicolás Rincón**
+
   - MS2 
+
      - Interview Structure for Problem #1: Gastronomic Offer close to College
      - Interview and Summary + Insights
      - Contributed to Journey Map (Los Andes Parking App)
+
   - MS3 
+
      - Empathy Map (Sofia, 36 years old, Training Company Employee)
      - Contributed to Persona Map (Persona 4 - Users or organizations that charge for activities)
+
   - MS4
+
      - Wrote Problem Statement description
      - Contributed to writing Proposed Solution Description
      - Contributed to Context Canvas (Persona 4 + Environmental Conditions + Information in phone + Information queried)
+
   - Final Deliverable
+
      - Wrote Selected Problem _{{inherited from MS4}}_
      - Contributed to writing Our Solution _{{inherited from MS4}}_
      - Added PAS Table on report Wiki page
@@ -469,22 +498,29 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 
 6. **Andrés Felipe Pérez**
+
  - MS2 
+
      - Interview Structure for Problem 4: Skill Development
      - Interview and Summary + Insights
      - Contributed to Journey Map (Skill Development)
      - Contributed to Brainstorming Process (Skill Development)
      - Participated in Prototyping Video (Part Interviews)
+
   - MS3 
+
      - Empathy Map (Sofia, 18 years old, Systems Engineering Student )
      - Contributed to Persona Map (Persona 1- Users who want to participate in activities without payings)
      - Contributed to Persona Map (Persona 3 - Users who voluntarily offer free activities)
+
   - MS4
+
      - Contributed to review the Business Questions
      - Contributed to fix a Business Question (What are the main factors influencing whether a registered user actually attends an event?)
      - Contributed to writing 2 PAS
 
   - Final Deliverable
+
      - I helped copy and paste the Selected Problem and Our Solution (from MS4)
      - Wrote the Revenue Model and the Value Proposal
      - Wrote the Quality Scenarios
