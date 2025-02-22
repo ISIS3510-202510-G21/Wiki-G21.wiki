@@ -32,6 +32,7 @@
 8. [Functional Scenarios](#functional-scenarios)
 9. [Quality Scenarios](#quality-scenarios)
 10. [Ethics Video](#ethics-video)
+11. [Contribution per Team Member](#contribution-per-team-member)
 
 ---
 
@@ -284,6 +285,7 @@ These insights helped us define key user needs, motivations, goals and pain poin
 ---
 
 # VD Map
+The VD Map was also updated in order to include the new business questions that were requested for in the final deliverable.
 
 ![AIL3_-_VD_MAP_(1) 1](https://github.com/user-attachments/assets/f60d6e34-ed49-4225-8666-d870fc4b7e93)
 
@@ -350,3 +352,43 @@ These scenarios help identify potential risks and optimize the app's robustness,
 ---
 
 # Ethics Video
+
+You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/pzT2tJ6EBhM) directly.
+[![Ethics Video - Sprint 1](https://img.youtube.com/vi/pzT2tJ6EBhM/0.jpg)](https://youtu.be/pzT2tJ6EBhM)
+
+---
+
+# Contribution per Team Member
+
+1. **Daniela Camacho**
+
+2. **Juan Manuel Jáuregui**
+
+3. **María Camila Luna**
+
+4. **Juana Morales**
+
+5. **Nicolás Rincón**
+  - MS2 
+     - Interview Structure for Problem #1: Gastronomic Offer close to College
+     - Interview and Summary + Insights
+     - Contributed to Journey Map (Los Andes Parking App)
+  - MS3 
+     - Empathy Map (Sofia, 36 years old, Training Company Employee)
+     - Contributed to Persona Map (Persona 4 - Users or organizations that charge for activities)
+  - MS4
+     - Wrote Problem Statement description
+     - Contributed to writing Proposed Solution Description
+     - Contributed to Context Canvas (Persona 4 + Environmental Conditions + Information in phone + Information queried)
+  - Final Deliverable
+     - Wrote Selected Problem _{{inherited from MS4}}_
+     - Contributed to writing Our Solution _{{inherited from MS4}}_
+     - Added PAS Table on report Wiki page
+     - Complemented Context Canvas based on feedback (Environmental Conditions + Information queried from the phone)
+     - Contributed to Persona Map (Persona 4 - Users or organizations that charge for activities) _{{inherited from MS3}}_
+     - Empathy Map (Sofia, 36 years old, Training Company Employee) _{{inherited from MS3}}_
+     - Participated in Ethics Video (Part 3 - Ethical implications of our solution)
+     - Added Ethics Video on report Wiki page
+
+
+6. **Andrés Felipe Pérez**
