@@ -32,6 +32,10 @@ Para nuestra aplicación, hemos seleccionado **Ag M3** como la tipografía princ
 
 - **Accesibilidad**: Al elegir una fuente que sigue las mejores prácticas de diseño, como las que se encuentran en Material Design, aseguramos que el texto sea accesible y cómodo de leer para una amplia audiencia.
 
+![Tamaños](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS%206/WhatsApp%20Image%202025-02-26%20at%201.52.51%20PM.jpeg)
+
+Type styles are defined by five roles: Display, headline, title, body, and label. These new roles are more descriptive, allowing for simpler application across a broader range of use cases.
+
 Al usar **Ag M3**, logramos una tipografía que combina claridad, adaptabilidad y accesibilidad para una experiencia de usuario más fluida.
 
 ## Icons and Images
