@@ -35,7 +35,6 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 ### **MicroSprints**
 
-* ### [MS5]()
 * ### [MS6]()
 * ### [MS7]()
 * ### [MS8]()
