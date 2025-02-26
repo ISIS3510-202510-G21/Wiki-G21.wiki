@@ -41,7 +41,7 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 
 ### **Final Deliverable**
 
-* ### [Sprint 2]()
+* ### [Sprint 2](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-2)
 
 ---
 
