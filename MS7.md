@@ -11,7 +11,7 @@
    - [Event Detail](#event-detail)
    - [Successful Registration](#successful-registration)
    - [My Events](#my-events)
-   - [Create Event](#create-events)
+   - [Create Event](#create-event)
    - [Successful Creation](#successful-creation)
    - [Map](#map)
 
