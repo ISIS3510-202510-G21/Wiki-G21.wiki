@@ -22,6 +22,18 @@
 
 ## Fonts
 
+Para nuestra aplicación, hemos seleccionado **Ag M3** como la tipografía principal. Ag M3 es una fuente **sans-serif** que sigue los principios de **Material Design**, lo que asegura un diseño limpio, moderno y altamente legible. A continuación se detallan las razones por las cuales hemos elegido esta fuente:
+
+- **Consistencia con Material Design**: Ag M3 forma parte de la familia tipográfica diseñada para seguir los principios de Material Design, proporcionando una experiencia visualmente coherente y moderna.
+
+- **Legibilidad**: El estilo "medium" de Ag M3 es ideal para títulos, ya que su grosor es lo suficientemente destacado sin ser excesivo, lo que mejora la legibilidad y ayuda a crear una jerarquía visual clara en la interfaz.
+
+- **Optimización para pantallas móviles**: Ag M3 fue diseñada específicamente con pantallas pequeñas en mente, lo que garantiza que el texto sea claro y fácil de leer en dispositivos móviles.
+
+- **Accesibilidad**: Al elegir una fuente que sigue las mejores prácticas de diseño, como las que se encuentran en Material Design, aseguramos que el texto sea accesible y cómodo de leer para una amplia audiencia.
+
+Al usar **Ag M3**, logramos una tipografía que combina claridad, adaptabilidad y accesibilidad para una experiencia de usuario más fluida.
+
 ## Icons and Images
 
 ## UI Prototype
