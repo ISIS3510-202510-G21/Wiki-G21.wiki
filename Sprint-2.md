@@ -4,7 +4,7 @@
 2. [Analytics Pipeline](#analytics-pipeline)
 3. [Architectural Design](#architectural-design)
 4. [Implemented Features](#implemented-features)
-5. [Ethis Video](#ethics-video)
+5. [Ethics Video](#ethics-video)
 
 --- 
 
