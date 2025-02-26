@@ -36,7 +36,7 @@ Welcome to Team 21´s Wiki for the Mobile Apps Development Course in Los Andes U
 ### **MicroSprints**
 
 * ### [MS6](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/MS6)
-* ### [MS7]()
+* ### [MS7](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/MS7)
 * ### [MS8]()
 
 ### **Final Deliverable**
