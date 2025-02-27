@@ -19,7 +19,9 @@
 
 # Value Proposal
 
-"GrowHub connects students, professionals, and organizers on a centralized platform to discover, register, and engage with skill-development events. By integrating AI-driven recommendations, networking tools, and event management features, GrowHub maximizes access to both free and paid learning opportunities while enhancing visibility for organizers. This ensures that users find the right events, expand their professional network, and that organizers reach their target audience effectively, creating a seamless and impactful experience for all."
+GrowHub connects students, professionals, and organizers in one platform to discover, register, and engage with skill-development events. Using AI-driven recommendations, it suggests events based on users’ past attendance and interests, while GPS-based discovery highlights nearby opportunities, making learning more accessible.
+
+Our smart features enhance value by personalizing event suggestions, simplifying networking, and helping organizers reach the right audience. The CAS features ensure an easy-to-use, centralized system where users find relevant events, expand their network, and organizers maximize engagement—creating a seamless and impactful experience for all
 
 ---
 
