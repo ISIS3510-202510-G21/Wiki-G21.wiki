@@ -32,8 +32,8 @@ Our app’s color palette is carefully selected to optimize usability, readabili
 The accent colors are used exclusively in the homepage categories to visually differentiate the types of events available. This color-coded system helps users quickly identify and navigate through various learning opportunities based on their interests.
 
 - **🟥 Red (#F0635A)** – Tthe strong and vibrant nature of red attracts attention and conveys a sense of urgency and action.
-- **🟧 Orange (#3B954A)** – Reflects energy, innovation, and creativity—key aspects of leadership and business initiatives.
-- **🟩 Green (#F0635A)** – Symbolizes growth, success, and well-being, aligning with the themes of self-improvement and sustainability.
+- **🟧 Orange (#3B954A)** – Reflects energy, innovation, and creativity key aspects of leadership and business initiatives.
+- **🟩 Green (#F0635A)** – Symbolizes growth, success, and well being, aligning with the themes of self-improvement and sustainability.
 
 ### Typography Colors
 - **Black & Shades of Gray (#120026 - #D0CFD4)** – The typography follows a neutral grayscale scheme to ensure high readability and a professional look. Darker shades are used for primary text, while lighter shades help create visual hierarchy without overwhelming the interface.
