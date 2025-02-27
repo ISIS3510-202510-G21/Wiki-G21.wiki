@@ -22,20 +22,25 @@ Our smart features enhance value by personalizing event suggestions, simplifying
 
 ## Colour Palette
 
-Our design utilizes a carefully selected color palette to enhance user experience, readability, and engagement. The chosen colors provide a modern, accessible, and visually appealing interface that aligns with the app’s purpose of facilitating educational opportunities.
+Our app’s color palette is carefully selected to optimize usability, readability, and engagement while reinforcing an academic and professional theme. The chosen colors enhance user interaction, differentiate functionalities, and ensure accessibility for students seeking educational opportunities. Each color serves a distinct role in guiding users through the platform while maintaining a visually appealing and structured interface.
 
-### Accent Colors
-- **Red (#F0635A):** Represents energy, urgency, and motivation. It is used for important calls to action, notifications, and alerts to capture users’ attention effectively.
-- **Orange (#3B954A):** Symbolizes enthusiasm and creativity. This color is used for highlighting secondary actions and encouraging exploration within the app.
-- **Green (#F0635A):** Represents growth, success, and balance. It is primarily used to indicate positive outcomes, confirmations, or successful interactions.
+### Primary Interface and Functional Colors
+- **Blue (#5669FF)** – This is the dominant color used throughout the app, appearing in primary interactive elements such as buttons, navigation bars, key interface components, and icons. Blue is commonly associated with trust, intelligence, and stability—qualities that align well with an educational platform. By using this color across critical areas, we ensure a cohesive and intuitive experience, helping students focus on discovering and engaging with learning opportunities without unnecessary distractions.
+
+### Accent Colors (For Categorization & Highlights)
+
+These colors serve as secondary highlights, helping to differentiate event types and important actions, improving navigation across the platform.
+
+- **🟥 Red (#F0635A)** – Represents energy, urgency, and motivation. It is used for important calls to action, notifications, and alerts to capture users’ attention effectively.
+- **🟧 Orange (#3B954A)** – Symbolizes enthusiasm and creativity. This color is used for highlighting secondary actions and encouraging exploration within the app.
+- **🟩 Green (#F0635A)** – Represents growth, success, and balance. It is primarily used to indicate positive outcomes, confirmations, or successful interactions.
 
 ### Typography Colors
-- **Black & Shades of Gray (#120026 - #D0CFD4):** The typography follows a neutral grayscale scheme to ensure high readability and a professional look. Darker shades are used for primary text, while lighter shades help create visual hierarchy without overwhelming the interface.
+- **Black & Shades of Gray (#120026 - #D0CFD4)** – The typography follows a neutral grayscale scheme to ensure high readability and a professional look. Darker shades are used for primary text, while lighter shades help create visual hierarchy without overwhelming the interface.
 
-### Interface and Functional Colors
-- **Blues (#4A43EC, #5D56F3):** Blue tones are used within the UI components to convey trust and reliability. These colors are applied in interactive elements, such as buttons and links, ensuring a user-friendly and cohesive experience.
+A well-structured color palette is essential in guiding user interactions and fostering an engaging learning experience. The dominant blue establishes a sense of stability and trust, reinforcing the platform’s role as a reliable educational tool. Accent colors introduce necessary contrast, directing users’ attention to important actions and categories, while neutral typography shades ensure clarity and easy navigation.
 
-The selected colors provide a balanced contrast that ensures accessibility while maintaining a modern and engaging design. The combination of bold accent colors with neutral typography enhances usability, making the platform intuitive and inclusive for a diverse range of users. The use of blue elements reinforces the app’s reliability and clarity, while accent colors strategically draw attention to key actions, improving overall user interaction.
+By integrating these colors thoughtfully, the app enhances accessibility, usability, and engagement, ensuring that students, regardless of their background or technical proficiency, can explore educational opportunities seamlessly. The balance of functionality and aesthetics makes the app both intuitive and visually appealing, encouraging sustained user interaction and long-term value for students seeking to expand their skills.
 
 ## Fonts
 
