@@ -22,6 +22,21 @@ Our smart features enhance value by personalizing event suggestions, simplifying
 
 ## Colour Palette
 
+Our design utilizes a carefully selected color palette to enhance user experience, readability, and engagement. The chosen colors provide a modern, accessible, and visually appealing interface that aligns with the app’s purpose of facilitating educational opportunities.
+
+### Accent Colors
+- **Red (#F0635A):** Represents energy, urgency, and motivation. It is used for important calls to action, notifications, and alerts to capture users’ attention effectively.
+- **Orange (#3B954A):** Symbolizes enthusiasm and creativity. This color is used for highlighting secondary actions and encouraging exploration within the app.
+- **Green (#F0635A):** Represents growth, success, and balance. It is primarily used to indicate positive outcomes, confirmations, or successful interactions.
+
+### Typography Colors
+- **Black & Shades of Gray (#120026 - #D0CFD4):** The typography follows a neutral grayscale scheme to ensure high readability and a professional look. Darker shades are used for primary text, while lighter shades help create visual hierarchy without overwhelming the interface.
+
+### Interface and Functional Colors
+- **Blues (#4A43EC, #5D56F3):** Blue tones are used within the UI components to convey trust and reliability. These colors are applied in interactive elements, such as buttons and links, ensuring a user-friendly and cohesive experience.
+
+The selected colors provide a balanced contrast that ensures accessibility while maintaining a modern and engaging design. The combination of bold accent colors with neutral typography enhances usability, making the platform intuitive and inclusive for a diverse range of users. The use of blue elements reinforces the app’s reliability and clarity, while accent colors strategically draw attention to key actions, improving overall user interaction.
+
 ## Fonts
 
 For our application, we have selected **Ag M3** as the primary font. Ag M3 is a **sans-serif** font that follows the principles of **Material Design**, ensuring a clean, modern, and highly readable design. Below are the reasons why we have chosen this font:
