@@ -54,7 +54,7 @@ For our application, we have selected **Ag M3** as the primary font. Ag M3 is a 
 
 - **Accessibility**: By choosing a font that follows best design practices, such as those found in Material Design, we ensure that the text is accessible and comfortable to read for a wide audience.
 
-![Tamaños](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS%206/WhatsApp%20Image%202025-02-26%20at%201.52.51%20PM.jpeg)
+![Tamaños](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/fonts.jpeg)
 
 Type styles are defined by five roles: Display, headline, title, body, and label. These new roles are more descriptive, allowing for simpler application across a broader range of use cases.
 
@@ -73,7 +73,7 @@ We have chosen line icons as the primary visual style in our mobile application 
 
 Also, these icons are part of the Material Design used for Android mobile applications. This asset can be found in Figma, which is the technology that we are using to build the prototypes. Below you can see the line icons:
 
-
+![Icons](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/icons_image.png)
 
 **Images**  
 The images featured in the app are sourced directly from the events posted within the platform. This choice is supported by several advantages:  
