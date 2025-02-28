@@ -60,7 +60,29 @@ Type styles are defined by five roles: Display, headline, title, body, and label
 
 By using **Ag M3**, we achieve a typography that combines clarity, adaptability, and accessibility for a smoother user experience.
 
-## Icons and Images
+## Icons and Images 
+
+**Icons**  
+We have chosen line icons as the primary visual style in our mobile application for several key reasons:  
+
+1. **Simplicity and Readability** – Line icons are minimalistic, reducing visual disorder while ensuring that users can quickly recognize their meanings.  
+2. **Universal Understanding** – Compared to detailed or highly stylized icons, line icons are more intuitive for a broader audience, making the app accessible to users of different backgrounds and skill levels.  
+3. **Aesthetic Consistency** – Their uniform and structured appearance creates a modern and professional look, aligning with the app’s goal of facilitating learning and professional growth.
+4. **Focus on Content** – Because they are not overly colorful or complex, line icons do not distract from essential information, such as event details, schedules, or user interactions. 
+5. **Scalability and Adaptability** – Line icons maintain their legibility at different sizes and work well across multiple screen resolutions.
+
+Also, these icons are part of the Material Design used for Android mobile applications. This asset can be found in Figma, which is the technology that we are using to build the prototypes. Below you can see the line icons:
+
+
+
+**Images**  
+The images featured in the app are sourced directly from the events posted within the platform. This choice is supported by several advantages:  
+
+1. **Authenticity and Engagement** – Real images from actual events create a sense of credibility and relevance, encouraging users to participate.
+2. **Visual Representation of Learning Opportunities** – By featuring event images, users get a direct preview of the environments, activities, and communities they may join, enhancing their motivation and interest.  
+3. **Diversity and Inclusivity** – Since the app covers various skills and disciplines, using event-based images naturally represents different fields, ensuring a more inclusive and dynamic visual experience.  
+
+By combining line icons for clarity and real event images for authenticity, our app achieves an intuitive and engaging design that enhances the user experience while maintaining a professional and modern aesthetic.
 
 ## UI Prototype
 
