@@ -88,6 +88,8 @@ By combining line icons for clarity and real event images for authenticity, our 
 
 The following table summarizes the Mockups of each of the views decided to be incorporated into the app. They use Material as the design system for both the Flutter and Kotlin-based apps and were created in Figma by using said design system. Using Figma as well, the mockups were converted into a prototype that allows for simulated interaction through tapping.
 
+Alternatively, you can explore our Figma UI Prototype directly on this [link](https://www.figma.com/design/8lbnzsbkq2TOvzjkrFUevj/GrowHub?node-id=3103-4013&t=690G1fa1S8iFcjVl-1).
+
 | View Name               | Purpose in the Application                              | Mockup                                                                                     |
 |-------------------------|---------------------------------------------------------|-----------------------------------------------------------------------------------------------|
 | Registration            | New user account creation form                          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Sign%20Up.png)       |
