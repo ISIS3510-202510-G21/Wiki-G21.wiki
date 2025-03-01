@@ -86,6 +86,22 @@ By combining line icons for clarity and real event images for authenticity, our 
 
 ## UI Prototype
 
+| View Name               | Purpose in the Application                              | Photo URL                                                                                     |
+|-------------------------|---------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| Registration            | New user account creation form                          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Sign%20Up.png)       |
+| Login                   | User authentication interface                           | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Sign%20in.png)       |
+| Host Home               | Dashboard for event hosts to manage activities          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Home_host.png)      |
+| User Home               | Personalized landing page for regular users             | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Home_user.png)      |
+| Create Event            | Interface for hosts to organize new events (Only hosts have access to this view)              | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Create%20Event.png) |
+| Event Details           | Detailed view of specific event information             | <img src="https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Event@2x.png" width="402" height="874" /> |
+| Event Map               | Geographical visualization of event locations close to the user          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Map%20of%20an%20event.png) |
+| My Events               | Management interface for user's scheduled and previous events        | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/My%20Events.png)    |
+| Filter Screen           | Advanced search filters for event discovery             | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Pantalla%20Filtro.png) |
+| User Profile            | Display and edit user account information               | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Profile.png)          |
+| Event Search            | Search interface for finding events both free and paid             | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Search%20Events.png) |
+| Creation Confirmation   | Success notification after event creation               | <img src="https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Successful%20Creation@2x.png" width="402" height="874" /> |
+| Registration Success    | Success notification after registering for an event             | <img src="https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Successful%20Register@2x.png" width="402" height="874" /> |
+
 ## Navigational Patterns
 [Navigation patterns deployed in Figma - Prototype Link](https://www.figma.com/proto/8lbnzsbkq2TOvzjkrFUevj/GrowHub?node-id=3080-3528&t=fwaYWATI5V9gOMyb-1)
 ![image](https://github.com/user-attachments/assets/90ba37f2-a0c7-47f2-86bb-f1371184e77d)
