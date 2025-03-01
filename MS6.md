@@ -103,7 +103,7 @@ Alternatively, you can explore our Figma UI Prototype directly on this [link](ht
 | Filter Screen           | Advanced search filters for event discovery             | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Pantalla%20Filtro.png) |
 | User Profile            | Display and edit user account information               | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Profile.png)          |
 | Event Search            | Search interface for finding events both free and paid             | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Search%20Events.png) |
-| Creation Confirmation   | Success notification after event creation               | <img src="https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Successful%20Creation@2x.png" width="402" height="700" /> |
+| Creation Confirmation   | Success notification after event creation               | <img src="https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Successful%20Creation@2x.png" width="402" height="600" /> |
 | Registration Success    | Success notification after registering for an event             | <img src="https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Successful%20Register@2x.png" width="402" height="917" /> |
 
 ## Navigational Patterns
