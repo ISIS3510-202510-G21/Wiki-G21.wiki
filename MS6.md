@@ -87,3 +87,19 @@ By combining line icons for clarity and real event images for authenticity, our 
 ## UI Prototype
 
 ## Navigational Patterns
+[Navigation patterns deployed in Figma](https://www.figma.com/design/8lbnzsbkq2TOvzjkrFUevj/GrowHub?node-id=3080-3528&t=fwaYWATI5V9gOMyb-1)
+![image](https://github.com/user-attachments/assets/e69247cf-6781-4438-9138-cb0b3b178926)
+
+The GrowHub app uses a hybrid navigation system, combining hierarchical navigation, tab-based navigation, and transactional navigation to create a smooth and easy user experience.
+
+Users start on the sign-in and sign-up screens, where they can log in with email or use Google and Facebook login options. After logging in, the main navigation is organized into a bottom tab bar, allowing quick access to Home, Map, My Events, and Profile without losing progress.
+
+The Home screen follows a hierarchical structure, where users can explore events categorized as "Upcoming Events" and "Nearby Events." Users can also filter events by date, location, category, and price. This introduces a filter-based navigation pattern. When a user selects an event, they are taken to the event details screen, where they can see all the information and register easily.
+
+The event creation process also follows a hierarchical pattern. Organizers can start creating an event from the home screen or the events tab, leading them to a form. Once completed, the navigation moves to a confirmation screen, following a transactional pattern, where the app guides the user step by step.
+
+The search and filter function uses an exploratory navigation pattern, allowing users to refine results without leaving the main flow. The interactive map in the map tab follows a location-based navigation pattern, helping users find nearby events visually.
+
+The user profile screen follows an independent navigation pattern, giving access to personal information, interests, and settings. This allows users to customize their experience without affecting their event search.
+
+Overall, GrowHub combines tab navigation, hierarchical navigation, transactional navigation, and exploration-based navigation, making it easy for both event attendees and organizers to use the app efficiently.
