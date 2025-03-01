@@ -87,7 +87,7 @@ By combining line icons for clarity and real event images for authenticity, our 
 ## UI Prototype
 
 ## Navigational Patterns
-[Navigation patterns deployed in Figma](https://www.figma.com/design/8lbnzsbkq2TOvzjkrFUevj/GrowHub?node-id=3080-3528&t=fwaYWATI5V9gOMyb-1)
+[Navigation patterns deployed in Figma - Prototype Link](https://www.figma.com/proto/8lbnzsbkq2TOvzjkrFUevj/GrowHub?node-id=3080-3528&t=fwaYWATI5V9gOMyb-1)
 ![image](https://github.com/user-attachments/assets/e69247cf-6781-4438-9138-cb0b3b178926)
 
 The GrowHub app uses a hybrid navigation system, combining hierarchical navigation, tab-based navigation, and transactional navigation to create a smooth and easy user experience.
