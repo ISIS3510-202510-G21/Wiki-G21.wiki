@@ -43,6 +43,8 @@ Our smart features enhance value by personalizing event suggestions, simplifying
 
 ## Filter
 
+![Filter Mockup](Sprint 2 /MS7/filter.png)
+
 ## Event Detail
 
 ## Successful Registration
