@@ -29,7 +29,11 @@ Our smart features enhance value by personalizing event suggestions, simplifying
 
 ## Sign Up
 
+![Sign Up Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Sign%20Up.jpg)
+
 ## Sign In
+
+![Sign In Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Sign%20In.jpg)
 
 ## Home
 
