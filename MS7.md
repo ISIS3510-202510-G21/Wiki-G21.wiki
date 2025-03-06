@@ -43,7 +43,7 @@ Our smart features enhance value by personalizing event suggestions, simplifying
 
 ## Filter
 
-![Filter Mockup](Sprint 2 /MS7/filter.png)
+![Filter Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/filter.png)
 
 ## Event Detail
 
@@ -54,5 +54,6 @@ Our smart features enhance value by personalizing event suggestions, simplifying
 ## Create Event
 
 ## Successful Creation
+!
 
 ## Map
