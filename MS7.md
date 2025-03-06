@@ -54,6 +54,6 @@ Our smart features enhance value by personalizing event suggestions, simplifying
 ## Create Event
 
 ## Successful Creation
-!
+![Successful Creation Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Successful%20Creation.jpg)
 
 ## Map
