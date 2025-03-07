@@ -39,7 +39,11 @@ Our smart features enhance value by personalizing event suggestions, simplifying
 
 ## Profile
 
+![Profile Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Profile.png)
+
 ## Search Event
+
+![Search Event Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Search%20Events.png)
 
 ## Filter
 
