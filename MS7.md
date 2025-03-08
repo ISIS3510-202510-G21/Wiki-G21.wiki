@@ -121,6 +121,7 @@ Alternatively, you can explore our Figma UI Prototype directly on this [link](ht
 | Event Search            | Search interface for finding events both free and paid             | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Search%20Events.png) |
 | Creation Confirmation   | Success notification after event creation               | <img src="https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Successful%20Creation@2x.png" width="402" height="600" /> |
 | Registration Success    | Success notification after registering for an event             | <img src="https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Successful%20Register@2x.png" width="402" height="600" /> |
+| ChatBot                 | Interactive interface where users can receive automated assistance, event recommendations, and answers to common questions within the app.                                                              | ![ChatBot](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/ChatBot.jpg) |
 
 ## Navigational Patterns
 [Navigation patterns deployed in Figma - Prototype Link](https://www.figma.com/proto/8lbnzsbkq2TOvzjkrFUevj/GrowHub?node-id=3080-3528&t=fwaYWATI5V9gOMyb-1)
