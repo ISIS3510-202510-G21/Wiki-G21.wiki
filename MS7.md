@@ -124,8 +124,8 @@ Alternatively, you can explore our Figma UI Prototype directly on this [link](ht
 | ChatBot                 | Interactive interface where users can receive automated assistance, event recommendations, and answers to common questions within the app.                                                              | ![ChatBot](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/ChatBot.jpg) |
 
 ## Navigational Patterns
-[Navigation patterns deployed in Figma - Prototype Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/FlowDiagram.jpeg)
-![image](https://github.com/user-attachments/assets/90ba37f2-a0c7-47f2-86bb-f1371184e77d)
+[Navigation patterns deployed in Figma - Prototype Link](https://www.figma.com/proto/8lbnzsbkq2TOvzjkrFUevj/GrowHub?node-id=3080-3528&t=fwaYWATI5V9gOMyb-1)
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/FlowDiagram.jpeg)
 
 The GrowHub app uses a hybrid navigation system, combining hierarchical navigation, tab-based navigation, and transactional navigation to create a smooth and easy user experience.
 
