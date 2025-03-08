@@ -25,9 +25,11 @@
 
 # Value Proposal
 
-GrowHub connects students, professionals, and organizers in one platform to discover, register, and engage with skill-development events. Using AI-driven recommendations, it suggests events based on users’ past attendance and interests, while GPS-based discovery highlights nearby opportunities, making learning more accessible.
+GrowHub connects students, professionals, and organizers on a single platform to discover, register, and engage with skill-development events. Using AI-driven recommendations, it suggests events based on users’ past attendance, interests, and career goals, while GPS-based discovery highlights nearby opportunities, making learning more accessible and relevant.
 
-Our smart features enhance value by personalizing event suggestions, simplifying networking, and helping organizers reach the right audience. The CAS features ensure an easy-to-use, centralized system where users find relevant events, expand their network, and organizers maximize engagement—creating a seamless and impactful experience for all
+Our smart features go beyond generic event listings by personalizing recommendations, suggesting connections with like-minded attendees, and automating reminders for upcoming events, ensuring users never miss valuable opportunities. The CAS (Centralized, Accessible, and Smart) features provide a streamlined event management system, enabling organizers to track engagement, optimize outreach, and improve visibility through AI-driven targeting.
+
+With intelligent event discovery, real-time location-based suggestions, and smart networking tools, GrowHub bridges the gap between learning and professional growth, creating a seamless and impactful experience for both attendees and organizers.
 
 ---
 
@@ -150,6 +152,9 @@ Overall, GrowHub combines tab navigation, hierarchical navigation, transactional
 ![Sign In Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Sign%20In.jpg)
 
 ## Home
+
+![image](https://github.com/user-attachments/assets/b892caca-f365-4da6-b473-1659f9838584)
+
 
 ## Profile
 
