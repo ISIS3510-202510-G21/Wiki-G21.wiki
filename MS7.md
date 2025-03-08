@@ -127,19 +127,21 @@ Alternatively, you can explore our Figma UI Prototype directly on this [link](ht
 [Navigation patterns deployed in Figma - Prototype Link](https://www.figma.com/proto/8lbnzsbkq2TOvzjkrFUevj/GrowHub?node-id=3080-3528&t=fwaYWATI5V9gOMyb-1)
 ![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/FlowDiagram.jpeg)
 
-The GrowHub app uses a hybrid navigation system, combining hierarchical navigation, tab-based navigation, and transactional navigation to create a smooth and easy user experience.
+The GrowHub app uses a hybrid navigation system that combines hierarchical, tab-based, and transactional navigation to provide a smooth and accessible user experience.
 
-Users start on the sign-in and sign-up screens, where they can log in with email or use Google and Facebook login options. After logging in, the main navigation is organized into a bottom tab bar, allowing quick access to Home, Map, My Events, and Profile without losing progress.
+Users start on the sign-in and sign-up screens, where they can log in using email. After signing in, they are directed to the Interests screen, where they can select their areas of preference, allowing the app to personalize event recommendations.
 
-The Home screen follows a hierarchical structure, where users can explore events categorized as "Upcoming Events" and "Nearby Events." Users can also filter events by date, location, category, and price. This introduces a filter-based navigation pattern. When a user selects an event, they are taken to the event details screen, where they can see all the information and register easily.
+After selecting their interests, users access the Home screen, which follows a hierarchical structure. Here, they can explore events categorized as "Upcoming Events" and "Nearby Events." They can also apply filters based on date, location, category, and price, introducing an exploratory navigation pattern. When a user selects an event, they are directed to the event details screen, where they can view all relevant information and easily register.
 
-The event creation process also follows a hierarchical pattern. Organizers can start creating an event from the home screen or the events tab, leading them to a form. Once completed, the navigation moves to a confirmation screen, following a transactional pattern, where the app guides the user step by step.
+The event creation process follows a hierarchical pattern. Organizers can start creating an event from the home screen or the events tab, leading them to a form. Once completed, the navigation moves to a confirmation screen, following a transactional pattern where the app guides the user step by step.
 
-The search and filter function uses an exploratory navigation pattern, allowing users to refine results without leaving the main flow. The interactive map in the map tab follows a location-based navigation pattern, helping users find nearby events visually.
+The chatbot is a new view accessible from the main screen, allowing users to ask questions, receive event recommendations, and navigate directly to suggested events based on their interests and location. This enhances the user experience by providing real-time assistance and making event discovery easier without manual searches.
 
-The user profile screen follows an independent navigation pattern, giving access to personal information, interests, and settings. This allows users to customize their experience without affecting their event search.
+The map follows a location-based navigation pattern, enabling users to visually explore nearby events interactively. The profile screen provides independent navigation, allowing users to manage their personal information, interests, and settings without interrupting their event search.
 
-Overall, GrowHub combines tab navigation, hierarchical navigation, transactional navigation, and exploration-based navigation, making it easy for both event attendees and organizers to use the app efficiently.
+The search and filtering function employs an exploratory navigation pattern, enabling users to refine their results without leaving the main flow. With the addition of the Interests screen and the integration of the chatbot, GrowHub enhances personalization and user assistance, making event discovery and participation more efficient.
+
+
 
 ---
 
