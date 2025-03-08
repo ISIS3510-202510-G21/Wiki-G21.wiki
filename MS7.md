@@ -20,6 +20,7 @@
    - [Create Event](#create-event)
    - [Successful Creation](#successful-creation)
    - [Map](#map)
+   - [ChatBot](#chatbot)
 
 ---
 
@@ -180,3 +181,5 @@ Overall, GrowHub combines tab navigation, hierarchical navigation, transactional
 ![Successful Creation Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Successful%20Creation.jpg)
 
 ## Map
+
+## ChatBot
