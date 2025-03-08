@@ -108,8 +108,8 @@ Alternatively, you can explore our Figma UI Prototype directly on this [link](ht
 
 | View Name               | Purpose in the Application                              | Mockup                                                                                     |
 |-------------------------|---------------------------------------------------------|-----------------------------------------------------------------------------------------------|
-| Registration            | New user account creation form                          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Sign%20Up.png)       |
-| Login                   | User authentication interface                           | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Sign%20in.png)       |
+| Registration            | New user account creation form                          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/SignUp.jpeg)       |
+| Login                   | User authentication interface                           | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/SignIn.jpeg)       |
 | Host Home               | Dashboard for event hosts to manage activities          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Home_host.png)      |
 | User Home               | Personalized landing page for regular users             | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Home_user.png)      |
 | Create Event            | Interface for hosts to organize new events (Only hosts have access to this view)              | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Create%20Event.png) |
@@ -149,11 +149,11 @@ The search and filtering function employs an exploratory navigation pattern, ena
 
 ## Sign Up
 
-![Sign Up Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Sign%20Up.jpg)
+![Sign Up Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/SignUp.jpeg)
 
 ## Sign In
 
-![Sign In Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Sign%20In.jpg)
+![Sign In Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/SignIn.jpeg)
 
 ## Home
 
