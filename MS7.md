@@ -183,3 +183,4 @@ Overall, GrowHub combines tab navigation, hierarchical navigation, transactional
 ## Map
 
 ## ChatBot
+!![ChatBot Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/ChatBot.jpg)
