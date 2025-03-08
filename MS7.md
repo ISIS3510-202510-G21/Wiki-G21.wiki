@@ -95,7 +95,7 @@ Alternatively, you can explore our Figma UI Prototype directly on this [link](ht
 | View Name               | Purpose in the Application                              | Mockup                                                                                     |
 |-------------------------|---------------------------------------------------------|-----------------------------------------------------------------------------------------------|
 | Registration            | New user account creation form                          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Sign%20Up.png)  |
-| Login                   | User authentication interface                           | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Sign%20In.png)   |
+| Login                   | User authentication interface                           | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Sign%20in.png)   |
 | Interests               | User interests selection                                | <img src="https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Interests.jpg" width="402" height="600" />                      
 | Host Home               | Dashboard for event hosts to manage activities          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Home_host.png)      |
 | User Home               | Personalized landing page for regular users             | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Home_user.png)      |
