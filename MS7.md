@@ -7,20 +7,6 @@
    - [Icons and Images](#icons-and-images)
    - [UI Prototype](#ui-prototype)
    - [Navigational Patterns](#navigational-patterns)
-3. [Mockups](#mockups)
-   - [Sign Up](#sign-up)
-   - [Sign In](#sign-in)
-   - [Home](#home)
-   - [Profile](#profile)
-   - [Search Event](#search-event)
-   - [Filter](#filter)
-   - [Event Detail](#event-detail)
-   - [Successful Registration](#successful-registration)
-   - [My Events](#my-events)
-   - [Create Event](#create-event)
-   - [Successful Creation](#successful-creation)
-   - [Map](#map)
-   - [ChatBot](#chatbot)
 
 ---
 
@@ -110,6 +96,7 @@ Alternatively, you can explore our Figma UI Prototype directly on this [link](ht
 |-------------------------|---------------------------------------------------------|-----------------------------------------------------------------------------------------------|
 | Registration            | New user account creation form                          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/SignUp.jpeg)       |
 | Login                   | User authentication interface                           | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/SignIn.jpeg)       |
+| Interests               | User interests selection                                |                          
 | Host Home               | Dashboard for event hosts to manage activities          | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Home_host.png)      |
 | User Home               | Personalized landing page for regular users             | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Home_user.png)      |
 | Create Event            | Interface for hosts to organize new events (Only hosts have access to this view)              | ![Link](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS6/Create%20Event.png) |
@@ -140,50 +127,3 @@ The chatbot is a new view accessible from the main screen, allowing users to ask
 The map follows a location-based navigation pattern, enabling users to visually explore nearby events interactively. The profile screen provides independent navigation, allowing users to manage their personal information, interests, and settings without interrupting their event search.
 
 The search and filtering function employs an exploratory navigation pattern, enabling users to refine their results without leaving the main flow. With the addition of the Interests screen and the integration of the chatbot, GrowHub enhances personalization and user assistance, making event discovery and participation more efficient.
-
-
-
----
-
-# Mockups
-
-## Sign Up
-
-![Sign Up Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/SignUp.jpeg)
-
-## Sign In
-
-![Sign In Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/SignIn.jpeg)
-
-## Home
-
-![image](https://github.com/user-attachments/assets/b892caca-f365-4da6-b473-1659f9838584)
-
-
-## Profile
-
-![Profile Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Profile.png)
-
-## Search Event
-
-![Search Event Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Search%20Events.png)
-
-## Filter
-
-![Filter Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/filter.png)
-
-## Event Detail
-
-## Successful Registration
-
-## My Events
-
-## Create Event
-
-## Successful Creation
-![Successful Creation Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/Successful%20Creation.jpg)
-
-## Map
-
-## ChatBot
-!![ChatBot Mockup](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/MS7/ChatBot.jpg)
