@@ -228,7 +228,7 @@ Among all the behavioral design patterns, we decided to implement the Observer p
 
 The Observer pattern is applied through the use of Firestore’s real-time data streams and Flutter’s StreamBuilder widget. This pattern is particularly effective in applications where data changes frequently and needs to be reflected immediately in the UI.
 
-In this project, Observer is implemented as follows:
+In this project, we implemented Observer like this:
 
 - FirestoreService exposes methods like getCollectionStream(), which return Stream<List<Map<String, dynamic>>>. These are consumed by DAO classes and transformed into model objects.
 - The View uses StreamBuilder to listen to these streams and rebuild the UI whenever new data arrives. For instance, the category dropdown in CreateEventScreen uses a StreamBuilder to display the list of categories from Firestore in real time.
