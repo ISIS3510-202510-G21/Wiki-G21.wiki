@@ -253,6 +253,14 @@ The Singleton pattern supports the project’s goal of modularity by offering a 
 
 # **4. Implemented Features**
 
+* 1 functionality that uses at least one sensor in the phone.
+* 1 functionality that answers type 2 questions.
+* 1 functionality that is context aware.
+* 1 functionality that is considered smart features.
+* 1 functionality that allows users authentication.
+* 1 functionality that uses external services. (One functionality different form
+* authentication should be connected to the backend)
+
 ---
 
 # **5. Ethics Video**
