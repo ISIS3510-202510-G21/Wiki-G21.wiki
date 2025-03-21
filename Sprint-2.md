@@ -16,14 +16,6 @@
 
 **Type 1 Justification:** This question is essential for identifying the most crash-prone feature in the app, allowing the development team to prioritize fixes and improvements in critical functionalities. By reducing errors in the most problematic sections, the overall stability of the app is optimized, enhancing user experience and lowering the abandonment rate.
 
-Justification:
-
-## **Type 3**
-
-* What features of the app are used the least and could be removed or improved?
-
-**Type 3 Justification:** Identifying underutilized features allows for app optimization by either enhancing them to increase engagement or eliminating them to streamline the user experience. This ensures that development resources are focused on high-impact functionalities.
-
 ## **Type 4**
 
 * What skills are most frequently associated with the highest-attended events?
@@ -33,6 +25,10 @@ Justification:
 * What event categories generate the highest user engagement and could attract external sponsorships?
 
 **Type 4 Justification:** Understanding which event categories drive the most participation helps identify potential sponsorship and funding opportunities. Organizations looking to support skill-building initiatives can use this data to align their contributions with high-impact events, benefiting both sponsors and users. This insight enables the platform to strategically position events for monetization while enhancing educational and networking opportunities.
+
+* What is the percentage of users that attend events they register for?
+
+**Type 4 Justification:** This metric helps measure the conversion rate between registration and attendance, which is key to evaluating users' real commitment to events. A high attendance rate can be an indicator of success, attracting sponsors and institutions interested in impactful events. If the rate is low, it may suggest opportunities to improve reminders, incentives, or features that encourage actual participation.
 
 ---
 
