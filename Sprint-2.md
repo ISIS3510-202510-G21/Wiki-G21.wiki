@@ -36,7 +36,17 @@ Justification:
 
 ---
 
-# Analytics Pipeline
+# Analytics Engine and Pipeline
+
+## Analytics Engine
+
+For our backend analytics engine we chose a Firestore Database from Google´s Firebase. Firestore is a NoSQL document database designed for scalable, real-time applications. It offers real-time synchronization, offline support, and seamless integration with other Firebase services, making it a great choice for capturing and processing analytics data. The real-time synchronization ensures that analytics data is stored and updated as users interact with an application. This capability is useful for tracking feature usage, user behavior, and engagement trends without delays. This is very useful to answer some business questions listed above. Additionally, Firestore automatically scales based on usage, accommodating both small-scale applications and large user bases without requiring infrastructure maintenance.  
+
+In one hand, Firestore integrates with other Firebase tools, enhancing its functionality for analytics pipelines. It integrates with Firebase Authentication and associates analytics data with authenticated users. On the other hand, Firestore supports structured queries and automatic indexing, enabling efficient filtering and retrieval of analytics data. Some examples of this feature are: identifying most-used app features, analyzing user retention and drop-off points and detecting low-engagement areas in the app.
+
+To sum up, Firestore is a powerful backend option for real-time, scalable, and event-driven analytics pipelines in our mobile application.
+
+## Analytics Pipeline
 
 ---
 
