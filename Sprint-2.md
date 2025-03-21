@@ -40,8 +40,6 @@ Justification:
 
 ## Analytics Engine
 
----
-
 For our backend analytics engine we chose a Firestore Database from Google´s Firebase. 
 
 ![Firestore](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Firestore.jpg)
