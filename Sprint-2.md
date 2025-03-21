@@ -187,7 +187,7 @@ The Model-View-Controller (MVC) architectural pattern was adopted to promote a c
 - View: The View layer is responsible for displaying data and capturing user interactions. It is built using Flutter widgets, including screens like SignUpScreen, ProfilePage, and CreateEventScreen. Views are intentionally kept “dumb” — they don’t contain business logic but instead rely on controllers to perform actions and retrieve data.
 - Controller: The Controller acts as the intermediary between the View and the Model layers. It handles user inputs, prepares data for display, and delegates business operations to the appropriate repository or DAO. For example, EventController receives the Event object from the view and passes it to the repository for persistence.
 
-This pattern improves modularity and testability. Developers can work on views, controllers, and models independently, which facilitates team collaboration and reduces the risk of unintended side effects.
+This pattern improves modularity and testability.
 
 ---
 
