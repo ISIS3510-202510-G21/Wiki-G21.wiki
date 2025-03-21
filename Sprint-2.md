@@ -134,9 +134,27 @@ The architectural layers are:
 
 ### **3.2.2 Pipes and Filters Architectural Style**
 
+Since Firestore provides a vast amount of data on users, sessions, bugs, crashes, and other analytics, we recognized the need for a structured approach to manage and refine this information. Not all components require the full dataset, and in many cases, data must be filtered, processed, or reformatted to generate meaningful insights. To address this, we implemented a Filter component that acts as an intermediary between Firestore and the application’s logic, ensuring that only relevant and structured data reaches the components that request it. This approach prevents individual components from handling raw data processing, promoting modularity, efficiency, and maintainability.  
+
+To achieve this, our component and class diagrams include a dedicated Firebase Data Processor, responsible for filtering and processing data retrieved from Firestore. This component prepares and optimizes the data before passing it to the Facade, which encapsulates the logic for backend interactions. By centralizing data filtering within the Firebase Data Processor, we ensure a cleaner architecture, reduced redundancy, and a more efficient flow of analytics data throughout the application.
+
 ---
 
 ## **3.3 Architectural Patterns**
+
+We decided to implement these architectural patterns to solve particular situations:
+
+* Model-View-ViewModel (MVVM)
+
+### *3.3.1 Model-View-ViewModel (MVVM)**
+
+The Model-View-ViewModel (MVVM) architectural pattern was chosen for the application due to its ability to separate concerns, improve code maintainability, and enhance scalability. Given that the application handles real-time data from Firestore, user interactions, and multiple business logic components, MVVM provides a structured and modular way to manage these responsibilities effectively. MVVM divides the application into three distinct layers:
+
+- Model: Handles data logic, including Firestore interactions and backend services.
+- ViewModel: Acts as an intermediary, preparing data for the UI while maintaining state and logic.
+- View: The UI layer, responsible for rendering data and capturing user interactions.
+
+This separation makes it easier to modify or extend parts of the application without affecting others.
 
 ---
 
