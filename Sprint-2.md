@@ -196,8 +196,11 @@ This pattern improves modularity and testability. Developers can work on views, 
 We decided to implement these type of design patterns to solve certain issues within our application:
 
 - Structural Design Patterns
+  - DAO - Dart
 - Behavioral Design Patterns
+  - Observer - Dart
 - Creational Design Patterns
+  - Singleton - Dart
 
 ### **3.4.1 Structural Design Patterns**
 
@@ -207,7 +210,7 @@ Among all the structural design patterns we decided to implement the Facade patt
 
 - **External Services Facade**: This facade manages communication with third-party APIs and external data sources, ensuring that the application interacts with these services through a unified and consistent interface. It encapsulates API calls, authentication mechanisms, and response processing, simplifying the integration of payment gateways, geolocation services, or external analytics tools. By using this facade, the system remains loosely coupled, making it easier to replace or extend external services in the future.
 
-### **Data Access Object (DAO)**
+#### **Data Access Object (DAO)**
 
 The Data Access Object (DAO) pattern was adopted to encapsulate and standardize all interactions with the Firestore database. Each major collection in Firestore — such as events, users, profiles, locations, and categories — has a corresponding DAO class that provides dedicated methods for common operations:
 
@@ -221,7 +224,7 @@ This pattern enhances maintainability and reusability by consolidating Firestore
 
 Among all the behavioral design patterns, we decided to implement the Observer pattern. This pattern is very useful for improving the connection between Views and ViewModels, ensuring that UI components react automatically to changes in underlying data without requiring direct coupling. In our application, the ViewModel exposes observable data streams using LiveData or StateFlow, allowing Views to automatically update when data changes. This ensures a reactive UI, improving performance and reducing the need for manual refreshes.
 
-### **Observer pattern**
+#### **Observer pattern**
 
 The Observer pattern is applied through the use of Firestore’s real-time data streams and Flutter’s StreamBuilder widget. This pattern is particularly effective in applications where data changes frequently and needs to be reflected immediately in the UI.
 
@@ -232,9 +235,9 @@ In this project, Observer is implemented as follows:
 - The benefit: Any changes in the Firestore database — such as a new category being added — are automatically reflected in the app’s UI without needing manual refreshes or additional logic.
 This results in a reactive, efficient, and real-time application experience, leveraging Firestore's native capabilities and Flutter's reactive widget tree.
 
-### **3.4.1 Creational Design Patterns**
+### **3.4.3 Creational Design Patterns**
 
-### **Singleton pattern**
+#### **Singleton pattern**
 
 The Singleton pattern is applied in the FirestoreService class, which acts as the centralized access point for all Firestore operations. The Singleton ensures that there is only one instance of FirestoreService throughout the lifecycle of the application.
 
