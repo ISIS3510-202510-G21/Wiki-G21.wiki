@@ -160,6 +160,23 @@ This separation makes it easier to modify or extend parts of the application wit
 
 ## **3.4 Design Patterns**
 
+We decided to implement these type of design patterns to solve certain issues within our application:
+
+- Structural Design Patterns
+- Behavioral Design Patterns
+
+### **3.4.1 Structural Design Patterns**
+
+Among all the structural design patterns we decided to implement the Facade pattern. This pattern was implemented in the application to simplify interactions between different architectural layers and reduce complexity when accessing backend services and data processing components. Given that the application retrieves and processes a large volume of data from Firestore the Facade pattern provides a unified interface for handling these operations efficiently. In the diagrams presented above, the Facade pattern can be seen in these cases:
+
+- **Firebase Services Facade**: This facade acts as an intermediary between the application and Firestore, handling all interactions related to data retrieval, updates, and real-time synchronization. It abstracts the complexity of Firestore queries, ensuring that ViewModels and other components receive structured and filtered data without directly interacting with Firestore. This improves code maintainability, reduces redundancy, and centralizes error handling and caching strategies.  
+
+- **External Services Facade**: This facade manages communication with third-party APIs and external data sources, ensuring that the application interacts with these services through a unified and consistent interface. It encapsulates API calls, authentication mechanisms, and response processing, simplifying the integration of payment gateways, geolocation services, or external analytics tools. By using this facade, the system remains loosely coupled, making it easier to replace or extend external services in the future.
+
+### **3.4.2 Behavioral Design Patterns**
+
+Among all the behavioral design patterns, we decided to implement the Observer pattern. This pattern is very useful for improving the connection between Views and ViewModels, ensuring that UI components react automatically to changes in underlying data without requiring direct coupling. In our application, the ViewModel exposes observable data streams using LiveData or StateFlow, allowing Views to automatically update when data changes. This ensures a reactive UI, improving performance and reducing the need for manual refreshes.
+
 ---
 
 # **4. Implemented Features**
