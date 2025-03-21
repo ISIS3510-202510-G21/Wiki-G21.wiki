@@ -51,6 +51,28 @@ Here is the list of the created collections:
 ![Firestore Database](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Firestore%20Database.png)
 
 ## **2.2 Analytics Pipeline**
+![Pipeline](https://github.com/user-attachments/assets/c0899f03-6954-454d-971c-d4acc4a5e5af)
+This analytical pipeline is designed to extract, process, and analyze data from Firebase Firestore to answer key business questions and generate valuable insights through Power BI. Below is a step-by-step breakdown of how the pipeline works:
+
+**Step 1: Data Extraction (data_loader.py)**
+- The pipeline starts by extracting raw data from Firebase Firestore, which contains collections of structured documents.
+- The script data_loader.py connects to Firebase, retrieves all collections, and converts them into a structured Python dictionary.
+- This step ensures that the pipeline captures the latest data while maintaining document IDs for relationships.
+
+**Step 2: Data Transformation (BQ/)**
+- After extraction, the data is processed in the BQ/ directory using specialized Python scripts.
+- The transformations are mean to answer the business question through the transformation of data. These transformations clean, aggregate, and structure the data for meaningful insigh.
+
+**Step 3: Data Export to CSV (exporter_csv.py)**
+- Once the data is processed, the results are exported as CSV files using exporter_csv.py.
+- The CSV files are stored in the csv_output/ directory for easy access.
+- The script ensures that:
+    - Data is properly formatted for analysis.
+    - CSV files are structured for smooth integration with Power BI.
+
+**Step 4: Data Visualization (Power BI)**
+
+The CSV files are loaded into Power BI to create interactive dashboards with the answer of the businnes questions. 
 
 ---
 
