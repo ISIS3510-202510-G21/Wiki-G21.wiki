@@ -62,11 +62,33 @@ Here is the list of the created collections:
 
 ## Architectural Diagrams
 
+In this section we will present the architectural diagrams, which are part of the design process of the software components of the application. The following diagramas will be presented in detail:
 
+* Deployment and Context Diagram
+* Components Diagram
+* Class Diagram
+
+### Deployment and Context Diagram
+
+### Components Diagram (Kotlin)
+
+![Components Diagram](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Components%20Architecture.jpeg)
+
+### Components Diagram (Dart)
+
+### Class Diagram (Kotlin)
+
+### Class Diagram (Dart)
+
+---
 
 ## Architectural Styles
 
+---
+
 ## Architectural Patterns
+
+---
 
 ## Design Patterns
 
