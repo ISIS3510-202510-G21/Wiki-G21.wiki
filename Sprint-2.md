@@ -92,8 +92,7 @@ The architectural layers are:
   - Data retrieval and storage logic.  
   - Processing of business rules before passing data to the Presentation Layer.  
   - Service implementations for data persistence and network communication.  
-
-This layer also contains Facades, which abstract underlying complexities and serve as entry points for the Presentation Layer to interact with business logic in a controlled manner.  
+  - This layer also contains Facades, which abstract underlying complexities and serve as entry points for the Presentation Layer to interact with business logic in a controlled manner.  
 
 * The External Services Layer that handles API calls and third-party services like Firebase.  
 
