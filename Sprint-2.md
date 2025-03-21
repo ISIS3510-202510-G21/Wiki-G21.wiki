@@ -124,9 +124,9 @@ Each of these layers has a dedicated Facade to ensure a controlled and structure
 
 ### **3.1.3 Components Diagram (Dart)**
 
-### **3.1.4 Class Diagram (Kotlin)**
+### **3.1.4 Class Diagram**
 
-### **3.1.5 Class Diagram (Dart)**
+
 
 ---
 
@@ -166,7 +166,8 @@ To achieve this, our component and class diagrams include a dedicated Firebase D
 
 We decided to implement these architectural patterns to solve particular situations:
 
-* Model-View-ViewModel (MVVM)
+* **Kotlin:** Model-View-ViewModel (MVVM)
+* **Flutter:** Model-View-Controller (MVC)
 
 ### **3.3.1 Model-View-ViewModel (MVVM)**
 
@@ -177,8 +178,6 @@ The Model-View-ViewModel (MVVM) architectural pattern was chosen for the applica
 - View: The UI layer, responsible for rendering data and capturing user interactions.
 
 This separation makes it easier to modify or extend parts of the application without affecting others.
-
-* Model-View-Controller (MVC)
 
 ### **3.3.2 Model-View-Controller (MVC)**
 
