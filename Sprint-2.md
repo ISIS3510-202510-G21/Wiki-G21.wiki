@@ -50,7 +50,7 @@ In one hand, Firestore integrates with other Firebase tools, enhancing its funct
 
 To sum up, Firestore is a powerful backend option for real-time, scalable, and event-driven analytics pipelines in our mobile application. The strategy used to create the analytics engine was to link the Firebase project (Kotlin and Dart) to be able to use the Firebase SDK inside the coding environments. Also, a Firestore database was created to store the data as collections and documents. This is really important to retrieve the necessary information to improve the mobile application. 
 
-Here are the created collections:
+Here is the list of the created collections:
 
 ![Firestore Database](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Firestore%20Database.png)
 
