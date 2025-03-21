@@ -74,6 +74,33 @@ In this section we will present the architectural diagrams, which are part of th
 
 ![Components Diagram](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Components%20Architecture.jpeg)
 
+The component diagram illustrates how various components interact and communicate. The system follows a multi-layered (tiered) architectural style, ensuring a clear separation of concerns by dividing functionalities into distinct layers. This approach enhances maintainability, scalability, and testability while ensuring modularity. The project adopts the Model-View-ViewModel (MVVM) architectural pattern, which is well-suited for modern mobile application development. Three primary packages were designed:  
+
+- Models: Define the core data structures and business logic.  
+- ViewModels: Act as an intermediary between the UI and business logic, processing and preparing data for display.  
+- Views: Represent the user interface components responsible for rendering data and capturing user interactions.  
+
+The architectural layers are:
+
+* The Presentation Layer comprises Views and ViewModels. This layer is responsible for:  
+- Rendering data on the device’s screen.  
+- Handling user interactions and responding to UI events.  
+- Processing and formatting data before displaying it.  
+- Ensuring a reactive UI experience using data-binding techniques.  
+
+* The Business Layer consists of Models and Services that handle:  
+- Data retrieval and storage logic.  
+- Processing of business rules before passing data to the Presentation Layer.  
+- Service implementations for data persistence and network communication.  
+
+This layer also contains Facades, which abstract underlying complexities and serve as entry points for the Presentation Layer to interact with business logic in a controlled manner.  
+
+* The External Services Layer that handles API calls and third-party services like Firebase.  
+
+* The Mobile Device Layer that interacts with the device’s native capabilities, such as GPS.  
+
+Each of these layers has a dedicated Facade to ensure a controlled and structured communication flow between them and the rest of the application.
+
 ### 3.1.3 Components Diagram (Dart)
 
 ### 3.1.4 Class Diagram (Kotlin)
