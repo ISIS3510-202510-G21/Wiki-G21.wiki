@@ -10,12 +10,6 @@
 
 # **1. Business Questions**
 
-## **Type 1**
-
-* Which app feature experiences the most crashes or unexpected failures?
-
-**Type 1 Justification:** This question is essential for identifying the most crash-prone feature in the app, allowing the development team to prioritize fixes and improvements in critical functionalities. By reducing errors in the most problematic sections, the overall stability of the app is optimized, enhancing user experience and lowering the abandonment rate.
-
 ## **Type 4**
 
 * What skills are most frequently associated with the highest-attended events?
@@ -29,6 +23,10 @@
 * What is the percentage of users that attend events they register for?
 
 **Type 4 Justification:** This metric helps measure the conversion rate between registration and attendance, which is key to evaluating users' real commitment to events. A high attendance rate can be an indicator of success, attracting sponsors and institutions interested in impactful events. If the rate is low, it may suggest opportunities to improve reminders, incentives, or features that encourage actual participation.
+
+* What is the average price of the most-attended events?
+
+**Type 4 Justification:** Understanding the relationship between event pricing and attendance helps identify optimal price points that maximize participation without compromising revenue. This insight is valuable for event organizers, educational institutions, and sponsors seeking to promote high-impact activities. Additionally, it can support the development of dynamic pricing strategies and freemium/premium models within the platform, enhancing both accessibility and profitability.
 
 ---
 
