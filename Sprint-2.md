@@ -146,7 +146,7 @@ We decided to implement these architectural patterns to solve particular situati
 
 * Model-View-ViewModel (MVVM)
 
-### *3.3.1 Model-View-ViewModel (MVVM)**
+### **3.3.1 Model-View-ViewModel (MVVM)**
 
 The Model-View-ViewModel (MVVM) architectural pattern was chosen for the application due to its ability to separate concerns, improve code maintainability, and enhance scalability. Given that the application handles real-time data from Firestore, user interactions, and multiple business logic components, MVVM provides a structured and modular way to manage these responsibilities effectively. MVVM divides the application into three distinct layers:
 
