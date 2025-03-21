@@ -8,7 +8,7 @@
 
 --- 
 
-# Business Questions
+# 1. Business Questions
 
 ## Type 1
 
@@ -36,9 +36,9 @@ Justification:
 
 ---
 
-# Analytics Engine and Pipeline
+# 2. Analytics Engine and Pipeline
 
-## Analytics Engine
+## 2.1 Analytics Engine
 
 For our backend analytics engine we chose a Firestore Database from Google´s Firebase. 
 
@@ -54,13 +54,13 @@ Here is the list of the created collections:
 
 ![Firestore Database](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Firestore%20Database.png)
 
-## Analytics Pipeline
+## 2.2 Analytics Pipeline
 
 ---
 
-# Architectural Design
+# 3. Architectural Design
 
-## Architectural Diagrams
+## 3.1 Architectural Diagrams
 
 In this section we will present the architectural diagrams, which are part of the design process of the software components of the application. The following diagramas will be presented in detail:
 
@@ -70,42 +70,42 @@ In this section we will present the architectural diagrams, which are part of th
 
 ---
 
-### Deployment and Context Diagram
+### 3.1.1 Deployment and Context Diagram
 
 ---
 
-### Components Diagram (Kotlin)
+### 3.1.2 Components Diagram (Kotlin)
 
 ---
 
 ![Components Diagram](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Components%20Architecture.jpeg)
 
-### Components Diagram (Dart)
+### 3.1.3 Components Diagram (Dart)
 
 ---
 
-### Class Diagram (Kotlin)
+### 3.1.4 Class Diagram (Kotlin)
 
 ---
 
-### Class Diagram (Dart)
+### 3.1.5 Class Diagram (Dart)
 
 ---
 
-## Architectural Styles
+## 3.2 Architectural Styles
 
 ---
 
-## Architectural Patterns
+## 3.3 Architectural Patterns
 
 ---
 
-## Design Patterns
+## 3.4 Design Patterns
 
 ---
 
-# Implemented Features
+# 4. Implemented Features
 
 ---
 
-# Ethics Video
+# 5. Ethics Video
