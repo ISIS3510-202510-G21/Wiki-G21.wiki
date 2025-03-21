@@ -83,15 +83,15 @@ The component diagram illustrates how various components interact and communicat
 The architectural layers are:
 
 * The Presentation Layer comprises Views and ViewModels. This layer is responsible for:  
-- Rendering data on the device’s screen.  
-- Handling user interactions and responding to UI events.  
-- Processing and formatting data before displaying it.  
-- Ensuring a reactive UI experience using data-binding techniques.  
+  - Rendering data on the device’s screen.  
+  - Handling user interactions and responding to UI events.  
+  - Processing and formatting data before displaying it.  
+  - Ensuring a reactive UI experience using data-binding techniques.  
 
 * The Business Layer consists of Models and Services that handle:  
-- Data retrieval and storage logic.  
-- Processing of business rules before passing data to the Presentation Layer.  
-- Service implementations for data persistence and network communication.  
+  - Data retrieval and storage logic.  
+  - Processing of business rules before passing data to the Presentation Layer.  
+  - Service implementations for data persistence and network communication.  
 
 This layer also contains Facades, which abstract underlying complexities and serve as entry points for the Presentation Layer to interact with business logic in a controlled manner.  
 
