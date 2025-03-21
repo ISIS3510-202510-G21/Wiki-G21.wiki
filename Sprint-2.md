@@ -40,6 +40,8 @@ Justification:
 
 ## Analytics Engine
 
+---
+
 For our backend analytics engine we chose a Firestore Database from Google´s Firebase. 
 
 ![Firestore](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Firestore.jpg)
@@ -68,15 +70,25 @@ In this section we will present the architectural diagrams, which are part of th
 * Components Diagram
 * Class Diagram
 
+---
+
 ### Deployment and Context Diagram
 
+---
+
 ### Components Diagram (Kotlin)
+
+---
 
 ![Components Diagram](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Components%20Architecture.jpeg)
 
 ### Components Diagram (Dart)
 
+---
+
 ### Class Diagram (Kotlin)
+
+---
 
 ### Class Diagram (Dart)
 
