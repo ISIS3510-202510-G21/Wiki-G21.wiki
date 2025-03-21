@@ -56,6 +56,14 @@ To sum up, Firestore is a powerful backend option for real-time, scalable, and e
 
 # Architectural Design
 
+## Architectural Diagrams
+
+## Architectural Styles
+
+## Architectural Patterns
+
+## Design Patterns
+
 ---
 
 # Implemented Features
