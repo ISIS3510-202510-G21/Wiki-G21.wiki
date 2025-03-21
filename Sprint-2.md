@@ -172,6 +172,18 @@ The Model-View-ViewModel (MVVM) architectural pattern was chosen for the applica
 
 This separation makes it easier to modify or extend parts of the application without affecting others.
 
+* Model-View-Controller (MVC)
+
+### **3.3.2 Model-View-Controller (MVC)**
+
+The Model-View-Controller (MVC) architectural pattern was adopted to promote a clear separation of concerns, simplify code maintenance, simplify development workflows, and improve maintainability. The MVC structure supports modular development by organizing the app into three distinct but connected layers:
+
+- Model: Encapsulates the business logic and data structure of the application. It includes Dart classes like Event, User, and Profile, which define the core entities and provide fromMap() and toMap() methods to handle data serialization for Firestore communication. This layer is free of UI logic, ensuring data consistency across the application.
+- View: The View layer is responsible for displaying data and capturing user interactions. It is built using Flutter widgets, including screens like SignUpScreen, ProfilePage, and CreateEventScreen. Views are intentionally kept “dumb” — they don’t contain business logic but instead rely on controllers to perform actions and retrieve data.
+- Controller: The Controller acts as the intermediary between the View and the Model layers. It handles user inputs, prepares data for display, and delegates business operations to the appropriate repository or DAO. For example, EventController receives the Event object from the view and passes it to the repository for persistence.
+
+This pattern improves modularity and testability. Developers can work on views, controllers, and models independently, which facilitates team collaboration and reduces the risk of unintended side effects.
+
 ---
 
 ## **3.4 Design Patterns**
@@ -192,6 +204,39 @@ Among all the structural design patterns we decided to implement the Facade patt
 ### **3.4.2 Behavioral Design Patterns**
 
 Among all the behavioral design patterns, we decided to implement the Observer pattern. This pattern is very useful for improving the connection between Views and ViewModels, ensuring that UI components react automatically to changes in underlying data without requiring direct coupling. In our application, the ViewModel exposes observable data streams using LiveData or StateFlow, allowing Views to automatically update when data changes. This ensures a reactive UI, improving performance and reducing the need for manual refreshes.
+
+### **3.4.3 Data Access Object (DAO)**
+
+The Data Access Object (DAO) pattern was adopted to encapsulate and standardize all interactions with the Firestore database. Each major collection in Firestore — such as events, users, profiles, locations, and categories — has a corresponding DAO class that provides dedicated methods for common operations:
+
+- Insertion and updates: Methods like insertEvent(), updateUser(), or insertProfile() handle document creation and modification.
+- Queries: Methods like getUsersStream() or getLocationById() retrieve data, often in the form of real-time Streams for use in reactive UI components.
+- Abstraction: DAOs isolate Firestore logic from business rules, ensuring that data-handling code is not scattered throughout the app.
+
+This pattern enhances maintainability and reusability by consolidating Firestore operations in a single point of responsibility for each data entity. Changes to database logic (e.g., query optimization or field restructuring) can be made within the DAO without affecting the rest of the application.
+
+### **3.4.4 Observer pattern**
+
+The Observer pattern is applied through the use of Firestore’s real-time data streams and Flutter’s StreamBuilder widget. This pattern is particularly effective in applications where data changes frequently and needs to be reflected immediately in the UI.
+
+In this project, Observer is implemented as follows:
+
+- FirestoreService exposes methods like getCollectionStream(), which return Stream<List<Map<String, dynamic>>>. These are consumed by DAO classes and transformed into model objects.
+- The View uses StreamBuilder to listen to these streams and rebuild the UI whenever new data arrives. For instance, the category dropdown in CreateEventScreen uses a StreamBuilder to display the list of categories from Firestore in real time.
+- The benefit: Any changes in the Firestore database — such as a new category being added — are automatically reflected in the app’s UI without needing manual refreshes or additional logic.
+This results in a reactive, efficient, and real-time application experience, leveraging Firestore's native capabilities and Flutter's reactive widget tree.
+
+### **3.4.5 Singleton pattern**
+
+The Singleton pattern is applied in the FirestoreService class, which acts as the centralized access point for all Firestore operations. The Singleton ensures that there is only one instance of FirestoreService throughout the lifecycle of the application.
+
+Key advantages of using Singleton here include:
+
+- Shared state and configuration: The same Firestore instance and configuration are used across all DAO classes and controllers, ensuring consistent behavior.
+- Reduced memory overhead: Since only one instance is created and reused, there is no redundant object instantiation.
+- Centralized logic: All common Firestore utility methods (like addDocument(), getCollectionStream(), or updateDocument()) are defined in one place, promoting clean code and reducing duplication.
+
+The Singleton pattern supports the project’s goal of modularity by offering a single, reliable interface for data access that can be used safely across the application.
 
 ---
 
