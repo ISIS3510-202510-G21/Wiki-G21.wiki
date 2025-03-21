@@ -68,25 +68,15 @@ In this section we will present the architectural diagrams, which are part of th
 * Components Diagram
 * Class Diagram
 
----
-
 ### 3.1.1 Deployment and Context Diagram
 
----
-
 ### 3.1.2 Components Diagram (Kotlin)
-
----
 
 ![Components Diagram](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Components%20Architecture.jpeg)
 
 ### 3.1.3 Components Diagram (Dart)
 
----
-
 ### 3.1.4 Class Diagram (Kotlin)
-
----
 
 ### 3.1.5 Class Diagram (Dart)
 
