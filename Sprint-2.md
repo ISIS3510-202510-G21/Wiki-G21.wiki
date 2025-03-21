@@ -10,6 +10,12 @@
 
 # **1. Business Questions**
 
+## **Type 2**
+
+* Which event category does a user like the most?
+
+**Type 2 Justification:** Understanding a user's preferred event category allows the app to provide personalized recommendations, ensuring that users receive event suggestions that align with their interests. This enhances user engagement by making the event discovery process more relevant and intuitive. Additionally, improving event relevance increases participation rates and helps event organizers reach the right audience. By leveraging this data, the app can refine its recommendation algorithms, creating a more seamless and engaging user experience.
+
 ## **Type 4**
 
 * What skills are most frequently associated with the highest-attended events?
