@@ -8,9 +8,9 @@
 
 --- 
 
-# 1. Business Questions
+# **1. Business Questions**
 
-## Type 1
+## **Type 1**
 
 * Which app feature experiences the most crashes or unexpected failures?
 
@@ -18,13 +18,13 @@
 
 Justification:
 
-## Type 3
+## **Type 3**
 
 * What features of the app are used the least and could be removed or improved?
 
 **Type 3 Justification:** Identifying underutilized features allows for app optimization by either enhancing them to increase engagement or eliminating them to streamline the user experience. This ensures that development resources are focused on high-impact functionalities.
 
-## Type 4
+## **Type 4**
 
 * What skills are most frequently associated with the highest-attended events?
 
@@ -36,9 +36,9 @@ Justification:
 
 ---
 
-# 2. Analytics Engine and Pipeline
+# **2. Analytics Engine and Pipeline**
 
-## 2.1 Analytics Engine
+## **2.1 Analytics Engine**
 
 For our backend analytics engine we chose a Firestore Database from Google´s Firebase. 
 
@@ -54,13 +54,13 @@ Here is the list of the created collections:
 
 ![Firestore Database](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Firestore%20Database.png)
 
-## 2.2 Analytics Pipeline
+## **2.2 Analytics Pipeline**
 
 ---
 
-# 3. Architectural Design
+# **3. Architectural Design**
 
-## 3.1 Architectural Diagrams
+## **3.1 Architectural Diagrams**
 
 In this section we will present the architectural diagrams, which are part of the design process of the software components of the application. The following diagramas will be presented in detail:
 
@@ -68,9 +68,9 @@ In this section we will present the architectural diagrams, which are part of th
 * Components Diagram
 * Class Diagram
 
-### 3.1.1 Deployment and Context Diagram
+### **3.1.1 Deployment and Context Diagram**
 
-### 3.1.2 Components Diagram (Kotlin)
+### **3.1.2 Components Diagram (Kotlin)**
 
 ![Components Diagram](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Components%20Architecture.jpeg)
 
@@ -100,28 +100,52 @@ The architectural layers are:
 
 Each of these layers has a dedicated Facade to ensure a controlled and structured communication flow between them and the rest of the application.
 
-### 3.1.3 Components Diagram (Dart)
+### **3.1.3 Components Diagram (Dart)**
 
-### 3.1.4 Class Diagram (Kotlin)
+### **3.1.4 Class Diagram (Kotlin)**
 
-### 3.1.5 Class Diagram (Dart)
-
----
-
-## 3.2 Architectural Styles
+### **3.1.5 Class Diagram (Dart)**
 
 ---
 
-## 3.3 Architectural Patterns
+## **3.2 Architectural Styles**
+
+### **3.2.1 Multi-tier Architectural Style**
+
+As explained before, our application connects to various external services so it is important to have layers that manage correctly these interactions. For that reason, by separating architectural components between layers, it is easier to divide responsiblities and improve performance. 
+
+The architectural layers are:
+
+* The Presentation Layer comprises Views and ViewModels. This layer is responsible for:  
+  - Rendering data on the device’s screen.  
+  - Handling user interactions and responding to UI events.  
+  - Processing and formatting data before displaying it.  
+  - Ensuring a reactive UI experience using data-binding techniques.  
+
+* The Business Layer consists of Models and Services that handle:  
+  - Data retrieval and storage logic.  
+  - Processing of business rules before passing data to the Presentation Layer.  
+  - Service implementations for data persistence and network communication.  
+  - This layer also contains Facades, which abstract underlying complexities and serve as entry points for the Presentation Layer to interact with business logic in a controlled manner.  
+
+* The External Services Layer that handles API calls and third-party services like Firebase.  
+
+* The Mobile Device Layer that interacts with the device’s native capabilities, such as GPS.
+
+### **3.2.2 Pipes and Filters Architectural Style**
 
 ---
 
-## 3.4 Design Patterns
+## **3.3 Architectural Patterns**
 
 ---
 
-# 4. Implemented Features
+## **3.4 Design Patterns**
 
 ---
 
-# 5. Ethics Video
+# **4. Implemented Features**
+
+---
+
+# **5. Ethics Video**
