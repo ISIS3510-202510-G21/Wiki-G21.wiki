@@ -48,7 +48,11 @@ Firestore is a NoSQL document database designed for scalable, real-time applicat
 
 In one hand, Firestore integrates with other Firebase tools, enhancing its functionality for analytics pipelines. It integrates with Firebase Authentication and associates analytics data with authenticated users. On the other hand, Firestore supports structured queries and automatic indexing, enabling efficient filtering and retrieval of analytics data. Some examples of this feature are: identifying most-used app features, analyzing user retention and drop-off points and detecting low-engagement areas in the app.
 
-To sum up, Firestore is a powerful backend option for real-time, scalable, and event-driven analytics pipelines in our mobile application.
+To sum up, Firestore is a powerful backend option for real-time, scalable, and event-driven analytics pipelines in our mobile application. The strategy used to create the analytics engine was to link the Firebase project (Kotlin and Dart) to be able to use the Firebase SDK inside the coding environments. Also, a Firestore database was created to store the data as collections and documents. This is really important to retrieve the necessary information to improve the mobile application. 
+
+Here are the created collections:
+
+![Firestore Database](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Firestore%20Database.png)
 
 ## Analytics Pipeline
 
@@ -57,6 +61,8 @@ To sum up, Firestore is a powerful backend option for real-time, scalable, and e
 # Architectural Design
 
 ## Architectural Diagrams
+
+
 
 ## Architectural Styles
 
