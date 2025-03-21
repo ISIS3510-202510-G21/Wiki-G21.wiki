@@ -261,7 +261,7 @@ We implemented location-based features using the device's GPS sensor. This is us
 
 The app recommends events to users based on their interests. These interests are inferred from the categories the user interacts with the most (e.g., events they attend, like, or explore), enabling personalized suggestions that go beyond simple keyword filtering.
 
-* **Context-Aware Functionality – “Nearby Events”:**
+* **Context-Aware Functionality – “Nearby Events”**
 
 On the home screen, we integrated a “Nearby Events” section that dynamically shows events close to the user’s real-time location. This enhances user experience by providing context-relevant results based on where they are.
 
