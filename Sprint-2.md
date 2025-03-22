@@ -96,6 +96,7 @@ In this section we will present the architectural diagrams, which are part of th
 * Class Diagram
 
 ### **3.1.1 Deployment and Context Diagram**
+![Deployment Diagram](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Deployment_KotlinG21_Sprint2.png)
 
 ### **3.1.2 Components Diagram (Kotlin)**
 
@@ -421,3 +422,7 @@ The map view uses the Google Maps API to display event locations interactively. 
 ---
 
 # **5. Ethics Video**
+
+You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/CJd4LI8_nd0) directly.
+
+[![Ethics Video - Sprint 2](https://img.youtube.com/vi/CJd4LI8_nd0/0.jpg)](https://youtu.be/CJd4LI8_nd0)
