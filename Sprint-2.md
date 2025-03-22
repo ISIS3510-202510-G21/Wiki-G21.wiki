@@ -167,6 +167,39 @@ Each of these layers has a dedicated Facade to ensure a controlled and structure
 ### **3.1.3 Components Diagram (Dart)**
 ![Components Diagram drawio](https://github.com/user-attachments/assets/3e296303-6164-40c9-80eb-794a5917b2de)
 
+The application follows a layered architecture aligned with software engineering best practices. The system is modularized into clearly defined layers, enabling high cohesion within modules and low coupling between them. This promotes maintainability, testability, and scalability.
+
+**Layers and components**
+
+**Presentation Layer** 
+This layer handles the user interface and interactions. Each screen (for example, SignUpView, HomeView, MapView) communicates with its corresponding controller in the Business Layer. The controllers abstract business logic and expose clean methods to the views.
+
+**Business Layer (Controllers & Repositories)** 
+Controllers act as the bridge between views and repositories. They orchestrate use cases and manage application logic. Repositories encapsulate access to data sources, offering a consistent interface for CRUD operations.
+
+Example:
+EventController → EventRepository → EventDAO
+ProfileController → ProfileRepository → ProfileDAO
+
+This enforces the Single Responsibility Principle and prepares the app for easier feature growth or backend changes.
+
+**Data Access Layer** This layer communicates directly with the backend through a centralized FirestoreService. It uses the DAO (Data Access Object) pattern to isolate Firestore-specific logic and ensures that business logic stays unaffected by database changes.
+FirestoreService is implemented as a Singleton, ensuring a single instance manages all access to the Firestore database efficiently.
+
+**Domain Model Layer** This defines the core data structures (Event, User, Profile, Location, Category, Interest) used across the app. It enforces type safety and consistent data handling.
+
+**Observer Mechanism** The app uses Streams, ChangeNotifier, and the Provider package to implement the Observer Pattern. This enables real-time updates between UI and data sources, especially for Firestore-based streams.
+
+**Mobile Device Layer** Includes integration with native GPS sensors to provide location-aware functionality such as "Nearby Events".
+
+**External Services Layer**
+
+Integrates with third-party services:
+* Firebase Authentication & Firestore (via Firebase API) for backend operations
+* Google Maps API for location visualization
+
+**Analytics Engine** All relevant user actions and data flows are tracked and reported through Firebase Analytics, allowing for insights into user behavior and system performance.
+
 
 ### **3.1.4 Class Diagram**
 ![moviles - clases](https://github.com/user-attachments/assets/345d7bc2-53e7-4edc-b80d-9da2fb3793b2)
