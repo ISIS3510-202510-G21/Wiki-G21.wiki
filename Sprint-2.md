@@ -127,7 +127,127 @@ Each of these layers has a dedicated Facade to ensure a controlled and structure
 ### **3.1.4 Class Diagram**
 ![moviles - clases](https://github.com/user-attachments/assets/345d7bc2-53e7-4edc-b80d-9da2fb3793b2)
 
+**Entities and Relationships**
 
+**1. User**
+
+  **Attributes:**
+
+  - email
+
+  - name
+
+  - user_type
+
+  **Relationships:**
+
+  - 1-to-1 with Profile (each user has one profile).
+
+  - Many-to-many with User (followers and following).
+
+  - Many-to-many with Event (attendees - users register for events).
+
+  - Many-to-many with Event (recommendations - users receive event suggestions).
+
+  - Many-to-many with Interest (users can have multiple interests).
+
+**2. Profile**
+
+**Attributes:**
+
+  - id
+
+  - description
+
+  - headline
+
+**Relationships:**
+
+  - 1-to-1 with User (each user has one profile).
+
+**3. Event**
+
+  **Attributes:**
+
+  - id
+
+  - name
+
+  - description
+
+  - startDate
+
+  - endDate
+
+  - image
+
+  - users_registered
+
+  - cost
+
+  **Relationships:**
+
+  - Many-to-one with Category (each event belongs to one category).
+
+  - Many-to-one with Location (each event takes place at one location).
+
+  - Many-to-many with User (attendees - users register for events).
+
+  - Many-to-many with User (recommendations - events are recommended to users).
+
+**4. Category**
+
+  **Attributes:**
+
+  - id
+
+  - name
+
+  **Relationships:**
+
+  - One-to-many with Event (each category has multiple events).
+
+**5. Location**
+
+  **Attributes:**
+
+  - id
+
+  - address
+
+  - city
+
+  - details
+
+  - university
+
+  **Relationships:**
+
+  - One-to-many with Event (each event has a specific location).
+**6. Interest**
+
+  **Attributes:**
+
+  - id
+
+  - name
+
+  **Relationships:**
+
+  - Many-to-many with User (users can have multiple interests).
+
+**Summary of Key Relationships**
+- Users can follow other users.
+
+- Users register for events (attendees).
+
+- Users receive event recommendations.
+
+- Events belong to a category and take place at a specific location.
+
+- User interests influence event recommendations.
+
+This structure allows users to explore events, follow others, and receive personalized recommendations, creating a dynamic event management system.
 
 ---
 
