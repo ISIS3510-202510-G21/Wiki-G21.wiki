@@ -1,10 +1,10 @@
 # Overview
 
-1. [Business Questions](#business-questions)
-2. [Analytics Pipeline](#analytics-pipeline)
-3. [Architectural Design](#architectural-design)
-4. [Implemented Features](#implemented-features)
-5. [Ethics Video](#ethics-video)
+1. [Business Questions](#1-business-questions)
+2. [Analytics Pipeline](#2-analytics-pipeline)
+3. [Architectural Design](#3-architectural-design)
+4. [Implemented Features](#4-implemented-features)
+5. [Ethics Video](#5-ethics-video)
 
 --- 
 
@@ -96,7 +96,43 @@ In this section we will present the architectural diagrams, which are part of th
 * Class Diagram
 
 ### **3.1.1 Deployment and Context Diagram**
-![Deployment Diagram](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Deployment_KotlinG21_Sprint2.png)
+![Deployment Diagram](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint%202/Deployment_Diagram.png)
+
+This deployment diagram illustrates the high-level architecture of the Analytics Engine system, detailing the main components, their responsibilities, and the communication flows between them:
+
+1. Mobile Client
+- **Android Application**
+  - Developed in Kotlin and Flutter.
+  - Communicates with backend services via secure network protocols (HTTPS).
+
+2. Firebase Backend Services
+- **Firestore**
+  - A NoSQL document database that stores dynamic application data (e.g., events, user profiles, categories).
+  - Supports real-time data synchronization, ensuring the mobile client receives updates immediately.
+- **Firebase Authentication**
+  - Handles user authentication, including sign-in, sign-up, and token management.
+  - Secures access to Firebase resources and ensures that only authorized users can interact with the system.
+
+3. Third-Party Services
+- **Google Maps Platform**
+  - Integrates mapping functionalities such as geolocation and map display.
+- **IP-API (for Kotlin app)**
+  - Other services may be integrated to provide extra functionalities (e.g., external data sources, analytics, etc.).
+
+**Communication and Data Flow**
+
+1. **User Interaction**
+   - Users interact with the application, which runs on their mobile devices.
+   - The UI captures user input and triggers relevant actions (e.g., event queries, registration).
+
+2. **Backend Communication**
+   - The app communicates with Firebase backend services over HTTPS.
+   - Firestore is used for data retrieval and storage, while Firebase Authentication manages user credentials and secure access.
+
+3. **Third-Party Integration**
+   - When location data or mapping functionalities are required, the Android app makes API calls to Google Maps.
+   - Responses from external services are then integrated into the app to enhance user experience.
+
 
 ### **3.1.2 Components Diagram (Kotlin)**
 
