@@ -123,6 +123,8 @@ The architectural layers are:
 Each of these layers has a dedicated Facade to ensure a controlled and structured communication flow between them and the rest of the application.
 
 ### **3.1.3 Components Diagram (Dart)**
+![Components Diagram drawio](https://github.com/user-attachments/assets/3e296303-6164-40c9-80eb-794a5917b2de)
+
 
 ### **3.1.4 Class Diagram**
 ![moviles - clases](https://github.com/user-attachments/assets/345d7bc2-53e7-4edc-b80d-9da2fb3793b2)
