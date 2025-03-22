@@ -5,6 +5,7 @@
 3. [Architectural Design](#3-architectural-design)
 4. [Implemented Features](#4-implemented-features)
 5. [Ethics Video](#5-ethics-video)
+6. [Contributions per Team Member](#6-contributions-per-team-member)
 
 --- 
 
@@ -22,7 +23,7 @@
 
 **Type 4 Justification:** Identifying which skills are linked to the most popular events provides valuable insights into current learning trends and professional interests. This information can be leveraged by universities, employers, and training institutions to align their offerings with industry demands, develop targeted programs, and explore partnership or sponsorship opportunities. Understanding these trends also helps position the app as a key resource for skill development.
 
-* What event categories generate the highest user engagement and could attract external sponsorships?
+* What event categories generate the highest user engagement?
 
 **Type 4 Justification:** Understanding which event categories drive the most participation helps identify potential sponsorship and funding opportunities. Organizations looking to support skill-building initiatives can use this data to align their contributions with high-impact events, benefiting both sponsors and users. This insight enables the platform to strategically position events for monetization while enhancing educational and networking opportunities.
 
@@ -460,6 +461,21 @@ We implemented the Singleton pattern in this component to ensure the following a
 
 The Singleton pattern supports the project’s goal of modularity by offering a single, reliable interface for data access that can be used safely across the application.
 
+### **Builder pattern**
+
+The Map Screen view (at least for Kotlin) is implemented using the Builder pattern. In this approach, the view is constructed by progressively combining smaller, specialized composable components into a more complex and complete UI.
+
+The reason for the usage of this pattern was to ensure:
+- **Modularity:** By decomposing the UI into smaller, focused components, the code becomes more modular. Each component can be developed, tested, and maintained independently.
+
+- **Flexibility:** The Builder pattern allows for incremental construction of the UI. Developers can easily add, remove, or modify individual components without having to redesign the entire screen.
+
+- **Readability and Maintainability:** The clear structure achieved through composing smaller building blocks leads to more readable and maintainable code. It is easier for new team members to understand how the view is constructed and where to make adjustments.
+
+- **Scalability:** As the application evolves, the Builder pattern supports the addition of new features or modifications to the layout without causing major disruptions to the overall architecture. This makes the UI scalable and adaptable to future requirements.
+
+- **Encapsulation of Complexity:** Complex UI behaviors (like handling permissions, location updates, and map interactions) are encapsulated within individual components. This encapsulation minimizes the risk of bugs and reduces the overall complexity of the codebase.
+
 ---
 
 # **4. Implemented Features**
@@ -495,3 +511,123 @@ The map view uses the Google Maps API to display event locations interactively. 
 You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/CJd4LI8_nd0) directly.
 
 [![Ethics Video - Sprint 2](https://img.youtube.com/vi/CJd4LI8_nd0/0.jpg)](https://youtu.be/CJd4LI8_nd0)
+
+---
+
+# **6. Contributions per Team Member**
+
+1. **Daniela Camacho**
+  - MS6 & MS7
+
+     - Definition of Value Proposal
+     - Figma design of: Create Event, User Home, Host Home screens
+
+  - Final Deliverable
+
+     - Implemented home view (dart)
+     - Implemented map view (dart)
+     - Base of analytics pipeline
+     - Answer BQ type 4 on analytics pipeline
+     - Contributed making class diagram 
+     - Contributed making components diagram (dart)
+     - Contributed making navigations patterns (dart)
+     - Participated in Ethics Video (Security & Missinformation Risks)
+     - Contributed on the definition of architectural and design patterns
+     - Contributed on the of implementation of MVC
+     - Implementation of singleton pattern
+
+2. **Juan Manuel Jáuregui**
+- MS6 & MS7
+
+     - Definition of Icons and Images
+     - Figma design of: User Profile & MyEvent screens
+
+  - Final Deliverable
+
+- Implemented the ProfileView
+- Implemented MyEventsView
+- Implemented Firebase Integration with ProfileView, MyEventsView and HomeView
+- Implemented Type 2 Feature with Firebase Integration
+- Implemented MVVM pattern 
+- Implemented Facade pattern
+- Implemented Observer pattern
+- Implemented Pipe and Filter style
+- Implemented Business Question 4 in the analytics repository
+-  Wrote analytics engine rationale in the Wiki
+- Created the components diagram for Kotlin with rationale
+- Wrote Architectural Styles rationale in the Wiki
+- Wrote Architectural Patterns rationale in the Wiki
+- Participated in the ethics Video with the slides of introduction and teamwork ethics.
+
+
+3. **María Camila Luna**
+- Redacted BQ type 4 with its respective rationale
+ - Explained the structural design pattern repository and its rationale
+ - Contributed to the construction of the Class Diagram
+ - Configuration of Authetication on Firebase and its respective connection with the project
+ - Implementation of the signin view and its connection with Firebase
+ - Implementation of the signup view and its connection with Firebase
+ - Implementation of create event and its connection with Firebase
+ - Implementation of structural design pattern for the createEvent view
+ - Implementation of MVVM structure
+
+
+4. **Juana Morales**
+  - MS6 & MS7
+
+     - Definition of Colour Palette
+     - Figma design of: User Profile & Event Search screens
+
+  - Final Deliverable
+
+     - Implemented Sign Up View
+     - Implemented Sign In View
+     - Implemented Create Event View
+     - Implemented Authentication
+     - Creation Firestore Database
+     - Contributed making Diagram Class
+     - Contributed making Components Diagram
+     - Contributed making navigation patterns (programmed app)
+     - Answer BQ Type 4 on Analytics Pipeline
+     - Database Connection with screens (sign up, sign in, create event)
+     - Participation in ethics video (Social Impact)
+     - Contributed in arquitectural and design patterns definition
+     - Implemented observer pattern
+     - Contributed in the development of MVC pattern
+     - Contributed in the list of features (wiki)
+
+5. **Nicolás Rincón**
+  - MS6 and MS7
+     - Added table with mockups
+     - Contributed to Figma navigation
+
+  - Final Deliverable
+     - Implemented Home Screen view in Kotlin app
+     - Implemented Map Screen view in Kotlin app with Builder pattern
+     - Created GCP project to host the Google Maps service
+     - Connected the map with phone GPS permissions for Kotlin app
+     - Implemented the connection to IP-API to obtain location for Kotlin app
+     - Created the filter for Nearby Events in map view for Kotlin app
+     - Implemented BQ "What event categories generate the highest user engagement?" in Analytics Engine
+     - Added Deployment Diagram to Wiki
+     - Added Ethics Video to Wiki
+     - Added description for Builder pattern usage in Wiki
+
+6. **Andrés Felipe Pérez**
+  - MS6 & MS7
+
+     - Definition of navigational patterns
+     - Figma design of: Filters and ChatBot screens
+
+  - Final Deliverable
+
+     - Implement the ProfileView
+     - Implement the MyEventsView
+    -  Implement the ChatBotView
+     - Answer Business Question Type 2 in Analytics Pipeline
+     - Participated in the Ethics Video ( Environmental Impact )
+     - Contribute in the Components Diagram (Dart)
+     - Contributed in architectural and design patterns definition
+     - Contributed in implementation of DAO pattern
+
+
