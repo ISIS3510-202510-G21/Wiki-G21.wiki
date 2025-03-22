@@ -347,6 +347,20 @@ The Data Access Object (DAO) pattern was adopted to encapsulate and standardize 
 
 This pattern enhances maintainability and reusability by consolidating Firestore operations in a single point of responsibility for each data entity. Changes to database logic (for example, query optimization or field restructuring) can be made within the DAO without affecting the rest of the application.
 
+#### **Repository Pattern**
+
+The Repository design pattern was implemented to abstract and manage the interaction between the app's business logic and the Firestore database. In particular, the `CreateEventRepository` class encapsulates all responsibilities related to the creation of new events.
+
+- **Encapsulation of Firestore logic:** Instead of placing Firestore calls directly within ViewModels or Composables, the repository centralizes data handling, exposing a clean API to the rest of the application.
+- **Separation of concerns:** UI components delegate the creation of events to the `CreateEventRepository`, which ensures that presentation logic remains independent from data access logic.
+- **Reusability and maintainability:** Changes to the way events are saved (e.g., updating field formats or changing Firestore structure) only require updates inside the repository, without affecting other layers of the app.
+- **Testability:** The repository layer can be easily mocked or replaced with fake implementations, making unit testing of the ViewModel and UI logic much simpler.
+
+**In our project,** the `CreateEventRepository` is used to handle all Firestore interactions for the event creation flow. When the user fills out the event form in the UI (`CreateEventView`) and submits it, the `CreateEventViewModel` gathers and validates the input data, then delegates the creation process to the repository by calling its `createEvent()` method.
+
+The repository builds the data object, handles default values (e.g., for the image URL), and executes the `add()` operation to store the new event in the `events` Firestore collection. This separation keeps the UI and ViewModel clean and focused on state management and user interaction, while the repository is responsible for all data persistence logic.
+
+
 ### **3.4.2 Behavioral Design Patterns**
 
 #### **Observer pattern**
