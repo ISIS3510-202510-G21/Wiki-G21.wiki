@@ -125,6 +125,7 @@ Each of these layers has a dedicated Facade to ensure a controlled and structure
 ### **3.1.3 Components Diagram (Dart)**
 
 ### **3.1.4 Class Diagram**
+![moviles - clases](https://github.com/user-attachments/assets/345d7bc2-53e7-4edc-b80d-9da2fb3793b2)
 
 
 
