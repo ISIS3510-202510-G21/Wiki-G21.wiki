@@ -60,7 +60,7 @@ The map view uses the Google Maps API to display event locations interactively. 
 
 You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/CJd4LI8_nd0) directly.
 
-[![Ethics Video - Sprint 2](https://img.youtube.com/vi/CJd4LI8_nd0/0.jpg)](https://youtu.be/CJd4LI8_nd0)
+[![Ethics Video - Sprint 3]()
 
 ---
 
