@@ -142,36 +142,39 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 3. **María Camila Luna**
 
-  - Final Deliverable
-- **Event Detail View**
-  - Implemented the complete event detail screen using Jetpack Compose.
-  - Retrieved and resolved Firestore references (category, location, skills, attendees).
-  - Displayed event metadata including name, cost, description, image, date, and speaker.
-  - Managed loading state and graceful UI fallback for null or incomplete data.
+ 3. **María Camila Luna**
 
-- **Interests Selection View (Skills View)**
-  - Developed the interactive skill selection screen as part of the registration flow.
-  - Used `LazyVerticalGrid` for rendering dynamic skill cards.
-  - Managed user selections with Compose state and visually reflected selection states.
-  - Temporarily cached selected skills using `RegistrationCache` for continuity.
-  - Added network validation before finalizing registration to prevent backend errors.
+   - **Final Deliverable**
 
-- **Eventual Connectivity Strategy (ECS)**
-  - 📦 **ECS1**: Offline event creation using `SharedPreferences` + background sync with `OfflineEventManager`.
-  - 🧠 **ECS3**: In-memory caching for form drafts during registration (`RegistrationCache`).
-  - 🔒 **ECS4**: Tactical ECS defense in interests view — connectivity check before submission with fallback feedback (Toast).
+     - **Event Detail View**
+       - Implemented the complete event detail screen using Jetpack Compose.
+       - Retrieved and resolved Firestore references (category, location, skills, attendees).
+       - Displayed event metadata including name, cost, description, image, date, and speaker.
+       - Managed loading state and graceful UI fallback for null or incomplete data.
 
-- **Login & Registration Flow Enhancements**
-  - Integrated `SharedPreferences` to persist login state and credentials when "Remember Me" is active.
-  - Added real-time internet checks to prevent login and registration when offline.
-  - Helped structure `AuthViewModel` to manage user state, Firebase Auth, and Firestore writes.
+     - **Interests Selection View (Skills View)**
+       - Developed the interactive skill selection screen as part of the registration flow.
+       - Used `LazyVerticalGrid` for rendering dynamic skill cards.
+       - Managed user selections with Compose state and visually reflected selection states.
+       - Temporarily cached selected skills using `RegistrationCache` for continuity.
+       - Added network validation before finalizing registration to prevent backend errors.
 
-- **Connectivity Utilities**
-  - Incorporated `NetworkUtils` for consistent online/offline detection throughout the app.
+     - **Eventual Connectivity Strategy (ECS)**
+       - **ECS1**: Offline event creation using `SharedPreferences` and background sync logic in `OfflineEventManager`.
+       - **ECS3**: In-memory draft caching for registration forms using `RegistrationCache` (partial ECS).
+       - **ECS4**: Defensive ECS tactic in the interests selection view that blocks submission when offline and provides user feedback.
 
-- **Documentation & ECS Reporting**
-  - Authored Markdown-based ECS tables for project wiki.
-  - Described system behavior, storage types, caching, and justifications in structured ECS reports.
+     - **Login & Registration Flow Enhancements**
+       - Integrated `SharedPreferences` to persist login state and credentials when "Remember Me" is active.
+       - Added real-time internet checks to prevent login and registration when offline.
+       - Helped structure `AuthViewModel` to manage user state, Firebase Auth, and Firestore writes.
+
+     - **Connectivity Utilities**
+       - Incorporated `NetworkUtils` for consistent online/offline detection throughout the app.
+
+     - **Documentation & ECS Reporting**
+       - Authored Markdown-based ECS tables for project wiki.
+       - Described system behavior, storage types, caching, and justifications in structured ECS reports.
 
 
 4. **Juana Morales**
