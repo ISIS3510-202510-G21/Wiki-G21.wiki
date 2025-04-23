@@ -9,7 +9,7 @@
 ## **Type 3**
 ## **Type 4**
 
-* What are the most in-demand skills among users in the app?
+* What are the most in-demand skills among users in the app when creating an account at GrowHub?
 
 **Type 4 Justification:** Identifying the most popular skills allows the platform to align its event offerings with the actual interests and learning goals of its user base. 
 
