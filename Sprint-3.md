@@ -41,11 +41,11 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored Data Type** | **Event Data**:<br> - Title<br> - Cost<br> - Category (as Firestore reference)<br> - Description<br> - Start & End Timestamps<br> - Location info (city, university flag, address)<br> - Skills (up to 3)<br> - Optional image URL<br><br> **Location Metadata**:<br> - City<br> - University Boolean<br> - Address |
 | **Justification** | Providing offline event creation supports continuous user engagement in low-connectivity scenarios such as campus basements or travel. Local saving ensures user actions aren't lost. Syncing once connected ensures data consistency, aligns with real-world use cases, and meets business goals of increased event creation and user trust. |
 
-## ECS3 - Partial Offline Registration Continuity via In-Memory Caching
+## ECS2 - Partial Offline Registration Continuity via In-Memory Caching
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | ECS3 - Partial Offline Registration Continuity via In-Memory Caching |
+| **Title/ID** | ECS2 - Partial Offline Registration Continuity via In-Memory Caching |
 | **Event Description** | When a user starts filling out the registration form, the app caches the data in memory using an LRU cache (`RegistrationCache`). This allows the app to preserve the data temporarily if the user navigates away or the screen is recomposed. Final submission (Firebase Authentication and Firestore registration) only proceeds if internet is available. |
 | **System Response** | **Caching:** <br> - Every update to the form (`name`, `email`, `role`, `password`, etc.) is stored in memory via `updateRegistrationData(...)` in the `AuthViewModel`, which uses `RegistrationCache.put("draft", state)`. <br><br> **Restoring:** <br> - On screen re-entry (`RegisterScreen`), `viewModel.startFreshRegistration()` is called. If the app process is still alive, the form is restored from memory via `RegistrationCache.get("draft")`. <br><br> **Validation and Submission:** <br> - When the user submits, internet connectivity is checked using `NetworkUtils.isNetworkAvailable(...)`. If offline, a message is shown and the submission is aborted. |
 | **Possible Antipatterns** | - **Data Loss on App Kill**: Since the cache is only in memory (not persistent), data is lost if the app is removed from memory. <br> - **False Continuity**: Users may expect the app to resume registration after closing it completely, which isn’t supported. <br> - **Overhead**: Updating the cache on every field change adds minimal overhead but is still non-trivial. |
@@ -53,6 +53,20 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Storage Type** | **Local Cache (Volatile):** <br> - In-memory `LruCache` (`RegistrationCache.kt`) for temporary form data storage. <br><br> **Remote:** <br> - Firebase Authentication and Firestore for final user creation and data storage. |
 | **Stored Data Type** | - Full `AuthUiState` object containing:<br> - Name <br> - Email <br> - Password and Confirm Password <br> - User Role <br> - Remember Me toggle <br> - Any error/loading states during form interaction |
 | **Justification** | This approach allows a smoother registration experience by preventing user frustration due to accidental navigation, screen recomposition, or minor app interruptions. It’s a strategic compromise between no offline support and full persistence. Although the user must be online to finalize registration, caching form progress improves usability and reduces drop-off rates, aligning with best UX practices. It also demonstrates an understanding of how to decouple UI logic from remote services to increase app resilience. |
+
+## ECS3 - Connectivity Validation in Interest Selection (Tactical ECS Defense)
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS3 - Connectivity Validation in Interest Selection (Tactical ECS Defense) |
+| **Event Description** | During the final step of user registration, users are asked to select their interests (skills). The selection is cached temporarily, and the final registration request (sent to Firebase) is conditioned upon internet connectivity. |
+| **System Response** | **Interest Selection:** <br> - Users can interactively select skills which are held in memory via `mutableStateListOf`. <br><br> **Connectivity Validation (Defensive ECS):** <br> - When the user taps "CONTINUE", the app checks connectivity using `NetworkUtils.isNetworkAvailable(context)`. <br> - If offline, the app **displays a Toast**: "Please check your internet connection." <br> - If online, it proceeds to call `viewModel.finalizeUserRegistration(...)`, storing user skills and completing registration in Firebase. <br> - The registration cache (`RegistrationCache`) temporarily stores the selected skill IDs as `"selectedSkills"`. |
+| **Possible Antipatterns** | - **No Visual Disablement**: The button remains enabled even when offline, which could confuse users. <br> - **Transient Feedback**: Using only a Toast may result in users missing the connectivity warning. <br> - **No Offline Queueing**: Skill selection is cached but not submitted or queued for later if the network is unavailable. |
+| **Caching and Retrieving Strategy** | **Caching:** <br> - Selected skill IDs are stored in `RegistrationCache` under `"selectedSkills"` before submission. <br><br> **Retrieving:** <br> - `finalizeUserRegistration()` reads both the form data (`"draft"`) and selected skills (`"selectedSkills"`) to send to Firestore. |
+| **Storage Type** | **Local (Volatile):** <br> - `RegistrationCache` (in-memory LRU cache) is used for temporary data only during the session. <br><br> **Remote:** <br> - Firebase Authentication and Firestore are used for account and skill persistence. |
+| **Stored Data Type** | - List of selected skills (IDs) <br> - Auth form data (name, email, password, role) from `AuthUiState` <br> - Registration result persisted only if connected |
+| **Justification** | This implementation employs a **defensive ECS strategy**, where critical operations (user creation and skill assignment) are blocked if no network is detected, protecting backend integrity. While not fully offline-capable, it improves UX by providing immediate feedback and preserving selections temporarily. This tactic ensures only valid, connected submissions reach Firebase while maintaining session continuity, aligning with real-world connectivity challenges in mobile environments. |
+
 
 ---
 
