@@ -145,7 +145,11 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
  3. **María Camila Luna**
 
    - **Final Deliverable**
-
+     - **Strategies**
+       - Local Storage
+       - Cache
+       - ECS
+       - Multithreading
      - **Event Detail View**
        - Implemented the complete event detail screen using Jetpack Compose.
        - Retrieved and resolved Firestore references (category, location, skills, attendees).
