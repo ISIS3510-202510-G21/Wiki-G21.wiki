@@ -8,7 +8,21 @@
 ## **Type 1**
 ## **Type 3**
 ## **Type 4**
+* What are the most in-demand skills among users in the app?
 
+**Type 4 Justification:** Identifying the most popular skills allows the platform to align its event offerings with the actual interests and learning goals of its user base. 
+
+This insight is crucial for:
+- Designing **personalized recommendations**
+- Promoting **relevant, high-engagement events**
+- Attracting **sponsors or institutional partners** focused on workforce development
+
+Focusing on these high-demand skills enables:
+- **Better monetization strategies**
+- Stronger positioning of the app as a **professional and personal development tool**
+- Increased **user satisfaction** and **long-term retention**
+
+Ultimately, this aligns user needs with business growth opportunities.
 
 
 ---
