@@ -161,8 +161,8 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
      - **Eventual Connectivity Strategy (ECS)**
        - **ECS1**: Offline event creation using `SharedPreferences` and background sync logic in `OfflineEventManager`.
-       - **ECS3**: In-memory draft caching for registration forms using `RegistrationCache` (partial ECS).
-       - **ECS4**: Defensive ECS tactic in the interests selection view that blocks submission when offline and provides user feedback.
+       - **ECS2**: In-memory draft caching for registration forms using `RegistrationCache` (partial ECS).
+       - **ECS3**: Defensive ECS tactic in the interests selection view that blocks submission when offline and provides user feedback.
 
      - **Login & Registration Flow Enhancements**
        - Integrated `SharedPreferences` to persist login state and credentials when "Remember Me" is active.
@@ -175,7 +175,8 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - **Documentation & ECS Reporting**
        - Authored Markdown-based ECS tables for project wiki.
        - Described system behavior, storage types, caching, and justifications in structured ECS reports.
-
+     - **Ethics Video**
+       - Recorded the security ethical implications of our app
 
 4. **Juana Morales**
 
