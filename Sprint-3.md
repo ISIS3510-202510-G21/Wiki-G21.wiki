@@ -107,6 +107,14 @@ Authentication was implemented through the Sign Up and Sign In flows. During Sig
 
 The map view uses the Google Maps API to display event locations interactively. This integration supports geolocation, map rendering, and marker placement for each event based on coordinates retrieved from Firestore.
 
+* **Event Detail**
+
+Implemented a fully responsive and data-driven event detail screen. This view fetches event data dynamically from Firebase Firestore based on the selected event name and displays comprehensive information including the event’s name, description, category, location, cost, date, skills involved, and speakers. The UI leverages Jetpack Compose with reusable components such as information chips, preview banners, and conditional sections. The implementation ensures the screen gracefully handles loading states and null values, offering a seamless and user-friendly experience.
+
+* **Skills Preferences**
+Implemented the interests selection screen, which allows users to choose up to three skills they are interested in during the registration process. This view is built using a dynamic grid layout that loads the available skills from Firebase Firestore. Users can tap on skill cards to select or deselect their interests, with visual feedback and selection state managed through Jetpack Compose’s stateful components. Selected skills are cached temporarily in memory (RegistrationCache) to support continuity in the multi-step registration flow. The final submission includes real-time validation of network availability, ensuring that user data is only sent to Firebase when a stable connection is present. This enhances UX by preventing data loss and improving user trust in the process.
+
+
 ---
 
 # **7. Ethics Video**
@@ -135,6 +143,35 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 3. **María Camila Luna**
 
   - Final Deliverable
+- **Event Detail View**
+  - Implemented the complete event detail screen using Jetpack Compose.
+  - Retrieved and resolved Firestore references (category, location, skills, attendees).
+  - Displayed event metadata including name, cost, description, image, date, and speaker.
+  - Managed loading state and graceful UI fallback for null or incomplete data.
+
+- **Interests Selection View (Skills View)**
+  - Developed the interactive skill selection screen as part of the registration flow.
+  - Used `LazyVerticalGrid` for rendering dynamic skill cards.
+  - Managed user selections with Compose state and visually reflected selection states.
+  - Temporarily cached selected skills using `RegistrationCache` for continuity.
+  - Added network validation before finalizing registration to prevent backend errors.
+
+- **Eventual Connectivity Strategy (ECS)**
+  - 📦 **ECS1**: Offline event creation using `SharedPreferences` + background sync with `OfflineEventManager`.
+  - 🧠 **ECS3**: In-memory caching for form drafts during registration (`RegistrationCache`).
+  - 🔒 **ECS4**: Tactical ECS defense in interests view — connectivity check before submission with fallback feedback (Toast).
+
+- **Login & Registration Flow Enhancements**
+  - Integrated `SharedPreferences` to persist login state and credentials when "Remember Me" is active.
+  - Added real-time internet checks to prevent login and registration when offline.
+  - Helped structure `AuthViewModel` to manage user state, Firebase Auth, and Firestore writes.
+
+- **Connectivity Utilities**
+  - Incorporated `NetworkUtils` for consistent online/offline detection throughout the app.
+
+- **Documentation & ECS Reporting**
+  - Authored Markdown-based ECS tables for project wiki.
+  - Described system behavior, storage types, caching, and justifications in structured ECS reports.
 
 
 4. **Juana Morales**
