@@ -71,7 +71,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | ECS2 - Offline User Profile Caching and Placeholder Handling |
+| **Title/ID** | ECS4 - Offline User Profile Caching and Placeholder Handling |
 | **Event Description** | The app caches the user’s profile information using an in-memory Least Recently Used (LRU) cache to support offline access. If the user goes offline, their most recent profile data remains accessible, and a placeholder is shown if the app detects no connection. |
 | **System Response** | **Data Capture**: The app captures profile information such as name, username, profile image URL, interests, and skills. <br><br> **Offline Storage**: Data is stored using an LRU cache that holds recently accessed profiles. <br><br> **Placeholder Display**: When the app detects a lack of connectivity, it shows a placeholder UI indicating offline mode. |
 | **Possible Antipatterns** | - **Volatile Cache**: LRU cache doesn’t persist across restarts.<br> - **Stale Data**: Data may become outdated if not refreshed when online.<br> - **No Persistence**: No long-term storage if app is killed. |
@@ -84,7 +84,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | ECS3 - SearchEvents Offline Access and Placeholder Feedback |
+| **Title/ID** | ECS5 - SearchEvents Offline Access and Placeholder Feedback |
 | **Event Description** | The app caches a small subset (5) of events locally to allow basic browsing even when offline. If the app detects no internet connection, a visual placeholder notifies the user of the offline state. |
 | **System Response** | **Data Capture**: When online, the first 5 events are fetched and stored locally. <br><br> **Offline Storage**: Events are stored using Room or DataStore in JSON format. <br><br> **Placeholder Display**: A "no connection" message with an icon appears when the user is offline. |
 | **Possible Antipatterns** | - **Limited Context**: Only 5 events may not be enough for real discovery.<br> - **Sync Delay**: Events may not update quickly when network returns.<br> - **Storage Duplication**: Possible data overlap without deduplication strategy. |
@@ -97,7 +97,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | ECS4 - MyEvents Offline Synchronization and Placeholder Feedback |
+| **Title/ID** | ECS6 - MyEvents Offline Synchronization and Placeholder Feedback |
 | **Event Description** | The app stores all user-associated events (created, upcoming, past) in local storage to support offline access. A placeholder is shown when no internet connection is detected. |
 | **System Response** | **Data Capture**: All event data associated with the user is captured when online. <br><br> **Offline Storage**: Events are stored using Room. <br><br> **Placeholder Display**: A UI placeholder appears when offline, informing the user about the connection issue. |
 | **Possible Antipatterns** | - **Sync Lag**: Risk of inconsistency if local data isn’t updated on time.<br> - **Storage Overhead**: Too many events stored without pruning.<br> - **Data Conflicts**: User edits while offline may conflict with updates on Firestore. |
