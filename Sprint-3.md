@@ -140,6 +140,8 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 # **3. Local Storage Strategies**
 
+## **Android** (Kotlin)
+
 ## **Room Database**
 The Room Database is an ideal choice for local storage in Android applications, especially when dealing with structured data like events that need to be stored and retrieved efficiently. It simplifies data management while ensuring robust, efficient, and scalable storage solutions.
 
@@ -152,6 +154,8 @@ Overall, the Room Database strategy ensures that our app can reliably store and 
 ---
 
 # **4. Cache Strategies**
+
+## **Android** (Kotlin)
 
 ## **LRU Cache**
 The LRU (Least Recently Used) caching strategy is an excellent choice for managing data, especially in scenarios where memory or local storage is limited. The LRU algorithm prioritizes keeping the most recently accessed data in memory while automatically evicting older, less frequently used data when space is needed. This approach is beneficial because it ensures that the data most likely to be used next is readily available, improving both performance and user experience.
