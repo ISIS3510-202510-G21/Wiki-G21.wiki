@@ -195,15 +195,19 @@ The map view uses the Google Maps API to display event locations interactively. 
 Implemented a fully responsive and data-driven event detail screen. This view fetches event data dynamically from Firebase Firestore based on the selected event name and displays comprehensive information including the event’s name, description, category, location, cost, date, skills involved, and speakers. The UI leverages Jetpack Compose with reusable components such as information chips, preview banners, and conditional sections. The implementation ensures the screen gracefully handles loading states and null values, offering a seamless and user-friendly experience.
 
 * **Skills Preferences**
+
 Implemented the interests selection screen, which allows users to choose up to three skills they are interested in during the registration process. This view is built using a dynamic grid layout that loads the available skills from Firebase Firestore. Users can tap on skill cards to select or deselect their interests, with visual feedback and selection state managed through Jetpack Compose’s stateful components. Selected skills are cached temporarily in memory (RegistrationCache) to support continuity in the multi-step registration flow. The final submission includes real-time validation of network availability, ensuring that user data is only sent to Firebase when a stable connection is present. This enhances UX by preventing data loss and improving user trust in the process.
 
 * **Profile**
+
 Accessing personal information is a core part of any event platform, and making user profiles available offline ensures that users always have access to their basic details—even when they’re without internet. This enhances usability, particularly for users in low-connectivity scenarios or those who frequently check their data while commuting. The feature uses an LRU (Least Recently Used) caching strategy to store the most recently viewed profile data in memory. When the device is offline, the app shows the cached profile alongside a placeholder that clearly communicates the lack of connectivity. Implemented as part of ECS - Profile, this system enhances both performance and user trust by ensuring essential information remains accessible under all circumstances.
 
 * **Search Events**
+
 Helping users discover new opportunities is one of the app’s primary goals, and this feature ensures that users can still see a set of events even when they lose connectivity. It’s especially useful in dynamic environments like universities, where users may frequently switch between strong and weak signals. Implemented as part of ECS - SearchEvents, the app stores the first five events loaded during an online session using local storage (Room or DataStore). These events are then available offline, offering quick previews without requiring a connection. If users try to fetch more results without internet, a clearly styled placeholder with a WiFi-off icon appears. This makes the system resilient and user-friendly, while also reinforcing transparent communication around app limitations.
 
 * **My Events**
+
 Users expect to access their event history and upcoming plans regardless of their network status—especially if they’re preparing for an event or reviewing past participation. To support this, the ECS - MyEvents feature caches all user-related events (created, upcoming, and past) for offline access. Using local storage with Room, the app ensures that users can view their event timeline anytime. If connectivity is lost, the screen still displays stored data, along with a placeholder to indicate that live updates are unavailable. This approach not only improves reliability but also reinforces the app’s role as a dependable tool for managing one’s professional or academic event life.
 
 ---
