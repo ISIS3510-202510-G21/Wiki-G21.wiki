@@ -7,6 +7,23 @@
 
 ## **Type 1**
 ## **Type 3**
+
+* How many times does a user interact with the search events feature?
+
+**Type 3 Justification:** Measuring how often users interact with the Search Events feature provides direct insight into its real-world relevance and utility within the app. 
+
+This metric is essential for:
+- Evaluating the core usage frequency of a key discovery feature
+- Understanding whether event discovery is a primary behavior or an occasional task
+- Identifying opportunities to improve search UX, filter usability, or event availability
+
+Consistent interaction signals:
+- A high-value user pathway that supports overall engagement
+- Justification for investing in offline support, personalization, or performance optimization
+- The potential for introducing predictive search, recommendations, or retargeting strategies
+
+Ultimately, knowing how often this feature is used helps align development resources with actual user behavior, improving both the product and the user experience.
+
 ## **Type 4**
 
 * What are the most in-demand skills among users in the app when creating an account at GrowHub?
@@ -77,7 +94,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Possible Antipatterns** | - **Volatile Cache**: LRU cache doesn’t persist across restarts.<br> - **Stale Data**: Data may become outdated if not refreshed when online.<br> - **No Persistence**: No long-term storage if app is killed. |
 | **Caching and Retrieving Strategy** | **Caching**: Recent user profile views are cached in memory using an LRU cache implementation.<br><br> **Retrieving**: When offline, the most recent data from the cache is used. When online, the app fetches fresh data from Firebase and updates the cache. |
 | **Storage Type** | **Local Storage**: In-memory LRU cache.<br> **Remote Storage**: Firebase Firestore (`profiles` collection). |
-| **Stored Data Type** | - Username<br> - Full Name<br> - Profile Picture URL<br> - Interests<br> - Skills<br> - Bio (if present) |
+| **Stored Data Type** | - Full Name<br> - Profile Picture URL<br> - Followers and Following<br> - Interests<br> - Bio (if present) |
 | **Justification** | Users expect their profile to be available even offline. Using an LRU cache allows for fast access without excessive memory usage. Offline placeholders improve the user experience and signal connectivity status. |
 
 ## ECS5 - SearchEvents Offline Access and Placeholder Feedback
@@ -86,11 +103,11 @@ Ultimately, this aligns user needs with business growth opportunities.
 |----------|---------|
 | **Title/ID** | ECS5 - SearchEvents Offline Access and Placeholder Feedback |
 | **Event Description** | The app caches a small subset (5) of events locally to allow basic browsing even when offline. If the app detects no internet connection, a visual placeholder notifies the user of the offline state. |
-| **System Response** | **Data Capture**: When online, the first 5 events are fetched and stored locally. <br><br> **Offline Storage**: Events are stored using Room or DataStore in JSON format. <br><br> **Placeholder Display**: A "no connection" message with an icon appears when the user is offline. |
+| **System Response** | **Data Capture**: When online, the first 5 events are fetched and stored locally. <br><br> **Offline Storage**: Events are stored using Room or in JSON format. <br><br> **Placeholder Display**: A "no connection" message with an icon appears when the user is offline. |
 | **Possible Antipatterns** | - **Limited Context**: Only 5 events may not be enough for real discovery.<br> - **Sync Delay**: Events may not update quickly when network returns.<br> - **Storage Duplication**: Possible data overlap without deduplication strategy. |
-| **Caching and Retrieving Strategy** | **Caching**: The first 5 events retrieved from Firebase are cached locally using Room or DataStore. <br><br> **Retrieving**: On app load, if offline, the cached events are displayed. A connectivity check determines whether to show local or live data. |
-| **Storage Type** | **Local Storage**: Room database or DataStore.<br> **Remote Storage**: Firebase Firestore (`events` collection). |
-| **Stored Data Type** | - Event ID<br> - Title<br> - Description<br> - Location<br> - Start & End Dates<br> - Category<br> - Image URL |
+| **Caching and Retrieving Strategy** | **Caching**: The first 5 events retrieved from Firebase are cached locally using Room. <br><br> **Retrieving**: On app load, if offline, the cached events are displayed. A connectivity check determines whether to show local or live data. |
+| **Storage Type** | **Local Storage**: Room database.<br> **Remote Storage**: Firebase Firestore (`events` collection). |
+| **Stored Data Type** | - Event ID<br> - Title<br> - Description<br> - Location<br> - Start & End Dates<br> - Category<br> - Image URL<br> - Attendees<br> - Creator<br> - Skills<br> - Users Registered |
 | **Justification** | Enables browsing in areas with limited connectivity and improves user trust. Ensures users always see something, even without a network, and encourages continued app usage. |
 
 ## ECS6 - MyEvents Offline Synchronization and Placeholder Feedback
@@ -98,23 +115,50 @@ Ultimately, this aligns user needs with business growth opportunities.
 | Attribute | Details |
 |----------|---------|
 | **Title/ID** | ECS6 - MyEvents Offline Synchronization and Placeholder Feedback |
-| **Event Description** | The app stores all user-associated events (created, upcoming, past) in local storage to support offline access. A placeholder is shown when no internet connection is detected. |
+| **Event Description** | The app stores all user-associated events (created by me, upcoming, previous) in local storage to support offline access. A placeholder is shown when no internet connection is detected. |
 | **System Response** | **Data Capture**: All event data associated with the user is captured when online. <br><br> **Offline Storage**: Events are stored using Room. <br><br> **Placeholder Display**: A UI placeholder appears when offline, informing the user about the connection issue. |
 | **Possible Antipatterns** | - **Sync Lag**: Risk of inconsistency if local data isn’t updated on time.<br> - **Storage Overhead**: Too many events stored without pruning.<br> - **Data Conflicts**: User edits while offline may conflict with updates on Firestore. |
-| **Caching and Retrieving Strategy** | **Caching**: Events are saved to Room as categorized lists (created, upcoming, past).<br><br> **Retrieving**: On launch, if offline, the cached events are shown. When online, the app syncs with Firestore. |
+| **Caching and Retrieving Strategy** | **Caching**: Events are saved to Room as categorized lists (created by me, upcoming, previous).<br><br> **Retrieving**: On launch, if offline, the cached events are shown. When online, the app syncs with Firestore. |
 | **Storage Type** | **Local Storage**: Room database.<br> **Remote Storage**: Firebase Firestore (`events`, `users`). |
-| **Stored Data Type** | - Event ID<br> - Type (created, past, upcoming)<br> - Title<br> - Description<br> - Location<br> - Timestamps<br> - Skills<br> - Image URL |
+| **Stored Data Type** | - Event ID<br> - Title<br> - Description<br> - Location<br> - Start & End Dates<br> - Category<br> - Image URL<br> - Attendees<br> - Creator<br> - Skills<br> - Users Registered |
 | **Justification** | Offline support for all user-associated events allows consistent experience. Essential for tracking participation and managing events without disruption due to connectivity issues. |
 
+## ECS7 - Chatbot Offline Indicator and Input Blocking
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS7 - Chatbot Offline Indicator and Input Blocking |
+| **Event Description** | The chatbot includes a status light indicating online (green) or offline (red) status. When offline, the input field is disabled, and a placeholder is shown, preventing users from sending messages. |
+| **System Response** | **Indicator Light**: A colored dot or icon shows current connection state. <br><br> **Text Input Blocking**: If offline, the message input field is disabled. <br><br> **Placeholder Display**: A friendly message and icon appear, informing the user that chatbot services are temporarily unavailable. |
+| **Possible Antipatterns** | - **Overblocking**: Users may expect cached answers or retry mechanisms.<br> - **UX Confusion**: Lack of explanation about offline mode may frustrate users.<br> - **Status Lag**: Delayed or incorrect status if connection checks are infrequent. |
+| **Caching and Retrieving Strategy** | **Caching**: No message caching; interaction is fully blocked when offline.<br><br> **Retrieving**: Online status is verified in real-time before enabling input. |
+| **Storage Type** | **Local Storage**: None required for input; status logic is in-memory.<br> **Remote Storage**: Gemini API / Chat backend. |
+| **Stored Data Type** | - Connection status<br> - User input (only when online)<br> - Placeholder text (localized) |
+| **Justification** | A clear, visual indicator prevents frustration and helps users understand why they cannot interact with the chatbot. Blocking input when offline reduces errors and aligns with technical constraints of real-time AI services. |
 
 ---
 
 # **3. Local Storage Strategies**
 
+## **Room Database**
+The Room Database is an ideal choice for local storage in Android applications, especially when dealing with structured data like events that need to be stored and retrieved efficiently. It simplifies data management while ensuring robust, efficient, and scalable storage solutions.
+
+In our app, Room is used to store event-related data locally, particularly in situations where users might be offline or have intermittent connectivity. This strategy is especially useful for providing a seamless user experience by allowing them to view event information and interact with content without needing an active internet connection. When the user is offline, Room ensures that previously fetched events are still accessible, and when the app goes online, it can easily sync with the Firebase Firestore backend.
+
+Room's integration into our app allows for automatic handling of data persistence and retrieval through simple DAO (Data Access Object) interfaces. This eliminates the need to manually manage low-level database operations while ensuring that the data remains synchronized between the local and remote databases. Room also supports data migration, versioning, and indexing, which adds to its reliability and scalability. Additionally, Room integrates smoothly with other Android components like ViewModels and LiveData, ensuring that UI updates are efficiently handled in response to data changes, thus contributing to a smooth and responsive user experience.
+
+Overall, the Room Database strategy ensures that our app can reliably store and access event data offline, providing consistent performance regardless of the user’s network status, while also making it easy to sync the local database with Firebase when connectivity is restored. This improves both app usability and reliability, offering users a seamless experience whether they are online or offline.
 
 ---
 
 # **4. Cache Strategies**
+
+## **LRU Cache**
+The LRU (Least Recently Used) caching strategy is an excellent choice for managing data, especially in scenarios where memory or local storage is limited. The LRU algorithm prioritizes keeping the most recently accessed data in memory while automatically evicting older, less frequently used data when space is needed. This approach is beneficial because it ensures that the data most likely to be used next is readily available, improving both performance and user experience.
+
+In the context of our app, using LRU caching for offline profile storage allows for the quick retrieval of profile data without overwhelming the device’s local storage. Given that user profiles are central to the app’s functionality and likely to be accessed frequently, LRU ensures that the app remains responsive by keeping this essential information readily available.
+
+Additionally, LRU caching prevents unnecessary resource consumption by limiting the amount of profile data stored at any given time. It strikes a balance between efficient memory usage and fast data access, which is especially important for mobile apps that run on devices with limited storage.
 
 ---
 # **5. Multi-Threading Strategies**
@@ -136,7 +180,7 @@ On the home screen, we integrated a “Nearby Events” section that dynamically
 
 * **Smart Feature – Chatbot Integration**
 
-A chatbot was integrated for users, where they can receive automated assistance, event recommendations, and answers to common questions within the app.
+Interacting with the in-app AI assistant should feel intuitive and reliable, and this feature ensures users always know whether the assistant is online and responsive. Designed to prevent confusion or frustration, the system shows a real-time status indicator—green when online and red when offline—and disables the message input when the user is disconnected. This is part of ECS - Chatbot, which also includes a placeholder message explaining the AI’s unavailability during offline periods. By clearly communicating connectivity status and preventing failed actions, the feature builds trust and sets accurate user expectations, which is critical for maintaining engagement with AI features.
 
 * **User Authentication**
 
@@ -153,6 +197,14 @@ Implemented a fully responsive and data-driven event detail screen. This view fe
 * **Skills Preferences**
 Implemented the interests selection screen, which allows users to choose up to three skills they are interested in during the registration process. This view is built using a dynamic grid layout that loads the available skills from Firebase Firestore. Users can tap on skill cards to select or deselect their interests, with visual feedback and selection state managed through Jetpack Compose’s stateful components. Selected skills are cached temporarily in memory (RegistrationCache) to support continuity in the multi-step registration flow. The final submission includes real-time validation of network availability, ensuring that user data is only sent to Firebase when a stable connection is present. This enhances UX by preventing data loss and improving user trust in the process.
 
+* **Profile**
+Accessing personal information is a core part of any event platform, and making user profiles available offline ensures that users always have access to their basic details—even when they’re without internet. This enhances usability, particularly for users in low-connectivity scenarios or those who frequently check their data while commuting. The feature uses an LRU (Least Recently Used) caching strategy to store the most recently viewed profile data in memory. When the device is offline, the app shows the cached profile alongside a placeholder that clearly communicates the lack of connectivity. Implemented as part of ECS - Profile, this system enhances both performance and user trust by ensuring essential information remains accessible under all circumstances.
+
+* **Search Events**
+Helping users discover new opportunities is one of the app’s primary goals, and this feature ensures that users can still see a set of events even when they lose connectivity. It’s especially useful in dynamic environments like universities, where users may frequently switch between strong and weak signals. Implemented as part of ECS - SearchEvents, the app stores the first five events loaded during an online session using local storage (Room or DataStore). These events are then available offline, offering quick previews without requiring a connection. If users try to fetch more results without internet, a clearly styled placeholder with a WiFi-off icon appears. This makes the system resilient and user-friendly, while also reinforcing transparent communication around app limitations.
+
+* **My Events**
+Users expect to access their event history and upcoming plans regardless of their network status—especially if they’re preparing for an event or reviewing past participation. To support this, the ECS - MyEvents feature caches all user-related events (created, upcoming, and past) for offline access. Using local storage with Room, the app ensures that users can view their event timeline anytime. If connectivity is lost, the screen still displays stored data, along with a placeholder to indicate that live updates are unavailable. This approach not only improves reliability but also reinforces the app’s role as a dependable tool for managing one’s professional or academic event life.
 
 ---
 
@@ -168,20 +220,64 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 1. **Daniela Camacho**
 
-
   - Final Deliverable
 
      
 2. **Juan Manuel Jáuregui**
 
-  - Final Deliverable
+  - **Final Deliverable**
+      - **Strategies**
+       - Local Storage
+       - Cache
+       - ECS
+       - Multithreading
 
+     - **Search Events View**
+       - Designed and implemented the event discovery screen using Jetpack Compose, incorporating filters for search, type, category, location, date, and skill.
+       - Integrated pagination with functionality to load events in batches of 3 for smoother performance.
+       - Implemented ECS caching strategy that stores the first 5 events in local Room database for offline access.
+       - Added resilient UI states including loading placeholders and a connectivity-aware fallback when the user is offline.
+       - Ensured user feedback when no data is available due to connectivity issues or empty filters.
 
+     - **My Events View**
+       - Developed the “My Events” screen to organize events into three categories: upcoming, previous, and created-by-me.
+       - Implemented Firebase and Room integration to support online and offline viewing of all user-related events.
+       - Implemented UI placeholders and messaging to inform the user when there is no connection or no events to display.
+       - Ensured ECS compliance by storing and retrieving all relevant events based on network state.
 
+     - **Profile View**
+       - Enhanced the user profile screen to support offline accessibility through LRU cache storage.
+       - Implemented a system that retrieves and caches user data locally, allowing for fast access and availability without internet.
+       - Integrated visual feedback with placeholders when the user is offline and profile data cannot be updated.
+       - Strengthened user trust and consistency by showing the most recent cached version while preventing network-dependent crashes.
+
+     - **ChatBot View**
+       - Designed the floating chatbot button and interaction panel following MVVM architecture.
+       - Implemented visual indicators (green for online, red for offline) to inform users of AI availability in real-time.
+       - Disabled input when offline and displayed a message placeholder to prevent message sending errors and set clear expectations.
+       - Contributed to a smooth user experience by tightly coupling connectivity detection with UI responsiveness.Strengthened user trust and consistency by showing the most recent cached version while preventing network-dependent crashes.
+       - Fully aligned with ECS strategy by handling user interaction in both online and offline contexts, enhancing trust in app reliability.
+
+    - **Eventual Connectivity Strategy (ECS)**
+       - **ECS4**: Offline User Profile Caching and Placeholder Handling.
+       - **ECS5**: SearchEvents Offline Access and Placeholder Feedback
+       - **ECS6**: MyEvents Offline Synchronization and Placeholder Feedback
+       - **ECS7**: Chatbot Offline Indicator and Input Blocking
+
+     - **Connectivity Observer**
+       - Incorporated `Connectivity Observer` for network handling across the application.
+
+     - **Documentation & ECS Reporting**
+       - Authored Markdown-based ECS tables for project wiki.
+       - Described system behavior, storage types, caching, and justifications in structured ECS reports.
+       - Described LRU caching strategy
+       - Described Room database local storage strategy
+
+     - **Ethics Video**
+       - Prepared slides
+       - Recorded the introduction and social impact slides
 
 3. **María Camila Luna**
-
- 3. **María Camila Luna**
 
    - **Final Deliverable**
      - **Strategies**
@@ -218,6 +314,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - **Documentation & ECS Reporting**
        - Authored Markdown-based ECS tables for project wiki.
        - Described system behavior, storage types, caching, and justifications in structured ECS reports.
+
      - **Ethics Video**
        - Recorded the security ethical implications of our app
 
