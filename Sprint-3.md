@@ -142,7 +142,8 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 ## **Android** (Kotlin)
 
-## **Room Database**
+### **Room Database**
+
 The Room Database is an ideal choice for local storage in Android applications, especially when dealing with structured data like events that need to be stored and retrieved efficiently. It simplifies data management while ensuring robust, efficient, and scalable storage solutions.
 
 In our app, Room is used to store event-related data locally, particularly in situations where users might be offline or have intermittent connectivity. This strategy is especially useful for providing a seamless user experience by allowing them to view event information and interact with content without needing an active internet connection. When the user is offline, Room ensures that previously fetched events are still accessible, and when the app goes online, it can easily sync with the Firebase Firestore backend.
@@ -157,7 +158,8 @@ Overall, the Room Database strategy ensures that our app can reliably store and 
 
 ## **Android** (Kotlin)
 
-## **LRU Cache**
+### **LRU Cache**
+
 The LRU (Least Recently Used) caching strategy is an excellent choice for managing data, especially in scenarios where memory or local storage is limited. The LRU algorithm prioritizes keeping the most recently accessed data in memory while automatically evicting older, less frequently used data when space is needed. This approach is beneficial because it ensures that the data most likely to be used next is readily available, improving both performance and user experience.
 
 In the context of our app, using LRU caching for offline profile storage allows for the quick retrieval of profile data without overwhelming the device’s local storage. Given that user profiles are central to the app’s functionality and likely to be accessed frequently, LRU ensures that the app remains responsive by keeping this essential information readily available.
