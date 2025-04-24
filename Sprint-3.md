@@ -67,6 +67,45 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored Data Type** | - List of selected skills (IDs) <br> - Auth form data (name, email, password, role) from `AuthUiState` <br> - Registration result persisted only if connected |
 | **Justification** | This implementation employs a **defensive ECS strategy**, where critical operations (user creation and skill assignment) are blocked if no network is detected, protecting backend integrity. While not fully offline-capable, it improves UX by providing immediate feedback and preserving selections temporarily. This tactic ensures only valid, connected submissions reach Firebase while maintaining session continuity, aligning with real-world connectivity challenges in mobile environments. |
 
+## ECS4 - Offline User Profile Caching and Placeholder Handling
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS2 - Offline User Profile Caching and Placeholder Handling |
+| **Event Description** | The app caches the user’s profile information using an in-memory Least Recently Used (LRU) cache to support offline access. If the user goes offline, their most recent profile data remains accessible, and a placeholder is shown if the app detects no connection. |
+| **System Response** | **Data Capture**: The app captures profile information such as name, username, profile image URL, interests, and skills. <br><br> **Offline Storage**: Data is stored using an LRU cache that holds recently accessed profiles. <br><br> **Placeholder Display**: When the app detects a lack of connectivity, it shows a placeholder UI indicating offline mode. |
+| **Possible Antipatterns** | - **Volatile Cache**: LRU cache doesn’t persist across restarts.<br> - **Stale Data**: Data may become outdated if not refreshed when online.<br> - **No Persistence**: No long-term storage if app is killed. |
+| **Caching and Retrieving Strategy** | **Caching**: Recent user profile views are cached in memory using an LRU cache implementation.<br><br> **Retrieving**: When offline, the most recent data from the cache is used. When online, the app fetches fresh data from Firebase and updates the cache. |
+| **Storage Type** | **Local Storage**: In-memory LRU cache.<br> **Remote Storage**: Firebase Firestore (`profiles` collection). |
+| **Stored Data Type** | - Username<br> - Full Name<br> - Profile Picture URL<br> - Interests<br> - Skills<br> - Bio (if present) |
+| **Justification** | Users expect their profile to be available even offline. Using an LRU cache allows for fast access without excessive memory usage. Offline placeholders improve the user experience and signal connectivity status. |
+
+## ECS5 - SearchEvents Offline Access and Placeholder Feedback
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS3 - SearchEvents Offline Access and Placeholder Feedback |
+| **Event Description** | The app caches a small subset (5) of events locally to allow basic browsing even when offline. If the app detects no internet connection, a visual placeholder notifies the user of the offline state. |
+| **System Response** | **Data Capture**: When online, the first 5 events are fetched and stored locally. <br><br> **Offline Storage**: Events are stored using Room or DataStore in JSON format. <br><br> **Placeholder Display**: A "no connection" message with an icon appears when the user is offline. |
+| **Possible Antipatterns** | - **Limited Context**: Only 5 events may not be enough for real discovery.<br> - **Sync Delay**: Events may not update quickly when network returns.<br> - **Storage Duplication**: Possible data overlap without deduplication strategy. |
+| **Caching and Retrieving Strategy** | **Caching**: The first 5 events retrieved from Firebase are cached locally using Room or DataStore. <br><br> **Retrieving**: On app load, if offline, the cached events are displayed. A connectivity check determines whether to show local or live data. |
+| **Storage Type** | **Local Storage**: Room database or DataStore.<br> **Remote Storage**: Firebase Firestore (`events` collection). |
+| **Stored Data Type** | - Event ID<br> - Title<br> - Description<br> - Location<br> - Start & End Dates<br> - Category<br> - Image URL |
+| **Justification** | Enables browsing in areas with limited connectivity and improves user trust. Ensures users always see something, even without a network, and encourages continued app usage. |
+
+## ECS6 - MyEvents Offline Synchronization and Placeholder Feedback
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS4 - MyEvents Offline Synchronization and Placeholder Feedback |
+| **Event Description** | The app stores all user-associated events (created, upcoming, past) in local storage to support offline access. A placeholder is shown when no internet connection is detected. |
+| **System Response** | **Data Capture**: All event data associated with the user is captured when online. <br><br> **Offline Storage**: Events are stored using Room. <br><br> **Placeholder Display**: A UI placeholder appears when offline, informing the user about the connection issue. |
+| **Possible Antipatterns** | - **Sync Lag**: Risk of inconsistency if local data isn’t updated on time.<br> - **Storage Overhead**: Too many events stored without pruning.<br> - **Data Conflicts**: User edits while offline may conflict with updates on Firestore. |
+| **Caching and Retrieving Strategy** | **Caching**: Events are saved to Room as categorized lists (created, upcoming, past).<br><br> **Retrieving**: On launch, if offline, the cached events are shown. When online, the app syncs with Firestore. |
+| **Storage Type** | **Local Storage**: Room database.<br> **Remote Storage**: Firebase Firestore (`events`, `users`). |
+| **Stored Data Type** | - Event ID<br> - Type (created, past, upcoming)<br> - Title<br> - Description<br> - Location<br> - Timestamps<br> - Skills<br> - Image URL |
+| **Justification** | Offline support for all user-associated events allows consistent experience. Essential for tracking participation and managing events without disruption due to connectivity issues. |
+
 
 ---
 
