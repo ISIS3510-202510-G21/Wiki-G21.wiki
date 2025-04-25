@@ -210,6 +210,18 @@ In the context of our app, using LRU caching for offline profile storage allows 
 
 Additionally, LRU caching prevents unnecessary resource consumption by limiting the amount of profile data stored at any given time. It strikes a balance between efficient memory usage and fast data access, which is especially important for mobile apps that run on devices with limited storage.
 
+## **Android** (Flutter)
+
+### **Cached Network Image**
+
+The application uses a dedicated image caching strategy to optimize performance and resource usage. Images are managed through a custom CacheManager configuration, which is responsible for downloading, storing, and automatically expiring images used throughout the app.
+
+The CacheManager is set up with a unique cache key and parameters such as a maximum cache duration and a limit on the number of cached objects. For example, images are cached for up to seven days, and the cache can store up to one hundred images at a time. When the cache reaches its limit, the oldest images are automatically deleted to make space for new ones. This ensures that frequently accessed images, such as event photos or map snapshots, are quickly available without repeated network requests, improving both loading speed and user experience.
+
+To implement this strategy in the user interface, the application leverages the CachedNetworkImage widget. This widget seamlessly integrates with the custom CacheManager, automatically handling the process of checking the cache, downloading images when necessary, and displaying placeholders or error widgets as needed. When an image is needed, the app first checks the cache. If the image is present and still valid, it is loaded directly from local storage, resulting in faster display and reduced data usage. If the image is not in the cache or has expired, it is downloaded from the network and then stored in the cache for future use. This approach is particularly effective for images that are reused or revisited often, as it minimizes redundant downloads and keeps the app responsive even with limited connectivity.
+
+By managing images with this caching strategy and utilizing CachedNetworkImage, the application maintains efficient memory and storage usage, while ensuring that users experience fast and reliable image loading regardless of their network conditions.
+
 ---
 # **5. Multi-Threading Strategies**
 
