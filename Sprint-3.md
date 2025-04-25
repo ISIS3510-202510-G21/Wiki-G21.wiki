@@ -303,7 +303,48 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 1. **Daniela Camacho**
 
-  - Final Deliverable
+  - **Final Deliverable**
+
+    - **Strategies**
+      - Local Storage with Hive
+      - Image Caching
+      - Multithreading
+      - Connectivity Utilities
+
+    - **Connectivity Utilities**
+       - Integrated the `connectivity_plus` package for consistent, real-time online/offline detection.
+       - Implemented a connectivity utility to manage network state and allow all views to adapt their data sources and UI instantly as connectivity 
+       changes.
+
+  - **Local Storage with Hive Boxes**
+    - Implemented local data persistence using Hive boxes for events, categories, and essential data.
+    - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
+
+   - **Home View**
+     - Developed the Home screen with three main sections: Upcoming Events, Nearby Events, and You Might Like Events.
+     - Added a top bar with search, location selector, and event categories.
+     - Integrated Hive-based local storage to support offline access and data persistence.
+     - Fetched events from Firebase when online; loaded from local storage when offline.
+     - Added resilient UI states with loading placeholders and connectivity-aware fallbacks.
+     - Used a connectivity listener to automatically switch between online and offline strategies.
+
+  - **Categories Filter View**
+     - Developed the filter view for event discovery by category, free/paid status, and sorting.
+     - Integrated Hive local storage to support offline category filtering.
+     - Fetched all categories when online; showed only locally available categories when offline.
+     - Enhanced the UI with loading placeholders and offline-aware states.
+     - Used a connectivity listener to adapt data source and UI in real time.
+
+  - **Map View**
+     - Developed the map view with Google Maps API, displaying event locations with interactive markers and a list of event cards below.
+     - Supported offline mode by showing up to five locally stored events and a static map image with markers.
+     - Added loading indicators and offline fallbacks for robust usability.
+     - Used a connectivity listener to switch between online and offline map strategies as the network status changes.
+
+    - **Ethics Video**
+       - Prepared slides
+       - Recorded the introduction and social impact slides
+
 
      
 2. **Juan Manuel Jáuregui**
