@@ -24,6 +24,23 @@ Consistent interaction signals:
 
 Ultimately, knowing how often this feature is used helps align development resources with actual user behavior, improving both the product and the user experience.
 
+* Which are the most used features on the Home view?
+
+**Type 3 Justification:** Measuring which features are most used on the Home view provides direct insight into what users value and rely on most when they open the app.
+
+This information is essential for:
+
+- Prioritizing development and design resources toward features that drive the most engagement.
+- Understanding whether the Home view is serving its intended purpose as a central hub for user activity.
+- Identifying underutilized features that may need redesign, better placement, or potential removal.
+- Revealing opportunities to enhance the user journey by streamlining access to high-traffic features or surfacing them more prominently.
+
+Consistent interaction signals:
+- Clear evidence of user preferences and navigation patterns, supporting data-driven decisions.
+- Justification for investing in improvements, such as UI/UX enhancements, performance optimization, or new integrations for the most popular features.
+- The ability to spot trends over time, such as emerging user needs or shifts in engagement, which can inform future product strategy.
+- A foundation for introducing advanced capabilities, like personalized Home layouts or targeted onboarding, based on actual usage.
+
 ## **Type 4**
 
 * What are the most in-demand skills among users in the app when creating an account at GrowHub?
