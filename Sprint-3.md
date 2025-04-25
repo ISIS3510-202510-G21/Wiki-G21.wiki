@@ -165,6 +165,23 @@ Room's integration into our app allows for automatic handling of data persistenc
 
 Overall, the Room Database strategy ensures that our app can reliably store and access event data offline, providing consistent performance regardless of the user’s network status, while also making it easy to sync the local database with Firebase when connectivity is restored. This improves both app usability and reliability, offering users a seamless experience whether they are online or offline.
 
+## **Android** (Flutter)
+
+### **Hive**
+
+In the application, Hive is adopted as the primary local storage solution to ensure that users have access to essential data, such as events, even when they are offline. Hive is a lightweight and fast NoSQL database designed specifically for Flutter and Dart applications. Its schema-less nature and efficient performance make it ideal for storing lists of objects and other dynamic data that need to persist across sessions and be available without an internet connection.
+
+The app implements a dedicated local storage repository that encapsulates all interactions with Hive. This repository is responsible for saving events fetched from the backend into the local Hive database and retrieving them when needed. By centralizing this logic, the repository pattern promotes clean code architecture, making it easier to maintain and scale the application.
+
+Whenever the app is online, it fetches the latest events from the remote backend and stores them in Hive through the repository. This ensures that the local database is always up to date with the most recent data. When the app detects that it is offline, it automatically switches to loading events from Hive, allowing users to continue browsing previously loaded events seamlessly. This approach provides a smooth and reliable user experience, regardless of connectivity.
+
+To efficiently manage device storage, the repository also implements a memory management strategy. When the number of stored events in Hive reaches a predefined limit, the repository automatically deletes the oldest events to free up space for new ones. This ensures that the app does not consume excessive storage on the user’s device while still maintaining access to the most relevant and recent event data.
+
+Additionally, the repository can expose streams or reactive data sources from Hive, enabling the UI to update automatically whenever the local data changes. This integration of Hive with a repository pattern not only improves performance and offline capabilities but also keeps the codebase organized and maintainable.
+
+In summary, Hive is used in the app as a robust local storage strategy, managed through a dedicated repository. This ensures that event data is persistently available, supports offline usage, and maintains a responsive and user-friendly interface under all connectivity conditions, while also efficiently managing device storage by removing outdated events as needed.
+
+
 ---
 
 # **4. Cache Strategies**
