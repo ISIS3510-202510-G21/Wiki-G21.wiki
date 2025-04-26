@@ -305,7 +305,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored Data Type** | - Event Draft: JSON object with all fields <br> - Location: ID, address. <br> - name, description, start_date, end_date, cost, category_id, location_id, skills[], university, address, city. |
 | **Justification** | This strategy allows uninterrupted form filling even when the connection is unstable (e.g., traveling, underground campus areas). Draft preservation boosts user confidence and ensures data is not lost due to temporary network issues. |
 
-## ECS14 – Detail Event Access and Booking Button Management During Offline Mode
+## ECS14 – Detail Event Access and Booking Button Management during Offline mode
 
 | Attribute | Details |
 |-----------|-----------------|
@@ -698,10 +698,11 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        - Fully aligned with ECS strategy by handling user interaction in both online and offline contexts, enhancing trust in app reliability.
 
     - **Eventual Connectivity Strategy (ECS)**
-       - **ECS4**: Offline User Profile Caching and Placeholder Handling.
-       - **ECS5**: SearchEvents Offline Access and Placeholder Feedback
-       - **ECS6**: MyEvents Offline Synchronization and Placeholder Feedback
-       - **ECS7**: Chatbot Offline Indicator and Input Blocking
+       - **ECS5**: Offline User Profile Caching and Placeholder Handling (Flutter).
+       - **ECS6**: SearchEvents Offline Access and Placeholder Feedback
+       - **ECS7**: MyEvents Offline Synchronization and Placeholder Feedback
+       - **ECS8**: Chatbot Offline Indicator and Input Blocking
+       - **ECS14**: Detail Event access and Booking button management during offline mode
 
 
      - **Documentation & ECS Reporting**
