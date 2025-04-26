@@ -59,6 +59,23 @@ Consistent interaction signals:
 - Supports UX decisions such as adding contextual prompts, improving button prominence, or integrating the chatbot into more flows.
 - Establishes a baseline for usage trends, which can inform future personalization, like suggesting chatbot help when users appear stuck or inactive.
 
+BQ: How many times was the Event Detail screen accessed per event?
+
+**Type 3 Justification:** Tracking how many times users access the Event Detail screen for each event provides direct insight into the engagement and visibility of this newly designed feature. Since the Event Detail screen was recently redesigned and enhanced to offer richer information (such as start/end dates, location, skills required, speaker profile, and dynamic booking capabilities), measuring access frequency helps evaluate whether the improvements are effectively driving user interest and exploration.
+
+This information is essential for:
+
+- Assessing the adoption of the updated Event Detail screen after its new design was deployed.
+- Identifying which events generate the most interest, allowing better curation and promotion strategies based on user engagement.
+- Determining if additional enhancements (such as better linking from other screens, banners, or callouts) are needed to guide users towards detailed event information.
+- Supporting decisions on future improvements to event-related flows (e.g., adding related events suggestions or quick registration prompts directly from the Detail screen).
+
+Consistent tracking signals:
+
+- Provides evidence that users are valuing the richer event information (or conversely, that some events might require better promotion or descriptions).
+- Supports UX improvements to further optimize the Event Detail screen, ensuring it remains a critical step in the event discovery and booking funnel.
+- Establishes a baseline for analyzing future trends, such as evaluating if the addition of new features (e.g., event ratings, host profiles, recommendations) could increase or decrease event engagement over time.
+
 ## **Type 4**
 
 * BQ: What are the most in-demand skills among users in the app when creating an account at GrowHub?
