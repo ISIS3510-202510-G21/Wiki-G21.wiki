@@ -383,7 +383,7 @@ The map view uses the Google Maps API to display event locations interactively. 
 
 * **Event Detail**
 
-Implemented a fully responsive and data-driven event detail screen. This view fetches event data dynamically from Firebase Firestore based on the selected event name and displays comprehensive information including the event’s name, description, category, location, cost, date, skills involved, and speakers. The UI leverages Jetpack Compose with reusable components such as information chips, preview banners, and conditional sections. The implementation ensures the screen gracefully handles loading states and null values, offering a seamless and user-friendly experience.
+Implemented a fully responsive and data-driven event detail screen. This view fetches event data dynamically from Firebase Firestore based on the selected event name and displays comprehensive information including the event’s name, description, category, location, cost, date, skills involved, and speakers. The user interface was structured using reusable components such as information cards, form fields, and conditional sections. Loading states were handled gracefully with visual indicators to maintain a smooth and responsive experience during data fetching or offline operation. Null values and missing information were managed through default placeholders, ensuring the stability and consistency of the screen. The design prioritized modularity to maintain coherent styles and layouts across different parts of the application, while responsive elements and scrollable containers were implemented to adapt seamlessly to different screen sizes, enhancing overall usability.
 
 * **Skills Preferences**
 
@@ -395,7 +395,7 @@ Accessing personal information is a core part of any event platform, and making 
 
 * **Search Events**
 
-Helping users discover new opportunities is one of the app’s primary goals, and this feature ensures that users can still see a set of events even when they lose connectivity. It’s especially useful in dynamic environments like universities, where users may frequently switch between strong and weak signals. Implemented as part of ECS - SearchEvents, the app stores the first five events loaded during an online session using local storage (Room or DataStore). These events are then available offline, offering quick previews without requiring a connection. If users try to fetch more results without internet, a clearly styled placeholder with a WiFi-off icon appears. This makes the system resilient and user-friendly, while also reinforcing transparent communication around app limitations.
+Helping users discover new opportunities is one of the app’s primary goals, and this feature ensures that users can still see a set of events even when they lose connectivity. It’s especially useful in dynamic environments like universities, where users may frequently switch between strong and weak signals. Implemented as part of ECS - SearchEvents, the app stores the first five events loaded during an online session using local storage. These events are then available offline, offering quick previews without requiring a connection. If users try to fetch more results without internet, a clearly styled placeholder with a WiFi-off icon appears. This makes the system resilient and user-friendly, while also reinforcing transparent communication around app limitations.
 
 * **My Events**
 
