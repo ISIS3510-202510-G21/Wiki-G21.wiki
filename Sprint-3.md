@@ -270,6 +270,18 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored Data Type** | - Event Draft: JSON object with all fields <br> - Location: ID, address. <br> - name, description, start_date, end_date, cost, category_id, location_id, skills[], university, address, city. |
 | **Justification** | This strategy allows uninterrupted form filling even when the connection is unstable (e.g., traveling, underground campus areas). Draft preservation boosts user confidence and ensures data is not lost due to temporary network issues. |
 
+## ECS14 – Detail Event Access and Booking Button Management During Offline Mode
+
+| Attribute | Details |
+|-----------|-----------------|
+| **Id connectivity scenario** | ECS14 – Detail Event Access and Booking Button Management During Offline Mode |
+| **Event description** | While online, the user enters the "Detail Event" screen, where they can view full event information and register by clicking the "Book Event" button. If the user loses connection while viewing the event details, a placeholder is displayed notifying about the loss or restoration of connectivity. Additionally, the "Book Event" button disappears while offline to prevent registration attempts without real-time slot validation, avoiding overbooking or inconsistencies. |
+| **System response** | - When the user loses connection, the app immediately displays a visible placeholder message indicating the loss of connectivity.<br> - The "Book Event" button is hidden during offline mode to prevent users from attempting to register without live database synchronization.<br> - When connectivity is restored, the placeholder updates to indicate reconnection, and the "Book Event" button becomes available again.<br> - No local storage or caching mechanisms are involved. |
+| **Possible Antipatterns** | - **Unavailable Registration Without Notification** (related to **5.5. Non-Existent Notification of Retry Required**) <br> - **Lost Functionality Without Clear Feedback** (related to **7. Unavailable Functionality after Connection Recovery**) <br> - **Blank State or Misleading Empty View** (related to **4. Lost Content**) |
+| **Caching + Retrieving strategy** | No caching strategy applied (network-only strategy in online mode). |
+| **Storage Type** | No local storage used. |
+| **Stored data type** | No data stored locally. |
+| **Justification** | In event registration systems, it is critical to control capacity and prevent overbooking. By disabling the "Book Event" button during offline periods, the app ensures that registrations only happen when real-time seat availability is verifiable. Showing clear placeholders for connection loss and recovery maintains user trust and avoids frustration, while protecting event organizers from logistical issues caused by offline, uncontrolled registrations. |
 
 # **3. Local Storage Strategies**
 
@@ -391,7 +403,7 @@ Implemented the interests selection screen, which allows users to choose up to t
 
 * **Profile**
 
-Accessing personal information is a core part of any event platform, and making user profiles available offline ensures that users always have access to their basic details—even when they’re without internet. This enhances usability, particularly for users in low-connectivity scenarios or those who frequently check their data while commuting. The feature uses an LRU (Least Recently Used) caching strategy to store the most recently viewed profile data in memory. When the device is offline, the app shows the cached profile alongside a placeholder that clearly communicates the lack of connectivity. Implemented as part of ECS - Profile, this system enhances both performance and user trust by ensuring essential information remains accessible under all circumstances.
+Accessing personal information is a core part of any event platform, and making user profiles available offline ensures that users always have access to their basic details (even without internet) enhancing usability, particularly for users in low-connectivity scenarios or those who frequently check their data while commuting. In the Kotlin implementation, the feature uses an LRU (Least Recently Used) caching strategy to store the most recently viewed profile data in memory, allowing the app to display cached information along with a placeholder that communicates the loss of connectivity when offline. Meanwhile, in the Flutter implementation, Hive (a local storage solution) is used to persistently store the user's basic profile information, including full name, headline, followers and following count, and description, ensuring that this data remains available even if the app is closed or the device is restarted. The profile picture is managed separately using cached_network_image, which caches the image locally after it is first downloaded; if the user loses connectivity, the app retrieves the profile data from Hive and loads the cached profile picture if available, otherwise showing a default placeholder image. Implemented as part of ECS – Profile, this system strengthens both performance and user trust by ensuring that essential information remains accessible under all circumstances, whether through in-memory caching (Kotlin) or persistent local storage and image caching (Flutter).
 
 * **Search Events**
 
