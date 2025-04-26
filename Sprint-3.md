@@ -576,15 +576,24 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - **Sign Up & Sign In (Auth)**
        - Integrated `SharedPreferences` to persist login state and credentials.
        - Helped structure `Auth_controller` to manage user state, Firebase Auth, and Firestore writes.
+       - _checkLoginStatus() has been added, which checks if there is a userId saved locally with SharedPreferences to decide whether to send directly to Home or SignIn.
+       - The local storage service was created to implement the saveUserId, getUserId, and clearUserId methods and centralize local storage management in an orderly and reusable manner.
+       - The SplashScreen logic, which checks SharedPreferences, was implemented as initialRoute in main.dart.
 
      - **Selected Categories**
-       - Developed the map view with Google Maps API, displaying event locations with interactive markers and a list of event cards below.
+       - Implement view.
 
      - **Create Event**
-       - Prepared slides
+       - Enabled offline event creation using local draft saving via Hive.
+       - Designed a mechanism to auto-recover partially filled event forms upon screen reload after connectivity loss.
+       - Added conditional UI rendering to disable the "Create Event" button when offline and show a corresponding banner.
+       - Ensured deferred upload of locally saved events using a connectivity check upon app resume.
 
      - **Event Detail**
-       - Prepared slides
+       - Implemented full offline support by retrieving event, category, location, and host data from local storage when internet is unavailable.
+       - Added fallback image rendering using `CachedNetworkImage `with thumbnail support for faster offline loading.
+       - Applied Hive-based caching for host profile and category data to ensure seamless viewing experience in offline mode.
+       - Managed internet connectivity detection using `Connectivity().onConnectivityChanged` and dynamically adjusted UI and functionality accordingly.
 
      - **Ethics Video**
        - Prepared slides
