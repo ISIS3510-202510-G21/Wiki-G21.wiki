@@ -562,9 +562,9 @@ Users expect to access their event history and upcoming plans regardless of thei
 
 # **7. Ethics Video**
 
-You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link]() directly.
+You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/ohwTL_RDmtg) directly.
 
-[![Ethics Video - Sprint 3]()
+[![Ethics Video - Sprint 3](https://img.youtube.com/vi/ohwTL_RDmtg/0.jpg)](https://youtu.be/ohwTL_RDmtg)
 
 ---
 
