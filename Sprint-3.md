@@ -260,6 +260,27 @@ By managing images with this caching strategy and utilizing CachedNetworkImage, 
 ---
 # **5. Multi-Threading Strategies**
 
+
+## Flutter
+
+In our Flutter application, we implemented logical multithreading strategies through the use of Futures combined with async/await to handle time-consuming operations without blocking the main thread. This strategy was key to ensuring a smooth user experience, especially on screens that load multiple external resources.
+
+* **Asynchronous Execution with Futures**
+We used Futures to perform tasks such as fetching events from Firestore, retrieving user profiles and locations, and reading from local storage (Hive). These tasks were initiated in initState() or other pre-rendering functions, and resolved asynchronously without freezing the UI thread.
+
+This approach follows Dart’s standard concurrency model, where Futures do not create real new threads but allow the operation to resume when the main thread is idle. 
+
+* **Preventing Main Thread Blocking**
+To avoid blocking the main thread or causing lags, all network access and local read logic was moved outside the build() method. Instead, we used asynchronous functions in initState() that updated the state (setState) only when the necessary data was fully loaded. This allowed the user interface to remain fluid and interactive even while background tasks were still completing.
+
+* **Parallel Asynchronous Data Fetching** 
+
+In more complex views like the EventDetailScreen, we strategically launched multiple Futures in parallel (e.g., fetching event details, category information, skills, and location data simultaneously). This parallel fetching reduced total load time and prevented bottlenecks by not waiting for each data source sequentially.
+
+We organized these operations using multiple FutureBuilder widgets within the layout, each independently resolving its corresponding data. This approach simulated concurrent behavior, providing a faster and more dynamic user experience without blocking the UI.
+
+These logical multithreading strategies, although they do not involve real multithreading through Isolates, proved highly effective in maintaining a smooth, responsive, and non-blocking interface. In applications that interact with multiple data sources and require immediate responsiveness, using Futures properly is crucial to prevent user frustration and to enhance the perception of performance. Through this approach, we leveraged Dart’s asynchronous capabilities to achieve concurrency without introducing unnecessary complexity.
+
 ---
 # **6. Implemented Features**
 
