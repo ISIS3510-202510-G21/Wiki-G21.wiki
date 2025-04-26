@@ -1,5 +1,29 @@
 # Overview
-
+1. [**Business Questions**](#1-business-questions)
+    - [Type 1](#type-1)
+    - [Type 3](#type-3)
+    - [Type 4](#type-4)
+2. [**Eventual Connectivity Strategies**](#2-eventual-connectivity-strategies)
+    - [ECS1 - Offline Event Creation and Synchronization](#ecs1---offline-event-creation-and-synchronization)
+    - [ECS2 - Partial Offline Registration Continuity via In-Memory Caching](#ecs2---partial-offline-registration-continuity-via-in-memory-caching)
+    - [ECS3 - Connectivity Validation in Interest Selection (Tactical ECS Defense)](#ecs3---connectivity-validation-in-interest-selection-tactical-ecs-defense)
+    - [ECS4 - Offline User Profile Caching and Placeholder Handling (Kotlin)](#ecs4---offline-user-profile-caching-and-placeholder-handling-kotlin)
+    - [ECS5 - Offline User Profile Caching and Placeholder Handling (Flutter)](#ecs5---offline-user-profile-caching-and-placeholder-handling-flutter)
+    - [ECS6 - SearchEvents Offline Access and Placeholder Feedback](#ecs6---searchevents-offline-access-and-placeholder-feedback)
+    - [ECS7 - MyEvents Offline Synchronization and Placeholder Feedback](#ecs7---myevents-offline-synchronization-and-placeholder-feedback)
+    - [ECS8 - Chatbot Offline Indicator and Input Blocking](#ecs8---chatbot-offline-indicator-and-input-blocking)
+    - [ECS9 - Home Offline/Online Adaptive UI and Data Handling](#ecs9---home-offlineonline-adaptive-ui-and-data-handling)
+    - [ECS10 - MapView Offline/Online Adaptive UI and Data Handling](#ecs10---mapview-offlineonline-adaptive-ui-and-data-handling)
+    - [ECS11 - Persistent Login with SharedPreferences](#ecs11--persistent-login-with-sharedpreferences)
+    - [ECS12 – Viewing Event Details with Offline Caching and Fallback](#ecs12--viewing-event-details-with-offline-caching-and-fallback)
+    - [ECS13 – Create Event with Offline Draft Saving and Synchronization](#ecs13--create-event-with-offline-draft-saving-and-synchronization)
+    - [ECS14 – Detail Event Access and Booking Button Management during Offline mode](#ecs14--detail-event-access-and-booking-button-management-during-offline-mode)
+3. [**Local Storage Strategies**](#3-local-storage-strategies)
+4. [**Cache Strategies**](#4-cache-strategies)
+5. [**Multi-Threading Strategies**](#5-multi-threading-strategies)
+6. [**Implemented Features**](#6-implemented-features)
+7. [**Ethics Video**](#7-ethics-video)
+8. [**Contributions per Team Member**](#8-contributions-per-team-member)
 
 --- 
 
@@ -378,8 +402,94 @@ By managing images with this caching strategy and utilizing CachedNetworkImage, 
 ---
 # **5. Multi-Threading Strategies**
 
+## Android (Kotlin)
+Coroutines and dispatchers are used in our Kotlin app to keep the UI responsive, delegate heavy work off the main thread, and manage asynchronous flows in a structured, cancelable way. Examples are taken from the Map implementation (`MapViewModel.kt`).
 
-## Flutter
+* **Simple Coroutine on Main Dispatcher**
+
+By launching in `viewModelScope`, we inherit structured concurrency: if the ViewModel is cleared, all its coroutines are canceled automatically. The default dispatcher for launch is `Dispatchers.Main`, which is safe for reading or writing UI-related state (`MutableState`, `LiveData`, etc.).
+The inner `withContext(Dispatchers.Main)` is often optional, since we are already on Main, but it documents our intent to perform UI updates there. Therefore, we bring back every parallel action to the main thread in order to unify information:
+```kotlin
+private fun loadNearbyEventsToList() {
+  viewModelScope.launch {            // runs on Dispatchers.Main by default
+    _isLoading.value = true
+    _errorMessage.value = null
+
+    val events = GlobalData.nearbyEvents
+
+    withContext(Dispatchers.Main) {  // explicit switch to Main thread
+      nearbyEvents.clear()
+      nearbyEvents.addAll(events)
+      _isLoading.value = false
+    }
+  }
+```
+
+* **CPU-bound Work on Default Dispatcher**
+
+Tasks such as mapping a big list into specialized frontend objects are CPU-intensive. Running them on `Dispatchers.Default` ensures they execute on a shared pool of background threads optimized for compute work. This prevents frame drops or jank in Compose. The `withContext` call suspends the caller until the block completes, then returns the result back to the original coroutine context.
+
+```kotlin
+private suspend fun processMarkersInBackground(events: List<Event>): List<MarkerData> {
+  return withContext(Dispatchers.Default) {   // CPU dispatcher
+    events.mapNotNull { event ->
+      MarkerData(
+        id       = event.id,
+        position = event.location.getCoordinates(),
+        title    = event.name,
+        snippet  = event.location.getInfo()
+      )
+    }
+  }
+}
+```
+
+* **I/O-bound Work on IO Dispatcher**
+This multithreading strategy is used while Polling for data, checking network state, and potentially reading from disk or making network requests which are I/O-bound. By specifying `Dispatchers.IO` in launch, we move the entire polling loop off the main thread. Within the loop:
+
+- `isActive` is a built-in coroutine boolean that becomes false if the job is canceled (for example, in `onCleared()`).
+- We switch back to `Dispatchers.Main` only when we need to update UI state.
+- `delay(...)` is a non-blocking suspension that frees the thread to do other work.
+
+Essentially, this initializes a dispatcher that checks for connection and when it detects connection, it tries to poll data. Otherwise, it will halt and sleep to allow for background tasks to occur in hopes of finding a connection later on.
+
+```kotlin
+private fun startPollingForData() {
+  pollingJob = viewModelScope.launch(Dispatchers.IO) {   // I/O dispatcher
+    while (isActive) {
+      if (!isNetworkAvailable()) {
+        delay(pollingIntervalMillis * 2)
+        continue
+      }
+
+      val events = GlobalData.nearbyEvents
+      if (events.isNotEmpty()) {
+        val markers = processMarkersInBackground(events)
+        withContext(Dispatchers.Main) {
+          nearbyEvents.clear()
+          nearbyEvents.addAll(events)
+          _eventMarkers.value = markers
+          stopPolling()
+        }
+      }
+      delay(pollingIntervalMillis)
+    }
+  }
+}
+```
+
+* **Combining Multiple Dispatchers in One Coroutine**
+
+Instead of launching multiple coroutines, we keep a single structured coroutine and switch contexts as needed:
+- Use Default for CPU-bound preparation.
+- Use IO for disk or network writes.
+- Return to Main for UI updates.
+
+This linear flow makes error handling and cancellation easier: a thrown exception in any block will bubble up to the parent launch, and cancellation (via job cancellation) will stop all subsequent work.
+
+Multithreading is also utilized in other screens such as the Home view and the Chatbot in order to help render faster and make UI interaction seamless. Along with asynchronous fetching of data performed in the Default dispatcher, these strategies are aimed at improving performance by allowing parallelization of concerns while respecting atomicity and basic changes.
+
+## Android (Flutter)
 
 In our Flutter application, we implemented logical multithreading strategies through the use of Futures combined with async/await to handle time-consuming operations without blocking the main thread. This strategy was key to ensuring a smooth user experience, especially on screens that load multiple external resources.
 
@@ -452,7 +562,7 @@ Users expect to access their event history and upcoming plans regardless of thei
 
 # **7. Ethics Video**
 
-You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/CJd4LI8_nd0) directly.
+You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link]() directly.
 
 [![Ethics Video - Sprint 3]()
 
@@ -653,7 +763,43 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 5. **Nicolás Rincón**
 
-  - Final Deliverable
+  - **Final Deliverable**
+
+    - **Strategies**
+      - Local Storage with Room
+      - Image Caching
+      - Multithreading
+      - Connectivity Utilities
+
+    - **Connectivity Utilities**
+       - Integrated the network detection mechanism in Kotlin Home and Map views (and subviews).
+       - Implemented a concurrent polling mechanism to fetch for data based on network availability.
+
+  - **Local Storage with Room**
+    - Implemented local data persistence using Room local database for events and categories.
+    - Used a repository pattern to abstract Room operations, ensuring seamless offline access and data consistency.
+
+   - **Home View**
+     - Developed the Home screen with three main sections: Upcoming Events, Nearby Events, and You Might Like Events.
+     - Added a top bar with search, location selector, and event categories.
+     - Integrated Room-based local storage to support offline access and data persistence.
+     - Fetched events from Firebase when online; loaded from local storage when offline.
+     - Added resilient UI states with loading placeholders and connectivity-aware fallbacks.
+
+  - **GlobalData**
+     - Created the shared GlobalData object as per Professor Vivian's suggestion.
+     - Added shared reference to events on Home accessible from GlobalData instance object.
+
+  - **Map View**
+     - Developed the map view with Google Maps API, displaying event locations with interactive markers and a list of event cards below.
+     - Supported offline mode by preserving core functionalities of the view when data is loaded from cache previously.
+     - Added loading indicators and offline fallbacks for robust usability.
+     - Incorporated the polling mechanism to fetch data when connectivity is restablished in order to complete markers on the map.
+
+    - **Ethics Video**
+       - Prepared slides
+       - Recorded the conclusion slide
+       - Uploaded final video to YouTube and GitHub wiki
     
 
 6. **Andrés Felipe Pérez**
