@@ -169,10 +169,10 @@ Ultimately, this aligns user needs with business growth opportunities.
 |----------|---------|
 | **Title/ID** | ECS5 - SearchEvents Offline Access and Placeholder Feedback |
 | **Event Description** | The app caches a small subset (5) of events locally to allow basic browsing even when offline. If the app detects no internet connection, a visual placeholder notifies the user of the offline state. |
-| **System Response** | **Data Capture**: When online, the first 5 events are fetched and stored locally. <br><br> **Offline Storage**: Events are stored using Room or in JSON format. <br><br> **Placeholder Display**: A "no connection" message with an icon appears when the user is offline. |
+| **System Response** | **Data Capture**: When online, the first 5 events are fetched and stored locally. <br><br> **Offline Storage**: Events are stored using Room (in Kotlin app) and using Hive (in Flutter app) in JSON format. <br><br> **Placeholder Display**: A "no connection" message with an icon appears when the user is offline. |
 | **Possible Antipatterns** | - **Limited Context**: Only 5 events may not be enough for real discovery.<br> - **Sync Delay**: Events may not update quickly when network returns.<br> - **Storage Duplication**: Possible data overlap without deduplication strategy. |
-| **Caching and Retrieving Strategy** | **Caching**: The first 5 events retrieved from Firebase are cached locally using Room. <br><br> **Retrieving**: On app load, if offline, the cached events are displayed. A connectivity check determines whether to show local or live data. |
-| **Storage Type** | **Local Storage**: Room database.<br> **Remote Storage**: Firebase Firestore (`events` collection). |
+| **Caching and Retrieving Strategy** | **Caching**: The first 5 events retrieved from Firebase are cached locally using Room (in Kotlin app) and using Hive (in Flutter app). <br><br> **Retrieving**: On app load, if offline, the cached events are displayed. A connectivity check determines whether to show local or live data. |
+| **Storage Type** | **Local Storage**: Room database (in Kotlin app) and Hive database (in Flutter app).<br> **Remote Storage**: Firebase Firestore (`events` collection). |
 | **Stored Data Type** | - Event ID<br> - Title<br> - Description<br> - Location<br> - Start & End Dates<br> - Category<br> - Image URL<br> - Attendees<br> - Creator<br> - Skills<br> - Users Registered |
 | **Justification** | Enables browsing in areas with limited connectivity and improves user trust. Ensures users always see something, even without a network, and encourages continued app usage. |
 
