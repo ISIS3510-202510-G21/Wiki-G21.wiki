@@ -596,13 +596,13 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        - Managed internet connectivity detection using `Connectivity().onConnectivityChanged` and dynamically adjusted UI and functionality accordingly.
 
      - **Ethics Video**
-       - Prepared slides
-       - Recorded teamwork ethical implications
+       - Prepared slides.
+       - Recorded teamwork ethical implications.
 
      - **Eventual Connectivity Strategy (ECS)**
-       - **ECS1**: Offline event creation using `SharedPreferences` and background sync logic in `OfflineEventManager`.
-       - **ECS2**: In-memory draft caching for registration forms using `RegistrationCache` (partial ECS).
-       - **ECS3**: Defensive ECS tactic in the interests selection view that blocks submission when offline and provides user feedback.
+       - **ECS11**: Persistent Login with SharedPreferences.
+       - **ECS12**: Viewing Event Details with Offline Caching and Fallback.
+       - **ECS13**: Create Event with Offline Draft Saving and Synchronization.
 
 5. **Nicolás Rincón**
 
