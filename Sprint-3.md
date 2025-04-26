@@ -519,11 +519,9 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        - Implemented local data persistence using Hive boxes for events, categories, and essential data.
        - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
 
-     - **Sign Up**
-       - Developed the Home screen with three main sections: Upcoming Events, Nearby Events, and You Might Like Events.
-
-     - **Sign In**
-       - Developed the filter view for event discovery by category, free/paid status, and sorting.
+     - **Sign Up & Sign In (Auth)**
+       - Integrated `SharedPreferences` to persist login state and credentials.
+       - Helped structure `Auth_controller` to manage user state, Firebase Auth, and Firestore writes.
 
      - **Selected Categories**
        - Developed the map view with Google Maps API, displaying event locations with interactive markers and a list of event cards below.
@@ -538,7 +536,11 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        - Prepared slides
        - Recorded teamwork ethical implications
 
-     
+     - **Eventual Connectivity Strategy (ECS)**
+       - **ECS1**: Offline event creation using `SharedPreferences` and background sync logic in `OfflineEventManager`.
+       - **ECS2**: In-memory draft caching for registration forms using `RegistrationCache` (partial ECS).
+       - **ECS3**: Defensive ECS tactic in the interests selection view that blocks submission when offline and provides user feedback.
+
 5. **Nicolás Rincón**
 
   - Final Deliverable
