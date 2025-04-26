@@ -485,7 +485,41 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 4. **Juana Morales**
 
-  - Final Deliverable
+  - **Final Deliverable**
+
+    - **Strategies**
+      - Local Storage with Hive
+      - Image Caching
+      - Multithreading
+      - Connectivity Utilities
+
+    - **Connectivity Utilities**
+       - Integrated the "connectivity_plus" package for consistent, real-time online/offline detection.
+       - Implemented a connectivity utility to manage network state and allow all views to adapt their data sources and UI instantly as connectivity 
+       changes.
+
+  - **Local Storage with Hive Boxes**
+    - Implemented local data persistence using Hive boxes for events, categories, and essential data.
+    - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
+
+   - **Sign Up**
+     - Developed the Home screen with three main sections: Upcoming Events, Nearby Events, and You Might Like Events.
+
+  - **Sign In**
+     - Developed the filter view for event discovery by category, free/paid status, and sorting.
+
+  - **Selected Categories**
+     - Developed the map view with Google Maps API, displaying event locations with interactive markers and a list of event cards below.
+
+    - **Create Event**
+       - Prepared slides
+
+    - **Event Detail**
+       - Prepared slides
+
+    - **Ethics Video**
+       - Prepared slides
+       - Recorded teamwork ethical implications
 
      
 5. **Nicolás Rincón**
