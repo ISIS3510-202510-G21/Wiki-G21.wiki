@@ -666,9 +666,9 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
         - Connectivity Utilities
 
      - **Connectivity Utilities**
-      - Integrated the `connectivity_plus` package for consistent, real-time online/offline detection.
-      - Implemented a connectivity utility to manage network state and allow all views to adapt their data sources and UI instantly as connectivity 
-       changes.
+        - Integrated the `connectivity_plus` package for consistent, real-time online/offline detection.
+        - Implemented a connectivity utility to manage network state and allow all views to adapt their data sources and UI instantly as connectivity 
+           changes.
       
      - **Local Storage with Hive Boxes**
         - Implemented local data persistence using Hive boxes for events, categories, profiles,  and essential data.
