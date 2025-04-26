@@ -8,7 +8,7 @@
 ## **Type 1**
 ## **Type 3**
 
-* How many times does a user interact with the search events feature?
+* BQ: How many times does a user interact with the search events feature?
 
 **Type 3 Justification:** Measuring how often users interact with the Search Events feature provides direct insight into its real-world relevance and utility within the app. 
 
@@ -24,7 +24,7 @@ Consistent interaction signals:
 
 Ultimately, knowing how often this feature is used helps align development resources with actual user behavior, improving both the product and the user experience.
 
-* Which are the most used features on the Home view?
+* BQ: Which are the most used features on the Home view?
 
 **Type 3 Justification:** Measuring which features are most used on the Home view provides direct insight into what users value and rely on most when they open the app.
 
@@ -42,7 +42,7 @@ Consistent interaction signals:
 - A foundation for introducing advanced capabilities, like personalized Home layouts or targeted onboarding, based on actual usage.
 
 
-* - How many times was the chatbot accessed?
+* BQ: How many times was the chatbot accessed?
 
 **Type 3 Justification:** Tracking how many times users access the chatbot via the dedicated button on the Home screen provides direct insight into how visible and useful this feature is within the main user flow. Since the Home screen serves as a central hub for navigation, analyzing chatbot access from this entry point helps evaluate its relevance and discoverability.
 
@@ -61,7 +61,7 @@ Consistent interaction signals:
 
 ## **Type 4**
 
-* What are the most in-demand skills among users in the app when creating an account at GrowHub?
+* BQ: What are the most in-demand skills among users in the app when creating an account at GrowHub?
 
 **Type 4 Justification:** Identifying the most popular skills allows the platform to align its event offerings with the actual interests and learning goals of its user base. 
 
