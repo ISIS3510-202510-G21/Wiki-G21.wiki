@@ -136,7 +136,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored Data Type** | - List of selected skills (IDs) <br> - Auth form data (name, email, password, role) from `AuthUiState` <br> - Registration result persisted only if connected |
 | **Justification** | This implementation employs a **defensive ECS strategy**, where critical operations (user creation and skill assignment) are blocked if no network is detected, protecting backend integrity. While not fully offline-capable, it improves UX by providing immediate feedback and preserving selections temporarily. This tactic ensures only valid, connected submissions reach Firebase while maintaining session continuity, aligning with real-world connectivity challenges in mobile environments. |
 
-## ECS4 - Offline User Profile Caching and Placeholder Handling
+## ECS4 - Offline User Profile Caching and Placeholder Handling (Kotlin)
 
 | Attribute | Details |
 |----------|---------|
@@ -149,7 +149,21 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored Data Type** | - Full Name<br> - Profile Picture URL<br> - Followers and Following<br> - Interests<br> - Bio (if present) |
 | **Justification** | Users expect their profile to be available even offline. Using an LRU cache allows for fast access without excessive memory usage. Offline placeholders improve the user experience and signal connectivity status. |
 
-## ECS5 - SearchEvents Offline Access and Placeholder Feedback
+## ECS5 - Offline User Profile Caching and Placeholder Handling (Flutter)
+| Attribute | Details |
+|-----------|-----------------|
+| **Id connectivity scenario** | ECS4 – Offline Access to User Profile with Hive and Image Caching |
+| **Event description** | The user opens the "Profile" screen while being offline. The app must display the user's stored profile information (name, headline, description, followers/following) and the profile picture if it was cached previously. If the profile picture was never cached, a default placeholder should be shown. |
+| **System response** | - The app retrieves the profile text data from Hive (Flutter Local Storage) to display name, headline, followers/following count, and description.<br> - For the profile picture, the app uses `cached_network_image` to load it from cache if available.<br> - If the image was not previously downloaded and cached, the app shows a default profile picture placeholder.<br> - When online connectivity is recovered, if the user manually refreshes, the latest profile information and image are fetched from the server. |
+| **Possible Antipatterns** | - **Stale Profile Information** (related to **4. Lost Content**) <br> - **Missing Profile Picture** (related to **4.4. Blank Image**) <br> - **No Notification about Data Outdated** (related to **5.2. Non-Existent Notification of Download Failure**) |
+| **Caching + Retrieving strategy** | Cache falling back to network – the app first tries to load from cache and, if online, refreshes data automatically or manually. |
+| **Storage Type** | - Textual Profile Data: Hive (Flutter Local Storage) <br> - Profile Picture: Cache Manager via `cached_network_image` |
+| **Stored data type** | - Full Name – String <br> - Headline – String <br> - Followers and Following – int <br> - Description (Bio) – String <br> - Profile Picture URL – cached image |
+| **Justification** | Users expect their profile information to be accessible at all times, even when offline. Storing textual data persistently with Hive and caching profile images allows the app to provide a seamless and reliable experience. Using a "cache falling back to network" strategy ensures that the user can always view basic profile data, while the app refreshes with the latest server information when connectivity is restored. This approach prevents missing content, enhances usability, and minimizes frustration during offline use. |
+
+
+
+## ECS6 - SearchEvents Offline Access and Placeholder Feedback
 
 | Attribute | Details |
 |----------|---------|
@@ -162,7 +176,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored Data Type** | - Event ID<br> - Title<br> - Description<br> - Location<br> - Start & End Dates<br> - Category<br> - Image URL<br> - Attendees<br> - Creator<br> - Skills<br> - Users Registered |
 | **Justification** | Enables browsing in areas with limited connectivity and improves user trust. Ensures users always see something, even without a network, and encourages continued app usage. |
 
-## ECS6 - MyEvents Offline Synchronization and Placeholder Feedback
+## ECS7 - MyEvents Offline Synchronization and Placeholder Feedback
 
 | Attribute | Details |
 |----------|---------|
@@ -175,7 +189,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored Data Type** | - Event ID<br> - Title<br> - Description<br> - Location<br> - Start & End Dates<br> - Category<br> - Image URL<br> - Attendees<br> - Creator<br> - Skills<br> - Users Registered |
 | **Justification** | Offline support for all user-associated events allows consistent experience. Essential for tracking participation and managing events without disruption due to connectivity issues. |
 
-## ECS7 - Chatbot Offline Indicator and Input Blocking
+## ECS8 - Chatbot Offline Indicator and Input Blocking
 
 | Attribute | Details |
 |----------|---------|
@@ -189,7 +203,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Justification** | A clear, visual indicator prevents frustration and helps users understand why they cannot interact with the chatbot. Blocking input when offline reduces errors and aligns with technical constraints of real-time AI services. |
 
 
-## ECS8 - Home Offline/Online Adaptive UI and Data Handling
+## ECS9 - Home Offline/Online Adaptive UI and Data Handling
 | Attribute                  | Details                                                                                                                                                                                                                                                                                                                                                 |
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Title/ID**               | ECS8 - Home Offline/Online Adaptive UI and Data Handling                                                                                                                                                                                                                                                        |
@@ -204,7 +218,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 ---
 
 
-## ECS9 - MapView Offline/Online Adaptive UI and Data Handling 
+## ECS10 - MapView Offline/Online Adaptive UI and Data Handling 
 
 | Attribute                | Details                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -216,6 +230,11 @@ Ultimately, this aligns user needs with business growth opportunities.
 | Storage Type             | Local Storage: Used for caching events and the static map image.  <br>Remote Storage: Used for live event data and Google Maps tiles when online.                                                                                                                                                                                                                                                              |
 | Stored Data Type         | - Connection status (in-memory, via isConnected)  <br>- Cached events (local storage)  <br>- Static map image (local storage)  <br>- Placeholder text (localized, in-app)                                                                                                                                                                                                                                    |
 | Justification            | A clear, adaptive UI prevents user frustration and sets correct expectations about available features. Switching between online and offline modes in real time ensures the MapView remains useful and informative, even with intermittent connectivity. Visual indicators and friendly messages help users understand the current state and available actions.                                                        |
+
+
+
+
+
 
 # **3. Local Storage Strategies**
 
