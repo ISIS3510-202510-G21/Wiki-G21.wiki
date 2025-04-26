@@ -6,7 +6,42 @@
 # **1. Business Questions**
 
 ## **Type 1**
+
+### BQ: What is the average loading time of each screen?
+**Type 1 Justification:** Measuring the average loading time of each screen is critical for understanding the technical performance and perceived responsiveness of the app.
+
+This metric is essential for:
+- Identifying performance bottlenecks that directly affect user satisfaction
+- Prioritizing optimization efforts based on real loading time data rather than assumptions
+- Establishing performance baselines and setting measurable improvement goals
+- Diagnosing potential network, rendering, or backend issues affecting specific flows
+
+Consistent tracking enables:
+- Early detection of regressions after new releases
+- Benchmarking against industry standards for app responsiveness
+- Data-driven justification for technical debt payoff or architectural improvements
+
+Ultimately, knowing the average loading times ensures that the app meets users' expectations for speed and fluidity, enhancing retention and overall experience.
+
 ## **Type 3**
+
+### BQ: How many times does a user interact with the map screen?
+
+**Type 3 Justification:** Tracking how often users interact with the Map Screen gives valuable insights into the real-world importance of geospatial discovery and event browsing within the app.
+
+This metric is essential for:
+- Understanding if the map-based interface is an intuitive and preferred exploration method
+- Evaluating the return on investment of map-related features and updates
+- Identifying patterns of usage tied to geographical preferences or event density
+- Assessing whether additional map-centric functionalities (e.g., filtering by radius, clustering events) would improve engagement
+
+Consistent interaction signals:
+- A strong indication that visual/event-based exploration is a core user behavior
+- Opportunities to refine UI/UX for smoother navigation, faster loading, and better information density
+- Justification for investing in offline maps, smarter location services, or heatmaps for event concentration
+
+Ultimately, knowing how often the map screen is used helps ensure development focus aligns with user preferences, enhancing both usability and strategic feature planning.
+
 
 ### BQ: How many times does a user interact with the search events feature?
 
