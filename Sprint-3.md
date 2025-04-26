@@ -235,7 +235,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | CS – Persistent Login with SharedPreferences |
+| **Title/ID** | ECS11 – Persistent Login with SharedPreferences |
 | **Event Description** | The user opens the app. If previously logged in, their session should persist without requiring login again, even after app restarts or temporary disconnections. |
 | **System Response** | The app checks SharedPreferences for a stored user ID. If found, it navigates directly to the home screen or splash loads the user’s data. |
 | **Possible Antipatterns** | - **Security Risk**: No token expiration or encryption may expose session data. <br> - **Data Inconsistency**: If the backend user is deleted, session persists locally. |
@@ -248,10 +248,10 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | CS – Persistent Login with SharedPreferences |
+| **Title/ID** | ECS12 – Viewing Event Details with Offline Caching and Fallback |
 | **Event Description** | When the user opens an event detail page, the app fetches all relevant event data: name, cost, description, start/end time, location, category, and creator info (name, headline, thumbnail). |
 | **System Response** | The app first checks network status. <br> - If online, it loads event, location, category, and creator data from Firestore and updates UI accordingly. <br> - If offline, it loads all cached values from local storage (Hive). |
-| **Possible Antipatterns** | - **UI Mismatch**: If not all event data was cached previously, the screen might show incomplete data (e.g. “Unknown”). <br> - **Redundant Requests**: Duplicate reads if network is unstable. <br> - ** Tight Coupling**: Logic split between controller and UI. |
+| **Possible Antipatterns** | - **UI Mismatch**: If not all event data was cached previously, the screen might show incomplete data (e.g. “Unknown”). <br> - **Redundant Requests**: Duplicate reads if network is unstable. <br> - **Tight Coupling**: Logic split between controller and UI. |
 | **Caching and Retrieving Strategy** | **Caching**: During event listing or navigation, the app saves full Event, Profile, Location, and Category objects locally. <br><br> **Retrieving**: On screen load, it selects source based on connectivity: Firestore if online, Hive otherwise. |
 | **Storage Type** | Local: Hive (custom boxes per model: events, profiles, locations, categories). |
 | **Stored Data Type** | - Event: name, description, cost, image, category ID, location ID, creator ID. <br> - Location: ID, address. <br> - Category: ID, name. <br> - Profile: headline, thumbnail, user_ref.<br> - Creator name: SharedPreferences["{user_id}_username"] |
@@ -261,7 +261,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | CS – Offline Event Draft Saving and Post-Sync Submission |
+| **Title/ID** | ECS13 – Create Event with Offline Draft Saving and Synchronization |
 | **Event Description** | When a user fills the event creation form but loses connectivity before submitting, the app prevents data loss by saving the filled fields as a draft. Once internet is restored, the app allows users to re-submit the event. |
 | **System Response** | On losing connectivity, the form is disabled and a banner is shown (“You are offline”). <br> - The filled data is automatically saved locally in Hive as a JSON string. <br> - When the screen is reopened, the draft is automatically restored into the form fields. <br> - Once internet is restored, the user can submit the event and the draft is deleted. |
 | **Possible Antipatterns** | - **Draft Overwrite**: User edits may override old drafts if syncing isn't confirmed. <br> - **Sync Delay**: If the app closes before reconnection, the draft might not be submitted. <br> - **UI Confusion**: Form may show outdated values if not refreshed after sync. |
