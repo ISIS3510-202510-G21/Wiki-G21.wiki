@@ -167,7 +167,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | ECS5 - SearchEvents Offline Access and Placeholder Feedback |
+| **Title/ID** | ECS6 - SearchEvents Offline Access and Placeholder Feedback |
 | **Event Description** | The app caches a small subset (5) of events locally to allow basic browsing even when offline. If the app detects no internet connection, a visual placeholder notifies the user of the offline state. |
 | **System Response** | **Data Capture**: When online, the first 5 events are fetched and stored locally. <br><br> **Offline Storage**: Events are stored using Room (in Kotlin app) and using Hive (in Flutter app) in JSON format. <br><br> **Placeholder Display**: A "no connection" message with an icon appears when the user is offline. |
 | **Possible Antipatterns** | - **Limited Context**: Only 5 events may not be enough for real discovery.<br> - **Sync Delay**: Events may not update quickly when network returns.<br> - **Storage Duplication**: Possible data overlap without deduplication strategy. |
@@ -180,7 +180,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | ECS6 - MyEvents Offline Synchronization and Placeholder Feedback |
+| **Title/ID** | ECS7 - MyEvents Offline Synchronization and Placeholder Feedback |
 | **Event Description** | The app stores all user-associated events (created by me, upcoming, previous) in local storage to support offline access. A placeholder is shown when no internet connection is detected. |
 | **System Response** | **Data Capture**: All event data associated with the user is captured when online. <br><br> **Offline Storage**: Events are stored using Room. <br><br> **Placeholder Display**: A UI placeholder appears when offline, informing the user about the connection issue. |
 | **Possible Antipatterns** | - **Sync Lag**: Risk of inconsistency if local data isn’t updated on time.<br> - **Storage Overhead**: Too many events stored without pruning.<br> - **Data Conflicts**: User edits while offline may conflict with updates on Firestore. |
@@ -193,7 +193,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute | Details |
 |----------|---------|
-| **Title/ID** | ECS7 - Chatbot Offline Indicator and Input Blocking |
+| **Title/ID** | ECS8 - Chatbot Offline Indicator and Input Blocking |
 | **Event Description** | The chatbot includes a status light indicating online (green) or offline (red) status. When offline, the input field is disabled, and a placeholder is shown, preventing users from sending messages. |
 | **System Response** | **Indicator Light**: A colored dot or icon shows current connection state. <br><br> **Text Input Blocking**: If offline, the message input field is disabled. <br><br> **Placeholder Display**: A friendly message and icon appear, informing the user that chatbot services are temporarily unavailable. |
 | **Possible Antipatterns** | - **Overblocking**: Users may expect cached answers or retry mechanisms.<br> - **UX Confusion**: Lack of explanation about offline mode may frustrate users.<br> - **Status Lag**: Delayed or incorrect status if connection checks are infrequent. |
@@ -206,7 +206,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 ## ECS9 - Home Offline/Online Adaptive UI and Data Handling
 | Attribute                  | Details                                                                                                                                                                                                                                                                                                                                                 |
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Title/ID**               | ECS8 - Home Offline/Online Adaptive UI and Data Handling                                                                                                                                                                                                                                                        |
+| **Title/ID**               | ECS9 - Home Offline/Online Adaptive UI and Data Handling                                                                                                                                                                                                                                                        |
 | **Description**            | The Home view adapts its content and features in real time based on connectivity. When online, it fetches and displays live events, categories, and recommendations. When offline, it loads cached/local data and disables or modifies features that require internet. A colored banner at the bottom of the screen, along with friendly messages, informs the user of the current connection status and mode. |
 | **System Response**        | **Connection Banner:** A colored banner appears at the bottom of the Home screen—green for online, red for offline—clearly indicating the current connection status.<br>**Data Source Switching:** Event lists, categories, and recommendations use online streams when connected, and local streams when offline.<br>**Feature Blocking:** Search and other online-only features are disabled or show a placeholder when offline.<br>**Placeholder Display:** Friendly messages or icons inform the user when a feature is unavailable offline. |
 | **Possible Antipatterns**  | - **Overblocking:** Disabling too many features may frustrate users.<br>- **UX Confusion:** Lack of clear explanation about offline mode may confuse users.<br>- **Status Lag:** Delayed or incorrect status if connectivity checks are not frequent.<br>- **Silent Failures:** Features may appear to work but fail silently if not properly disabled. |
@@ -222,7 +222,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 | Attribute                | Details                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 |--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Title/ID                 | ECS9 - MapView Offline/Online Adaptive UI and Data Handling                                                                                                                                                                                                                                                                                                                                                                                           |
+| Title/ID                 | ECS10 - MapView Offline/Online Adaptive UI and Data Handling                                                                                                                                                                                                                                                                                                                                                                                           |
 | Description              | The MapView adapts its content and features in real time based on connectivity. When online, it displays a live interactive Google Map with all event markers and allows full interaction. When offline, it switches to a static map image of Bogotá and overlays up to 5 cached event markers, disabling map interaction. A colored banner at the bottom of the screen, along with friendly messages, informs the user of the current connection status and mode. |
 | System Response          | Connection Banner: A colored banner appears at the bottom of the MapView—green for online, red for offline—clearly indicating the current connection status.  <br>Data Source Switching: Event markers and map display use live data and Google Maps when connected, and cached/local data with a static image when offline.  <br>Feature Blocking: Map interaction (zoom, pan, tap) and live event updates are disabled in offline mode.  <br>Placeholder Display: Friendly messages or icons inform the user when features are unavailable offline (e.g., "Map interaction is disabled while offline."). |
 | Possible Antipatterns    | - Overblocking: Disabling too many features may frustrate users.  <br>- UX Confusion: Lack of clear explanation about offline mode may confuse users.  <br>- Status Lag: Delayed or incorrect status if connectivity checks are not frequent.  <br>- Silent Failures: Features may appear to work but fail silently if not properly disabled.                                                                                                                    |
@@ -231,11 +231,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 | Stored Data Type         | - Connection status (in-memory, via isConnected)  <br>- Cached events (local storage)  <br>- Static map image (local storage)  <br>- Placeholder text (localized, in-app)                                                                                                                                                                                                                                    |
 | Justification            | A clear, adaptive UI prevents user frustration and sets correct expectations about available features. Switching between online and offline modes in real time ensures the MapView remains useful and informative, even with intermittent connectivity. Visual indicators and friendly messages help users understand the current state and available actions.                                                        |
 
-
-
-
-
-
+ 
 # **3. Local Storage Strategies**
 
 ## **Android** (Kotlin)
