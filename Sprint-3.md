@@ -152,7 +152,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 ## ECS5 - Offline User Profile Caching and Placeholder Handling (Flutter)
 | Attribute | Details |
 |-----------|-----------------|
-| **Id connectivity scenario** | ECS4 – Offline Access to User Profile with Hive and Image Caching |
+| **Id connectivity scenario** | ECS5 – Offline Access to User Profile with Hive and Image Caching |
 | **Event description** | The user opens the "Profile" screen while being offline. The app must display the user's stored profile information (name, headline, description, followers/following) and the profile picture if it was cached previously. If the profile picture was never cached, a default placeholder should be shown. |
 | **System response** | - The app retrieves the profile text data from Hive (Flutter Local Storage) to display name, headline, followers/following count, and description.<br> - For the profile picture, the app uses `cached_network_image` to load it from cache if available.<br> - If the image was not previously downloaded and cached, the app shows a default profile picture placeholder.<br> - When online connectivity is recovered, if the user manually refreshes, the latest profile information and image are fetched from the server. |
 | **Possible Antipatterns** | - **Stale Profile Information** (related to **4. Lost Content**) <br> - **Missing Profile Picture** (related to **4.4. Blank Image**) <br> - **No Notification about Data Outdated** (related to **5.2. Non-Existent Notification of Download Failure**) |
