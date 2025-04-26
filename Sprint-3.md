@@ -41,6 +41,23 @@ Consistent interaction signals:
 - The ability to spot trends over time, such as emerging user needs or shifts in engagement, which can inform future product strategy.
 - A foundation for introducing advanced capabilities, like personalized Home layouts or targeted onboarding, based on actual usage.
 
+* How many times was the chatbot accessed?
+
+**Type 3 Justification:** Tracking how many times users access the chatbot via the dedicated button on the Home screen provides direct insight into how visible and useful this feature is within the main user flow. Since the Home screen serves as a central hub for navigation, analyzing chatbot access from this entry point helps evaluate its relevance and discoverability.
+
+This information is essential for:
+
+- Assessing whether the chatbot button is well-placed and intuitive, or if it needs visual enhancement or repositioning.
+- Determining how effectively users identify the chatbot as a support or event discovery tool.
+- Informing decisions on feature promotion, such as highlighting the chatbot during onboarding or in empty states.
+- Prioritizing design or logic updates to make the chatbot more engaging and accessible if interaction is low.
+
+Consistent interaction signals:
+
+- Provides evidence of user demand for quick help or recommendations from the main screen.
+- Supports UX decisions such as adding contextual prompts, improving button prominence, or integrating the chatbot into more flows.
+- Establishes a baseline for usage trends, which can inform future personalization, like suggesting chatbot help when users appear stuck or inactive.
+
 ## **Type 4**
 
 * What are the most in-demand skills among users in the app when creating an account at GrowHub?
@@ -454,7 +471,61 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 6. **Andrés Felipe Pérez**
   
-  - Final Deliverable
+   - **Final Deliverable**
+     - **Strategies**
+      - Local Storage with Hive
+      - Image Caching
+      - Multithreading
+      - Connectivity Utilities
+
+     - **Connectivity Utilities**
+      - Integrated the `connectivity_plus` package for consistent, real-time online/offline detection.
+      - Implemented a connectivity utility to manage network state and allow all views to adapt their data sources and UI instantly as connectivity 
+       changes.
+      
+     - **Local Storage with Hive Boxes**
+      - Implemented local data persistence using Hive boxes for events, categories, profiles,  and essential data.
+      - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
+
+
+     - **Search Events View**
+       - Designed and implemented the event discovery screen, incorporating filters for search, type, category, location, date, and skill.
+       - Implemented ECS local storage strategy that stores the first 5 events in Hive boxes for offline access.
+       - Added resilient UI states including loading placeholders and a connectivity-aware fallback when the user is offline.
+       - Ensured user feedback when no data is available due to connectivity issues or empty filters.
+
+     - **My Events View**
+       - Developed the “My Events” screen to organize events into three categories: upcoming, previous, and created-by-me.
+       - Implemented Firebase and Hive integration to support online and offline viewing of all user-related events.
+       - Implemented UI placeholders and messaging to inform the user when there is no connection or no events to display.
+       - Ensured ECS compliance by storing and retrieving all relevant events based on network state.
+
+     - **Profile View**
+       - Enhanced the user profile screen to support offline accessibility through Hive (local storage) and cacheNetworkImage for user image.
+       - Implemented a system that retrieves and saves user data locally, allowing for fast access and availability without internet.
+       - Integrated visual feedback with placeholders when the user is offline and profile data cannot be updated.
+
+     - **ChatBot View**
+       - Implemented visual indicators (green for online, red for offline) to inform users of AI availability in real-time.
+       - Disabled input when offline and displayed a message placeholder to prevent message sending errors and set clear expectations.
+       - Fully aligned with ECS strategy by handling user interaction in both online and offline contexts, enhancing trust in app reliability.
+
+    - **Eventual Connectivity Strategy (ECS)**
+       - **ECS4**: Offline User Profile Caching and Placeholder Handling.
+       - **ECS5**: SearchEvents Offline Access and Placeholder Feedback
+       - **ECS6**: MyEvents Offline Synchronization and Placeholder Feedback
+       - **ECS7**: Chatbot Offline Indicator and Input Blocking
+
+
+     - **Documentation & ECS Reporting**
+       - Described system behavior, storage types, caching, and justifications in structured ECS reports.
+       - Described the cacheNetworkImage strategy
+       - Contributed to describe Hive local storage strategy.
+
+     - **Ethics Video**
+       - Prepared slides
+       - Recorded the environmental impact slides
+
 
     
 
