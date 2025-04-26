@@ -41,7 +41,8 @@ Consistent interaction signals:
 - The ability to spot trends over time, such as emerging user needs or shifts in engagement, which can inform future product strategy.
 - A foundation for introducing advanced capabilities, like personalized Home layouts or targeted onboarding, based on actual usage.
 
-* How many times was the chatbot accessed?
+
+* - How many times was the chatbot accessed?
 
 **Type 3 Justification:** Tracking how many times users access the chatbot via the dedicated button on the Home screen provides direct insight into how visible and useful this feature is within the main user flow. Since the Home screen serves as a central hub for navigation, analyzing chatbot access from this entry point helps evaluate its relevance and discoverability.
 
