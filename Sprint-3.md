@@ -281,7 +281,7 @@ In more complex views like the EventDetailScreen, we strategically launched mult
 
 We organized these operations using multiple FutureBuilder widgets within the layout, each independently resolving its corresponding data. This approach simulated concurrent behavior, providing a faster and more dynamic user experience without blocking the UI.
 
-These logical multithreading strategies, although they do not involve real multithreading through Isolates, proved highly effective in maintaining a smooth, responsive, and non-blocking interface. In applications that interact with multiple data sources and require immediate responsiveness, using Futures properly is crucial to prevent user frustration and to enhance the perception of performance. Through this approach, we leveraged Dart’s asynchronous capabilities to achieve concurrency without introducing unnecessary complexity.
+Although we did not use true multithreading like Isolates, applying logical multithreading strategies with Futures worked really well for our app. It helped keep everything smooth and responsive, without blocking the interface. Since our app interacts with different data sources and needs to react fast for a better user experience, using Futures correctly made a big difference. Thanks to this approach, we were able to manage concurrency in a simple and effective way, without making the code more complicated than necessary.
 
 ---
 # **6. Implemented Features**
