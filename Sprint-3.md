@@ -660,10 +660,10 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
   
    - **Final Deliverable**
      - **Strategies**
-      - Local Storage with Hive
-      - Image Caching
-      - Multithreading
-      - Connectivity Utilities
+        - Local Storage with Hive
+        - Image Caching
+        - Multithreading
+        - Connectivity Utilities
 
      - **Connectivity Utilities**
       - Integrated the `connectivity_plus` package for consistent, real-time online/offline detection.
@@ -671,8 +671,8 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        changes.
       
      - **Local Storage with Hive Boxes**
-      - Implemented local data persistence using Hive boxes for events, categories, profiles,  and essential data.
-      - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
+        - Implemented local data persistence using Hive boxes for events, categories, profiles,  and essential data.
+        - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
 
 
      - **Search Events View**
