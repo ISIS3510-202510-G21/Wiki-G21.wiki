@@ -1,6 +1,11 @@
 # Overview
 1. [**GrowHub Value Proposition**](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#1-growhub-value-proposition)
 2. [**Micro-optimization Strategies**](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#2-micro-optimization-strategies)
+    - [MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos1---micro-optimization-strategies-myevents-view)
+    - [MOS2 - Micro-optimization Strategies: Profile View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos2---micro-optimization-strategies-profile-view)
+    - [MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos3---micro-optimization-strategies-searchevents-view)
+    - [MOS4 - Micro-optimization Strategies: ChatBot View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos4---micro-optimization-strategies-chatbot-view)
+
 3. [**Business Questions**](#3-business-questions)
     - [Type 1](#type-1)
     - [Type 3](#type-3)
@@ -31,7 +36,7 @@
 # **1. GrowHub Value Proposition**
 
 # **2. Micro-optimization Strategies**
-## MOS1 - Micro-optimization Strategies: MyEvents View
+## MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)
 ### 1. Context Overview
 The MyEventsPage view in GrowHub is designed to provide users with categorized access to their events, specifically separating them into Upcoming Events, Previous Events, and Created by Me (only for users who are not of type Attendee). The screen integrates both online and offline functionalities: in online mode, it retrieves data using a StreamBuilder to listen for real-time updates from Firestore; in offline mode, it uses the Hive local storage engine to load cached data associated with the user's ID. The view handles connection status dynamically via connectivity_plus, switching between data sources depending on network availability. Visually, the screen is structured using a scrollable ListView that renders event cards for each category. These cards rely on CachedNetworkImage for efficient image rendering with a custom CacheManager. Given the volume of nested widgets and asynchronous data operations, this view is a prime candidate for evaluating memory consumption and UI rendering performance in the context of mobile micro-optimizations.
 
@@ -98,9 +103,96 @@ Análisis comparativo: mejoras en frame time, reducción de jank, etc.
 **4.2 Memory Usage**
 Nueva captura del Memory Chart.  
 Análisis comparativo: reducción de uso o estabilidad en situaciones similares.
-## MOS2 - Micro-optimization Strategies: Profile View
-## MOS3 - Micro-optimization Strategies: SearchEvent View
-## MOS4 - Micro-optimization Strategies: ChatBot View
+
+## MOS2 - Micro-optimization Strategies: Profile View (Flutter)
+### 1. Context Overview
+The ProfileView is a central component of the GrowHub application, designed to allow users to access, view, and manage their personal profile information. It plays a key role in user identity, engagement, and trust within the platform. Through this view, users can see their profile picture, full name, professional headline, description, number of followers and following, and their selected interests. These details are essential for networking and professional visibility, particularly in a skill-development ecosystem.
+
+The screen is designed to support both online and offline modes, ensuring that users can access their most relevant profile information even in conditions of poor or no connectivity. This is achieved through persistent local storage using Hive for textual data and CachedNetworkImage for profile images, with placeholder support when connectivity is lost.
+
+Given the rich content and the dynamic data loading from both Firestore and local storage, the ProfileView introduces performance challenges, particularly related to the handling of asynchronous calls, conditional UI building, and image rendering. These performance concerns can directly affect app fluidity and memory usage if not optimized properly, especially when navigating frequently to this view. Therefore, careful micro-optimizations are required to improve responsiveness and ensure smooth user experience under all connectivity scenarios.
+
+### 2. Profiling Before Optimization
+
+**2.1 Performance – Flutter Frames**
+![image](https://github.com/user-attachments/assets/bc546ea2-46a6-421f-bfe9-85c0654a6bef)
+During the first evaluation of the ProfileView screen, the Flutter DevTools were used to measure the UI performance using the Flutter Frames monitor. In the observed flow, which simulates the user moving from the home screen to the profile screen, multiple jank frames (marked in red) were recorded, especially between frames 513 and 525. These frames took longer than 16 milliseconds to render, with peaks close to 27 milliseconds. This shows that building and displaying the UI in this screen causes delays during certain moments.
+
+The time spent on UI and raster (drawing) shows that some heavy operations are happening during rendering. This may be caused by loading the profile image and building the interests section with many FutureBuilder calls. These asynchronous tasks are necessary for online data, but they are not separated from the UI rendering, which causes short freezes (jank), especially on devices with fewer resources or slow networks. Also, the use of many repeated FutureBuilder widgets for loading each interest causes extra rebuilding, making scrolling and navigation less smooth.
+
+**2.2 Memory Usage**
+![image](https://github.com/user-attachments/assets/aa675865-356f-48d8-873e-bf657847ba88)
+The memory chart shows a stable general memory usage, with Dart/Flutter memory around 100 MB. However, several GC VM (garbage collection) events (blue dots) happened while using the screen. This means that the app is not leaking memory, but the way data is managed can still be improved to lower the pressure on memory.
+
+A possible reason for the memory use is loading the profile picture using CachedNetworkImage. If caching is not controlled well, the image stays in memory for a long time. Also, combining CircleAvatar, ClipOval, and CachedNetworkImage adds extra rendering steps, which cost more in performance. Another point is the list of interests. Each interest is shown using a separate FutureBuilder, which creates many short-lived objects and can cause memory fragmentation. This increases how often the app has to clean memory (garbage collection).
+
+### 3. Micro-Optimization Strategy
+To improve the performance and responsiveness of the ProfileView, several micro-optimizations were implemented. These optimizations were guided by the profiling data collected using Flutter DevTools and focused on improving both rendering performance and memory efficiency. The changes were validated through before-and-after snapshots and careful analysis of performance metrics.
+
+The first optimization focused on removing unnecessary setState() calls inside the listen method of the stream returned by getProfileByUserId(). Originally, the state was being updated immediately upon every profile stream emission, regardless of whether there were actual differences in the values. This resulted in unnecessary widget rebuilds. The updated code includes a condition that checks if the new profile differs from the current state before calling setState(), reducing redundant rebuilds and conserving rendering resources.
+
+**Before Optimization:**
+**After Optimization:**
+This change significantly reduced frame rendering load, as confirmed by the post-optimization Flutter Frames chart.
+
+The second optimization addressed redundant stream subscriptions. The profileStream.listen(...) logic was causing multiple subscriptions to be created on every _loadOnlineData() call, which could cause memory leaks and inconsistencies. A StreamSubscription<Profile?>? _profileSubscription; variable was introduced to keep track of the subscription, and any active subscription is canceled before creating a new one. This avoids duplicate listeners and ensures cleaner memory usage.
+
+**Before Optimization:**
+**After Optimization:**
+
+This change was validated using memory profiling charts. The post-optimization memory snapshot showed a more stable heap with reduced long-term growth, especially during connectivity changes or view reloads.
+
+A third optimization involved caching the list of categories used to build the user’s interest chips. Previously, the application fetched each category by ID using a FutureBuilder, which was inefficient and resulted in excessive asynchronous calls. A new cache structure (Map<String, String> categoryCache) was introduced to store already fetched category names. If a category is already in the cache, the chip is built immediately; otherwise, it fetches the name and stores it.
+
+**Before Optimization:**
+
+**After Optimization:**
+
+After this optimization, frame analysis showed smoother rendering during the display of interests, particularly when the number of interests was high. It also improved the time to first render.
+
+Additionally, minor improvements were made in image loading for the profile picture. The cache manager settings for CachedNetworkImage were preserved but refined to reduce fetch frequency, maintaining performance while limiting unnecessary image re-downloads.
+
+The fourth optimization focused on the unnecessary widget rebuilds caused by full re-rendering of the entire Column widget every time the profile data changed. To address this, the code was refactored to introduce smaller, stateless widgets such as ProfileHeader, FollowerStats, and AboutSection. These widgets were separated from the stateful logic of the parent widget and rebuilt only when their specific data changed, minimizing unnecessary tree rebuilds and improving frame stability.
+
+Each of these micro-optimizations was implemented with a clear performance goal and verified using comparative profiling data from Flutter DevTools. The resulting improvements confirm that rendering efficiency, memory usage, and user experience were enhanced through targeted and practical code refinements.
+
+### 4. Profiling After Optimization
+
+**4.1 Performance – Flutter Frames**
+
+**4.2 Memory Usage**
+
+## MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)
+### 1. Context Overview
+### 2. Profiling Before Optimization
+
+**2.1 Performance – Flutter Frames**
+
+**2.2 Memory Usage**
+
+### 3. Micro-Optimization Strategy
+
+### 4. Profiling After Optimization
+
+**4.1 Performance – Flutter Frames**
+
+**4.2 Memory Usage**
+
+## MOS4 - Micro-optimization Strategies: ChatBot View (Flutter)
+### 1. Context Overview
+### 2. Profiling Before Optimization
+
+**2.1 Performance – Flutter Frames**
+
+**2.2 Memory Usage**
+
+### 3. Micro-Optimization Strategy
+
+### 4. Profiling After Optimization
+
+**4.1 Performance – Flutter Frames**
+
+**4.2 Memory Usage**
 
 
 # **3. Business Questions**
