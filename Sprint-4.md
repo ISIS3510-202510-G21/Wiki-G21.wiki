@@ -45,25 +45,16 @@ Before implementing any micro-optimization strategy, Flutter DevTools was used t
 ![image](https://github.com/user-attachments/assets/7d915763-3fef-45c1-b4b8-196d46de37c0)
 In the memory analysis, also performed with Flutter DevTools, frequent Garbage Collection (GC) events were detected, marked with blue dots on the chart. Although overall memory usage remained relatively stable, the presence of multiple GC events suggests that there were spikes in memory allocation, possibly caused by constant loading and disposal of large widgets, images, and data structures associated with the dynamic event list. The absence of a sustained memory growth pattern suggests that there are no obvious memory leaks. However, the analysis shows a pattern of intense memory use that could be optimized by reusing widgets, implementing lazy loading for items, and managing cache more efficiently to avoid repeated loading.
 
-### 3. Issues Identified
-Lista clara de problemas detectados antes de la optimización, como:  
-Widgets reconstruidos innecesariamente.  
-Falta de uso de `const`.  
-Uso ineficiente de `ListView`.  
-Carga sin paginación o sin cache.
+### 3. Micro-Optimization Strategy
 
-### 4. Micro-Optimization Strategy
-Breve descripción de qué cambios se hicieron y por qué.  
-Fragmentos de código **antes y después**.  
-Justificación técnica de cada cambio aplicado.
 
-### 5. Profiling After Optimization
+### 4. Profiling After Optimization
 
-**5.1 Performance – Flutter Frames**
+**4.1 Performance – Flutter Frames**
 Nueva captura del Flutter Frames.  
 Análisis comparativo: mejoras en frame time, reducción de jank, etc.
 
-**5.2 Memory Usage**
+**4.2 Memory Usage**
 Nueva captura del Memory Chart.  
 Análisis comparativo: reducción de uso o estabilidad en situaciones similares.
 ## MOS2 - Micro-optimization Strategies: Profile View
