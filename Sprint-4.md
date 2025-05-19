@@ -1,9 +1,9 @@
 # Overview
 1. [**GrowHub Value Proposition**](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#1-growhub-value-proposition)
 2. [**Micro-optimization Strategies**](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#2-micro-optimization-strategies)
-    - [MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos1---micro-optimization-strategies-myevents-view)
-    - [MOS2 - Micro-optimization Strategies: Profile View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos2---micro-optimization-strategies-profile-view)
-    - [MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos3---micro-optimization-strategies-searchevents-view)
+    - [MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos1---micro-optimization-strategies-myevents-view-flutter)
+    - [MOS2 - Micro-optimization Strategies: Profile View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos2---micro-optimization-strategies-profile-view-flutter)
+    - [MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos3---micro-optimization-strategies-searchevents-view-flutter)
 
 3. [**Business Questions**](#3-business-questions)
     - [Type 1](#type-1)
@@ -131,13 +131,25 @@ To improve the performance and responsiveness of the ProfileView, several micro-
 The first optimization focused on removing unnecessary setState() calls inside the listen method of the stream returned by getProfileByUserId(). Originally, the state was being updated immediately upon every profile stream emission, regardless of whether there were actual differences in the values. This resulted in unnecessary widget rebuilds. The updated code includes a condition that checks if the new profile differs from the current state before calling setState(), reducing redundant rebuilds and conserving rendering resources.
 
 **Before Optimization:**
+
+![image](https://github.com/user-attachments/assets/0589de4d-73f7-4c41-aee2-48a36cfe8d86)
+
 **After Optimization:**
+
+![image](https://github.com/user-attachments/assets/f0f04cdc-0108-495a-b995-85b4c818c2c4)
+
 This change significantly reduced frame rendering load, as confirmed by the post-optimization Flutter Frames chart.
 
 The second optimization addressed redundant stream subscriptions. The profileStream.listen(...) logic was causing multiple subscriptions to be created on every _loadOnlineData() call, which could cause memory leaks and inconsistencies. A StreamSubscription<Profile?>? _profileSubscription; variable was introduced to keep track of the subscription, and any active subscription is canceled before creating a new one. This avoids duplicate listeners and ensures cleaner memory usage.
 
 **Before Optimization:**
+
+![image](https://github.com/user-attachments/assets/2324acb0-3a52-4921-8cab-f076735c5d0f)
+
 **After Optimization:**
+
+![image](https://github.com/user-attachments/assets/9d89cb12-32f8-4da3-8b91-72162b6ac886)
+![image](https://github.com/user-attachments/assets/28070d70-28cd-478c-8238-97cd04ec260a)
 
 This change was validated using memory profiling charts. The post-optimization memory snapshot showed a more stable heap with reduced long-term growth, especially during connectivity changes or view reloads.
 
@@ -145,7 +157,11 @@ A third optimization involved caching the list of categories used to build the u
 
 **Before Optimization:**
 
+![image](https://github.com/user-attachments/assets/39bcbc5a-f149-4157-9718-06f07d8383b2)
+
 **After Optimization:**
+
+![image](https://github.com/user-attachments/assets/593e34c7-2081-4d15-9a07-e6b660dc7c7d)
 
 After this optimization, frame analysis showed smoother rendering during the display of interests, particularly when the number of interests was high. It also improved the time to first render.
 
@@ -153,7 +169,50 @@ Additionally, minor improvements were made in image loading for the profile pict
 
 The fourth optimization focused on the unnecessary widget rebuilds caused by full re-rendering of the entire Column widget every time the profile data changed. To address this, the code was refactored to introduce smaller, stateless widgets such as ProfileHeader, FollowerStats, and AboutSection. These widgets were separated from the stateful logic of the parent widget and rebuilt only when their specific data changed, minimizing unnecessary tree rebuilds and improving frame stability.
 
-Each of these micro-optimizations was implemented with a clear performance goal and verified using comparative profiling data from Flutter DevTools. The resulting improvements confirm that rendering efficiency, memory usage, and user experience were enhanced through targeted and practical code refinements.
+**Before Optimization:**
+
+   - **ProfileHeader**
+
+       **Online Mode**
+
+       ![image](https://github.com/user-attachments/assets/7ef09cce-948f-49ca-a3d1-531ad8137ccb)
+
+       **Offline Mode**
+
+       ![image](https://github.com/user-attachments/assets/582effe8-6bb1-4396-888d-524675cf557d)
+
+
+   - **FollowerStats**
+
+       **Online Mode**
+
+       ![image](https://github.com/user-attachments/assets/05b690d7-0e8d-432a-86fe-053a183f0bfc)
+
+       **Offline Mode**
+
+       ![image](https://github.com/user-attachments/assets/0925020d-db07-4d0f-a000-de8c9792398c)
+
+   
+   - **AboutSection**
+
+       ![image](https://github.com/user-attachments/assets/e95a6cb6-ba0f-4ffa-b7c4-ad2cf505423c)
+
+
+**After Optimization:**
+
+   - **ProfileHeader**
+
+       ![image](https://github.com/user-attachments/assets/e5a64baf-b156-4915-88eb-60e18e7c0514)
+
+   - **FollowerStats**
+
+       ![image](https://github.com/user-attachments/assets/021952dd-3a95-4437-bac1-3124ebd19738)
+   
+   - **AboutSection**
+
+       ![image](https://github.com/user-attachments/assets/6b2b1205-bb72-4ce3-9245-a1c2ba4a2ca3)
+
+Each of these micro-optimizations was implemented with a clear performance goal and verified using comparative profiling data from Flutter DevTools. 
 
 ### 4. Profiling After Optimization
 
