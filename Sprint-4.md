@@ -1,9 +1,9 @@
 # Overview
 1. [**GrowHub Value Proposition**](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#1-growhub-value-proposition)
 2. [**Micro-optimization Strategies**](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#2-micro-optimization-strategies)
-    - [MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos1---micro-optimization-strategies-myevents-view-flutter)
-    - [MOS2 - Micro-optimization Strategies: Profile View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos2---micro-optimization-strategies-profile-view-flutter)
-    - [MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos3---micro-optimization-strategies-searchevents-view-flutter)
+    - [MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos1---micro-optimization-strategies-myevents-view-flutter)
+    - [MOS2 - Micro-optimization Strategies: Profile View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos2---micro-optimization-strategies-profile-view-flutter)
+    - [MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos3---micro-optimization-strategies-searchevents-view-flutter)
 
 3. [**Business Questions**](#3-business-questions)
     - [Type 1](#type-1)
