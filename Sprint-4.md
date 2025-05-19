@@ -1,6 +1,6 @@
 # Overview
-1. [**GrowHub Value Proposition**](#1-GrowHub Value Proposition)
-2. [** Micro-optimization Strategies**](#2-Micro-optimization Strategies)
+1. [**GrowHub Value Proposition**](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#1-growhub-value-proposition)
+2. [**Micro-optimization Strategies**](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#2-micro-optimization-strategies)
 3. [**Business Questions**](#3-business-questions)
     - [Type 1](#type-1)
     - [Type 3](#type-3)
