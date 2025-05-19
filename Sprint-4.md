@@ -31,6 +31,45 @@
 # **1. GrowHub Value Proposition**
 
 # **2. Micro-optimization Strategies**
+## MOS1 - Micro-optimization Strategies: MyEvents View
+### 1. Context Overview
+The MyEventsPage view in GrowHub is designed to provide users with categorized access to their events, specifically separating them into Upcoming Events, Previous Events, and Created by Me (only for users who are not of type Attendee). The screen integrates both online and offline functionalities: in online mode, it retrieves data using a StreamBuilder to listen for real-time updates from Firestore; in offline mode, it uses the Hive local storage engine to load cached data associated with the user's ID. The view handles connection status dynamically via connectivity_plus, switching between data sources depending on network availability. Visually, the screen is structured using a scrollable ListView that renders event cards for each category. These cards rely on CachedNetworkImage for efficient image rendering with a custom CacheManager. Given the volume of nested widgets and asynchronous data operations, this view is a prime candidate for evaluating memory consumption and UI rendering performance in the context of mobile micro-optimizations.
+
+### 2. Profiling Before Optimization
+
+**2.1 Performance – Flutter Frames**
+![image](https://github.com/user-attachments/assets/6e4d0a26-bb34-4697-b0b7-d77706608624)
+Before implementing any micro-optimization strategy, Flutter DevTools was used to analyze the performance of the MyEvents view. When navigating from the Home view to this view, several rendering frames were detected that exceeded the 16-millisecond threshold required to maintain a smooth 60 FPS experience. These slow frames, shown in red as Jank frames, reveal performance bottlenecks in the rendering pipeline, likely caused by heavy widget rebuilds or synchronous loads such as image rendering and complex layout structures inside the ListView. In addition, considerable fluctuations were observed in both UI and raster processing times. This suggests that it is necessary to reduce UI complexity and avoid unnecessary rebuilding of heavy widgets like those built in the buildEventCard() method.
+
+**2.2 Memory Usage**
+![image](https://github.com/user-attachments/assets/7d915763-3fef-45c1-b4b8-196d46de37c0)
+In the memory analysis, also performed with Flutter DevTools, frequent Garbage Collection (GC) events were detected, marked with blue dots on the chart. Although overall memory usage remained relatively stable, the presence of multiple GC events suggests that there were spikes in memory allocation, possibly caused by constant loading and disposal of large widgets, images, and data structures associated with the dynamic event list. The absence of a sustained memory growth pattern suggests that there are no obvious memory leaks. However, the analysis shows a pattern of intense memory use that could be optimized by reusing widgets, implementing lazy loading for items, and managing cache more efficiently to avoid repeated loading.
+
+### 3. Issues Identified
+Lista clara de problemas detectados antes de la optimización, como:  
+Widgets reconstruidos innecesariamente.  
+Falta de uso de `const`.  
+Uso ineficiente de `ListView`.  
+Carga sin paginación o sin cache.
+
+### 4. Micro-Optimization Strategy
+Breve descripción de qué cambios se hicieron y por qué.  
+Fragmentos de código **antes y después**.  
+Justificación técnica de cada cambio aplicado.
+
+### 5. Profiling After Optimization
+
+**5.1 Performance – Flutter Frames**
+Nueva captura del Flutter Frames.  
+Análisis comparativo: mejoras en frame time, reducción de jank, etc.
+
+**5.2 Memory Usage**
+Nueva captura del Memory Chart.  
+Análisis comparativo: reducción de uso o estabilidad en situaciones similares.
+## MOS2 - Micro-optimization Strategies: Profile View
+## MOS3 - Micro-optimization Strategies: SearchEvent View
+## MOS4 - Micro-optimization Strategies: ChatBot View
+
 
 # **3. Business Questions**
 
