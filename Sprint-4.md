@@ -46,6 +46,47 @@ Before implementing any micro-optimization strategy, Flutter DevTools was used t
 In the memory analysis, also performed with Flutter DevTools, frequent Garbage Collection (GC) events were detected, marked with blue dots on the chart. Although overall memory usage remained relatively stable, the presence of multiple GC events suggests that there were spikes in memory allocation, possibly caused by constant loading and disposal of large widgets, images, and data structures associated with the dynamic event list. The absence of a sustained memory growth pattern suggests that there are no obvious memory leaks. However, the analysis shows a pattern of intense memory use that could be optimized by reusing widgets, implementing lazy loading for items, and managing cache more efficiently to avoid repeated loading.
 
 ### 3. Micro-Optimization Strategy
+After evaluating the performance of the MyEvents view using Flutter DevTools, several issues were identified that indicated the need for targeted micro-optimizations. Specifically, the initial profiling revealed sporadic spikes in memory usage and noticeable frame rate drops immediately upon navigation from the Home view to the MyEvents screen. These symptoms pointed to performance bottlenecks caused by excessive widget rebuilding, high UI complexity, and the tight coupling of data fetching, state management, and UI rendering within the same widget structure.
+
+The optimization strategy focused on improving rendering efficiency, decoupling widget logic, and reducing rebuild overheads to enhance responsiveness and user experience. The following key actions were implemented:
+
+- **Widget Extraction:** The original buildEventCard() method contained a dense, multi-purpose UI structure that handled data rendering, navigation, image loading, and interaction logic all within a single method. This was refactored into a dedicated EventCard widget. The extracted widget, implemented as a StatelessWidget, isolates static UI behavior, reducing unnecessary rebuilds during state changes higher in the widget tree.
+
+- **Const Keyword Usage:** Static components across the MyEvents view, including section titles and internal widget paddings, were converted to const widgets wherever possible. This allows Flutter’s engine to recognize and reuse widget instances efficiently, cutting down on layout computation and memory churn during rebuilds.
+
+- **Callback Separation:** Navigation to the EventDetailScreen and deletion logic (via removeEventFromProfile) were externalized from the card widget and passed into the EventCard as VoidCallback parameters. This aligns with clean architecture principles and ensures the UI layer remains focused solely on rendering, while logic is handled at a higher level.
+
+- **Image Handling Improvement:** While the app already used CachedNetworkImage, the configuration was moved into the EventCard and wrapped with clearer error and loading placeholders, ensuring predictable image behavior and better handling of image caching limits.
+
+**Code Before Optimization**
+
+Below is a snippet of the original unoptimized widget code. The method contained complex logic, from UI layout to backend interaction and routing:
+![image](https://github.com/user-attachments/assets/595bff9c-3943-455b-b5b9-4e50544e2dd4)
+![image](https://github.com/user-attachments/assets/2756aed9-0442-4f26-8e0c-866528e71b20)
+![image](https://github.com/user-attachments/assets/6f073ac2-ebb9-46fe-bfe1-735f7b6801f1)
+![image](https://github.com/user-attachments/assets/21d95cbc-fc45-43d8-8a50-f8a1a7e5af26)
+
+This tightly coupled layout embedded navigation, deletion logic, and asynchronous operations in the same method that rendered the visual card, making it difficult to test and profile independently. Additionally, every call to setState() in this method potentially triggered a full rebuild of the entire event list, adding to rendering latency.
+
+**Code After Optimization**                                                                                                                            
+
+The improved implementation encapsulates each event’s UI in a reusable widget named EventCard. This modularization improves UI clarity, simplifies state management, and leverages Flutter’s rendering optimizations:
+![image](https://github.com/user-attachments/assets/765bf41e-6e71-4fe1-8404-5db25ed78b61)
+![image](https://github.com/user-attachments/assets/3ce2a181-6c15-47f9-ab54-360e9c36e091)
+
+And its usage inside _buildListView():
+![image](https://github.com/user-attachments/assets/524cf01e-f57e-4f61-98d2-3c1957d0a1c6)
+
+
+This modular approach offers the following benefits:
+
+- **Reduced Redundant Rebuilds:** Since EventCard is a StatelessWidget, Flutter can skip rebuilding it unless its inputs change.
+
+- **Increased Readability:** The separation of UI and logic makes the code cleaner and easier to maintain.
+
+- **Better Reusability:** EventCard can now be reused in other views such as search or profile history, reducing code duplication.
+
+These micro-optimizations were made in response to the real performance issues identified during profiling and serve to improve user-perceived responsiveness and app maintainability. The next section will present profiling results after applying these changes.
 
 
 ### 4. Profiling After Optimization
