@@ -1,9 +1,11 @@
 # Overview
-1. [**Business Questions**](#1-business-questions)
+1. [**GrowHub Value Proposition**](#1-GrowHub Value Proposition)
+2. [** Micro-optimization Strategies**](#2-Micro-optimization Strategies)
+3. [**Business Questions**](#3-business-questions)
     - [Type 1](#type-1)
     - [Type 3](#type-3)
     - [Type 4](#type-4)
-2. [**Eventual Connectivity Strategies**](#2-eventual-connectivity-strategies)
+4. [**Eventual Connectivity Strategies**](#4-eventual-connectivity-strategies)
     - [ECS1 - Offline Event Creation and Synchronization](#ecs1---offline-event-creation-and-synchronization)
     - [ECS2 - Partial Offline Registration Continuity via In-Memory Caching](#ecs2---partial-offline-registration-continuity-via-in-memory-caching)
     - [ECS3 - Connectivity Validation in Interest Selection (Tactical ECS Defense)](#ecs3---connectivity-validation-in-interest-selection-tactical-ecs-defense)
@@ -18,16 +20,19 @@
     - [ECS12 – Viewing Event Details with Offline Caching and Fallback](#ecs12--viewing-event-details-with-offline-caching-and-fallback)
     - [ECS13 – Create Event with Offline Draft Saving and Synchronization](#ecs13--create-event-with-offline-draft-saving-and-synchronization)
     - [ECS14 – Detail Event Access and Booking Button Management during Offline mode](#ecs14--detail-event-access-and-booking-button-management-during-offline-mode)
-3. [**Local Storage Strategies**](#3-local-storage-strategies)
-4. [**Cache Strategies**](#4-cache-strategies)
-5. [**Multi-Threading Strategies**](#5-multi-threading-strategies)
-6. [**Implemented Features**](#6-implemented-features)
-7. [**Ethics Video**](#7-ethics-video)
-8. [**Contributions per Team Member**](#8-contributions-per-team-member)
+5. [**Local Storage Strategies**](#5-local-storage-strategies)
+6. [**Cache Strategies**](#6-cache-strategies)
+7. [**Multi-Threading Strategies**](#7-multi-threading-strategies)
+8. [**Implemented Features**](#8-implemented-features)
+9. [**Ethics Video**](#9-ethics-video)
+10. [**Contributions per Team Member**](#10-contributions-per-team-member)
 
 --- 
+# **1. GrowHub Value Proposition**
 
-# **1. Business Questions**
+# **2. Micro-optimization Strategies**
+
+# **3. Business Questions**
 
 ## **Type 1**
 
@@ -155,7 +160,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 ---
 
-# **2. Eventual Connectivity Strategies**
+# **4. Eventual Connectivity Strategies**
 ## ECS1 - Offline Event Creation and Synchronization
 
 | Attribute | Details |
@@ -342,7 +347,7 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored data type** | No data stored locally. |
 | **Justification** | In event registration systems, it is critical to control capacity and prevent overbooking. By disabling the "Book Event" button during offline periods, the app ensures that registrations only happen when real-time seat availability is verifiable. Showing clear placeholders for connection loss and recovery maintains user trust and avoids frustration, while protecting event organizers from logistical issues caused by offline, uncontrolled registrations. |
 
-# **3. Local Storage Strategies**
+# **5. Local Storage Strategies**
 
 ## **Android** (Kotlin)
 
@@ -375,7 +380,7 @@ In summary, Hive is used in the app as a robust local storage strategy, managed 
 
 ---
 
-# **4. Cache Strategies**
+# **6. Cache Strategies**
 
 ## **Android** (Kotlin)
 
@@ -400,7 +405,7 @@ To implement this strategy in the user interface, the application leverages the 
 By managing images with this caching strategy and utilizing CachedNetworkImage, the application maintains efficient memory and storage usage, while ensuring that users experience fast and reliable image loading regardless of their network conditions.
 
 ---
-# **5. Multi-Threading Strategies**
+# **7. Multi-Threading Strategies**
 
 ## Android (Kotlin)
 Coroutines and dispatchers are used in our Kotlin app to keep the UI responsive, delegate heavy work off the main thread, and manage asynchronous flows in a structured, cancelable way. Examples are taken from the Map implementation (`MapViewModel.kt`).
@@ -512,7 +517,7 @@ We organized these operations using multiple FutureBuilder widgets within the la
 Although we did not use true multithreading like Isolates, applying logical multithreading strategies with Futures worked really well for our app. It helped keep everything smooth and responsive, without blocking the interface. Since our app interacts with different data sources and needs to react fast for a better user experience, using Futures correctly made a big difference. Thanks to this approach, we were able to manage concurrency in a simple and effective way, without making the code more complicated than necessary.
 
 ---
-# **6. Implemented Features**
+# **8. Implemented Features**
 
 * **Use of a phone sensor (GPS)**
 
@@ -560,7 +565,7 @@ Users expect to access their event history and upcoming plans regardless of thei
 
 ---
 
-# **7. Ethics Video**
+# **9. Ethics Video**
 
 You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/ohwTL_RDmtg) directly.
 
@@ -568,7 +573,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
 ---
 
-# **8. Contributions per Team Member**
+# **10. Contributions per Team Member**
 
 1. **Daniela Camacho**
 
