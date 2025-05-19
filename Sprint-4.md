@@ -1,0 +1,864 @@
+# Overview
+1. [**Business Questions**](#1-business-questions)
+    - [Type 1](#type-1)
+    - [Type 3](#type-3)
+    - [Type 4](#type-4)
+2. [**Eventual Connectivity Strategies**](#2-eventual-connectivity-strategies)
+    - [ECS1 - Offline Event Creation and Synchronization](#ecs1---offline-event-creation-and-synchronization)
+    - [ECS2 - Partial Offline Registration Continuity via In-Memory Caching](#ecs2---partial-offline-registration-continuity-via-in-memory-caching)
+    - [ECS3 - Connectivity Validation in Interest Selection (Tactical ECS Defense)](#ecs3---connectivity-validation-in-interest-selection-tactical-ecs-defense)
+    - [ECS4 - Offline User Profile Caching and Placeholder Handling (Kotlin)](#ecs4---offline-user-profile-caching-and-placeholder-handling-kotlin)
+    - [ECS5 - Offline User Profile Caching and Placeholder Handling (Flutter)](#ecs5---offline-user-profile-caching-and-placeholder-handling-flutter)
+    - [ECS6 - SearchEvents Offline Access and Placeholder Feedback](#ecs6---searchevents-offline-access-and-placeholder-feedback)
+    - [ECS7 - MyEvents Offline Synchronization and Placeholder Feedback](#ecs7---myevents-offline-synchronization-and-placeholder-feedback)
+    - [ECS8 - Chatbot Offline Indicator and Input Blocking](#ecs8---chatbot-offline-indicator-and-input-blocking)
+    - [ECS9 - Home Offline/Online Adaptive UI and Data Handling](#ecs9---home-offlineonline-adaptive-ui-and-data-handling)
+    - [ECS10 - MapView Offline/Online Adaptive UI and Data Handling](#ecs10---mapview-offlineonline-adaptive-ui-and-data-handling)
+    - [ECS11 - Persistent Login with SharedPreferences](#ecs11--persistent-login-with-sharedpreferences)
+    - [ECS12 – Viewing Event Details with Offline Caching and Fallback](#ecs12--viewing-event-details-with-offline-caching-and-fallback)
+    - [ECS13 – Create Event with Offline Draft Saving and Synchronization](#ecs13--create-event-with-offline-draft-saving-and-synchronization)
+    - [ECS14 – Detail Event Access and Booking Button Management during Offline mode](#ecs14--detail-event-access-and-booking-button-management-during-offline-mode)
+3. [**Local Storage Strategies**](#3-local-storage-strategies)
+4. [**Cache Strategies**](#4-cache-strategies)
+5. [**Multi-Threading Strategies**](#5-multi-threading-strategies)
+6. [**Implemented Features**](#6-implemented-features)
+7. [**Ethics Video**](#7-ethics-video)
+8. [**Contributions per Team Member**](#8-contributions-per-team-member)
+
+--- 
+
+# **1. Business Questions**
+
+## **Type 1**
+
+### BQ: What is the average loading time of each screen?
+**Type 1 Justification:** Measuring the average loading time of each screen is critical for understanding the technical performance and perceived responsiveness of the app.
+
+This metric is essential for:
+- Identifying performance bottlenecks that directly affect user satisfaction
+- Prioritizing optimization efforts based on real loading time data rather than assumptions
+- Establishing performance baselines and setting measurable improvement goals
+- Diagnosing potential network, rendering, or backend issues affecting specific flows
+
+Consistent tracking enables:
+- Early detection of regressions after new releases
+- Benchmarking against industry standards for app responsiveness
+- Data-driven justification for technical debt payoff or architectural improvements
+
+Ultimately, knowing the average loading times ensures that the app meets users' expectations for speed and fluidity, enhancing retention and overall experience.
+
+## **Type 3**
+
+### BQ: How many times does a user interact with the map screen?
+
+**Type 3 Justification:** Tracking how often users interact with the Map Screen gives valuable insights into the real-world importance of geospatial discovery and event browsing within the app.
+
+This metric is essential for:
+- Understanding if the map-based interface is an intuitive and preferred exploration method
+- Evaluating the return on investment of map-related features and updates
+- Identifying patterns of usage tied to geographical preferences or event density
+- Assessing whether additional map-centric functionalities (e.g., filtering by radius, clustering events) would improve engagement
+
+Consistent interaction signals:
+- A strong indication that visual/event-based exploration is a core user behavior
+- Opportunities to refine UI/UX for smoother navigation, faster loading, and better information density
+- Justification for investing in offline maps, smarter location services, or heatmaps for event concentration
+
+Ultimately, knowing how often the map screen is used helps ensure development focus aligns with user preferences, enhancing both usability and strategic feature planning.
+
+
+### BQ: How many times does a user interact with the search events feature?
+
+**Type 3 Justification:** Measuring how often users interact with the Search Events feature provides direct insight into its real-world relevance and utility within the app. 
+
+This metric is essential for:
+- Evaluating the core usage frequency of a key discovery feature
+- Understanding whether event discovery is a primary behavior or an occasional task
+- Identifying opportunities to improve search UX, filter usability, or event availability
+
+Consistent interaction signals:
+- A high-value user pathway that supports overall engagement
+- Justification for investing in offline support, personalization, or performance optimization
+- The potential for introducing predictive search, recommendations, or retargeting strategies
+
+Ultimately, knowing how often this feature is used helps align development resources with actual user behavior, improving both the product and the user experience.
+
+### BQ: Which are the most used features on the Home view?
+
+**Type 3 Justification:** Measuring which features are most used on the Home view provides direct insight into what users value and rely on most when they open the app.
+
+This information is essential for:
+
+- Prioritizing development and design resources toward features that drive the most engagement.
+- Understanding whether the Home view is serving its intended purpose as a central hub for user activity.
+- Identifying underutilized features that may need redesign, better placement, or potential removal.
+- Revealing opportunities to enhance the user journey by streamlining access to high-traffic features or surfacing them more prominently.
+
+Consistent interaction signals:
+- Clear evidence of user preferences and navigation patterns, supporting data-driven decisions.
+- Justification for investing in improvements, such as UI/UX enhancements, performance optimization, or new integrations for the most popular features.
+- The ability to spot trends over time, such as emerging user needs or shifts in engagement, which can inform future product strategy.
+- A foundation for introducing advanced capabilities, like personalized Home layouts or targeted onboarding, based on actual usage.
+
+
+### BQ: How many times was the chatbot accessed?
+
+**Type 3 Justification:** Tracking how many times users access the chatbot via the dedicated button on the Home screen provides direct insight into how visible and useful this feature is within the main user flow. Since the Home screen serves as a central hub for navigation, analyzing chatbot access from this entry point helps evaluate its relevance and discoverability.
+
+This information is essential for:
+
+- Assessing whether the chatbot button is well-placed and intuitive, or if it needs visual enhancement or repositioning.
+- Determining how effectively users identify the chatbot as a support or event discovery tool.
+- Informing decisions on feature promotion, such as highlighting the chatbot during onboarding or in empty states.
+- Prioritizing design or logic updates to make the chatbot more engaging and accessible if interaction is low.
+
+Consistent interaction signals:
+
+- Provides evidence of user demand for quick help or recommendations from the main screen.
+- Supports UX decisions such as adding contextual prompts, improving button prominence, or integrating the chatbot into more flows.
+- Establishes a baseline for usage trends, which can inform future personalization, like suggesting chatbot help when users appear stuck or inactive.
+
+### BQ: How many times was the Event Detail screen accessed per event?
+
+**Type 3 Justification:** Tracking how many times users access the Event Detail screen for each event provides direct insight into the engagement and visibility of this newly designed feature. Since the Event Detail screen was recently redesigned and enhanced to offer richer information (such as start/end dates, location, skills required, speaker profile, and dynamic booking capabilities), measuring access frequency helps evaluate whether the improvements are effectively driving user interest and exploration.
+
+This information is essential for:
+
+- Assessing the adoption of the updated Event Detail screen after its new design was deployed.
+- Identifying which events generate the most interest, allowing better curation and promotion strategies based on user engagement.
+- Determining if additional enhancements (such as better linking from other screens, banners, or callouts) are needed to guide users towards detailed event information.
+- Supporting decisions on future improvements to event-related flows (e.g., adding related events suggestions or quick registration prompts directly from the Detail screen).
+
+Consistent tracking signals:
+
+- Provides evidence that users are valuing the richer event information (or conversely, that some events might require better promotion or descriptions).
+- Supports UX improvements to further optimize the Event Detail screen, ensuring it remains a critical step in the event discovery and booking funnel.
+- Establishes a baseline for analyzing future trends, such as evaluating if the addition of new features (e.g., event ratings, host profiles, recommendations) could increase or decrease event engagement over time.
+
+## **Type 4**
+
+### BQ: What are the most in-demand skills among users in the app when creating an account at GrowHub?
+
+**Type 4 Justification:** Identifying the most popular skills allows the platform to align its event offerings with the actual interests and learning goals of its user base. 
+
+This insight is crucial for:
+- Designing **personalized recommendations**
+- Promoting **relevant, high-engagement events**
+- Attracting **sponsors or institutional partners** focused on workforce development
+
+Focusing on these high-demand skills enables:
+- **Better monetization strategies**
+- Stronger positioning of the app as a **professional and personal development tool**
+- Increased **user satisfaction** and **long-term retention**
+
+Ultimately, this aligns user needs with business growth opportunities.
+
+---
+
+# **2. Eventual Connectivity Strategies**
+## ECS1 - Offline Event Creation and Synchronization
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS1 - Offline Event Creation and Synchronization |
+| **Event Description** | When the user is offline and attempts to create an event, the app stores the event locally using SharedPreferences. Once internet connectivity is restored, the app automatically synchronizes the stored events with the Firebase Firestore backend. |
+| **System Response** | **Data Capture**: The app captures all event data filled by the user, including name, cost, category, description, timestamps, and selected skills. <br><br> **Offline Storage**: Data is serialized using Gson and stored locally in JSON format inside SharedPreferences through the `OfflineEventManager` class. <br><br> **Data Synchronization**: On network restoration, `OfflineEventManager` triggers synchronization of all pending events using the method `tryUploadAllOfflineEvents()`. Each event is sent to Firebase Firestore via the `CreateEventRepository`. Successfully uploaded events are removed from local storage to prevent duplication. |
+| **Possible Antipatterns** | - **Stale Data Risk**: Users may forget to reconnect, delaying synchronization and leaving data stuck locally.<br> - **Storage Bloat**: Too many unsynced events may exceed storage limits.<br> - **Network Blind Spot**: If reconnection is missed, sync won’t trigger.<br> - **Conflict Risk**: Local edits post-save may conflict with server version unless resolved. |
+| **Caching and Retrieving Strategy** | **Caching**: Events are cached as `OfflineEvent` objects in JSON format using `SharedPreferences` (`offline_events_prefs`).<br>Each offline form submission appends to the local list.<br><br> **Retrieving**: On app start or resume, the app checks connectivity using `NetworkUtils.isNetworkAvailable()`. If online, it attempts to upload cached events immediately. |
+| **Storage Type** | **Local Storage**: `SharedPreferences` using Gson (key: `offline_events_prefs`).<br> **Remote Storage**: Firebase Firestore (collections: `events`, `locations`, `categories`). |
+| **Stored Data Type** | **Event Data**:<br> - Title<br> - Cost<br> - Category (as Firestore reference)<br> - Description<br> - Start & End Timestamps<br> - Location info (city, university flag, address)<br> - Skills (up to 3)<br> - Optional image URL<br><br> **Location Metadata**:<br> - City<br> - University Boolean<br> - Address |
+| **Justification** | Providing offline event creation supports continuous user engagement in low-connectivity scenarios such as campus basements or travel. Local saving ensures user actions aren't lost. Syncing once connected ensures data consistency, aligns with real-world use cases, and meets business goals of increased event creation and user trust. |
+
+## ECS2 - Partial Offline Registration Continuity via In-Memory Caching
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS2 - Partial Offline Registration Continuity via In-Memory Caching |
+| **Event Description** | When a user starts filling out the registration form, the app caches the data in memory using an LRU cache (`RegistrationCache`). This allows the app to preserve the data temporarily if the user navigates away or the screen is recomposed. Final submission (Firebase Authentication and Firestore registration) only proceeds if internet is available. |
+| **System Response** | **Caching:** <br> - Every update to the form (`name`, `email`, `role`, `password`, etc.) is stored in memory via `updateRegistrationData(...)` in the `AuthViewModel`, which uses `RegistrationCache.put("draft", state)`. <br><br> **Restoring:** <br> - On screen re-entry (`RegisterScreen`), `viewModel.startFreshRegistration()` is called. If the app process is still alive, the form is restored from memory via `RegistrationCache.get("draft")`. <br><br> **Validation and Submission:** <br> - When the user submits, internet connectivity is checked using `NetworkUtils.isNetworkAvailable(...)`. If offline, a message is shown and the submission is aborted. |
+| **Possible Antipatterns** | - **Data Loss on App Kill**: Since the cache is only in memory (not persistent), data is lost if the app is removed from memory. <br> - **False Continuity**: Users may expect the app to resume registration after closing it completely, which isn’t supported. <br> - **Overhead**: Updating the cache on every field change adds minimal overhead but is still non-trivial. |
+| **Caching and Retrieving Strategy** | **Caching:** <br> - The form state is saved in memory using a lightweight `LruCache` object with key `"draft"`. <br><br> **Retrieving:** <br> - When reopening the registration screen or resuming the flow, the cache is checked and pre-filled if available. |
+| **Storage Type** | **Local Cache (Volatile):** <br> - In-memory `LruCache` (`RegistrationCache.kt`) for temporary form data storage. <br><br> **Remote:** <br> - Firebase Authentication and Firestore for final user creation and data storage. |
+| **Stored Data Type** | - Full `AuthUiState` object containing:<br> - Name <br> - Email <br> - Password and Confirm Password <br> - User Role <br> - Remember Me toggle <br> - Any error/loading states during form interaction |
+| **Justification** | This approach allows a smoother registration experience by preventing user frustration due to accidental navigation, screen recomposition, or minor app interruptions. It’s a strategic compromise between no offline support and full persistence. Although the user must be online to finalize registration, caching form progress improves usability and reduces drop-off rates, aligning with best UX practices. It also demonstrates an understanding of how to decouple UI logic from remote services to increase app resilience. |
+
+## ECS3 - Connectivity Validation in Interest Selection (Tactical ECS Defense)
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS3 - Connectivity Validation in Interest Selection (Tactical ECS Defense) |
+| **Event Description** | During the final step of user registration, users are asked to select their interests (skills). The selection is cached temporarily, and the final registration request (sent to Firebase) is conditioned upon internet connectivity. |
+| **System Response** | **Interest Selection:** <br> - Users can interactively select skills which are held in memory via `mutableStateListOf`. <br><br> **Connectivity Validation (Defensive ECS):** <br> - When the user taps "CONTINUE", the app checks connectivity using `NetworkUtils.isNetworkAvailable(context)`. <br> - If offline, the app **displays a Toast**: "Please check your internet connection." <br> - If online, it proceeds to call `viewModel.finalizeUserRegistration(...)`, storing user skills and completing registration in Firebase. <br> - The registration cache (`RegistrationCache`) temporarily stores the selected skill IDs as `"selectedSkills"`. |
+| **Possible Antipatterns** | - **No Visual Disablement**: The button remains enabled even when offline, which could confuse users. <br> - **Transient Feedback**: Using only a Toast may result in users missing the connectivity warning. <br> - **No Offline Queueing**: Skill selection is cached but not submitted or queued for later if the network is unavailable. |
+| **Caching and Retrieving Strategy** | **Caching:** <br> - Selected skill IDs are stored in `RegistrationCache` under `"selectedSkills"` before submission. <br><br> **Retrieving:** <br> - `finalizeUserRegistration()` reads both the form data (`"draft"`) and selected skills (`"selectedSkills"`) to send to Firestore. |
+| **Storage Type** | **Local (Volatile):** <br> - `RegistrationCache` (in-memory LRU cache) is used for temporary data only during the session. <br><br> **Remote:** <br> - Firebase Authentication and Firestore are used for account and skill persistence. |
+| **Stored Data Type** | - List of selected skills (IDs) <br> - Auth form data (name, email, password, role) from `AuthUiState` <br> - Registration result persisted only if connected |
+| **Justification** | This implementation employs a **defensive ECS strategy**, where critical operations (user creation and skill assignment) are blocked if no network is detected, protecting backend integrity. While not fully offline-capable, it improves UX by providing immediate feedback and preserving selections temporarily. This tactic ensures only valid, connected submissions reach Firebase while maintaining session continuity, aligning with real-world connectivity challenges in mobile environments. |
+
+## ECS4 - Offline User Profile Caching and Placeholder Handling (Kotlin)
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS4 - Offline User Profile Caching and Placeholder Handling |
+| **Event Description** | The app caches the user’s profile information using an in-memory Least Recently Used (LRU) cache to support offline access. If the user goes offline, their most recent profile data remains accessible, and a placeholder is shown if the app detects no connection. |
+| **System Response** | **Data Capture**: The app captures profile information such as name, username, profile image URL, interests, and skills. <br><br> **Offline Storage**: Data is stored using an LRU cache that holds recently accessed profiles. <br><br> **Placeholder Display**: When the app detects a lack of connectivity, it shows a placeholder UI indicating offline mode. |
+| **Possible Antipatterns** | - **Volatile Cache**: LRU cache doesn’t persist across restarts.<br> - **Stale Data**: Data may become outdated if not refreshed when online.<br> - **No Persistence**: No long-term storage if app is killed. |
+| **Caching and Retrieving Strategy** | **Caching**: Recent user profile views are cached in memory using an LRU cache implementation.<br><br> **Retrieving**: When offline, the most recent data from the cache is used. When online, the app fetches fresh data from Firebase and updates the cache. |
+| **Storage Type** | **Local Storage**: In-memory LRU cache.<br> **Remote Storage**: Firebase Firestore (`profiles` collection). |
+| **Stored Data Type** | - Full Name<br> - Profile Picture URL<br> - Followers and Following<br> - Interests<br> - Bio (if present) |
+| **Justification** | Users expect their profile to be available even offline. Using an LRU cache allows for fast access without excessive memory usage. Offline placeholders improve the user experience and signal connectivity status. |
+
+## ECS5 - Offline User Profile Caching and Placeholder Handling (Flutter)
+| Attribute | Details |
+|-----------|-----------------|
+| **Id connectivity scenario** | ECS5 – Offline Access to User Profile with Hive and Image Caching |
+| **Event description** | The user opens the "Profile" screen while being offline. The app must display the user's stored profile information (name, headline, description, followers/following) and the profile picture if it was cached previously. If the profile picture was never cached, a default placeholder should be shown. |
+| **System response** | - The app retrieves the profile text data from Hive (Flutter Local Storage) to display name, headline, followers/following count, and description.<br> - For the profile picture, the app uses `cached_network_image` to load it from cache if available.<br> - If the image was not previously downloaded and cached, the app shows a default profile picture placeholder.<br> - When online connectivity is recovered, if the user manually refreshes, the latest profile information and image are fetched from the server. |
+| **Possible Antipatterns** | - **Stale Profile Information** (related to **4. Lost Content**) <br> - **Missing Profile Picture** (related to **4.4. Blank Image**) <br> - **No Notification about Data Outdated** (related to **5.2. Non-Existent Notification of Download Failure**) |
+| **Caching + Retrieving strategy** | Cache falling back to network – the app first tries to load from cache and, if online, refreshes data automatically or manually. |
+| **Storage Type** | - Textual Profile Data: Hive (Flutter Local Storage) <br> - Profile Picture: Cache Manager via `cached_network_image` |
+| **Stored data type** | - Full Name – String <br> - Headline – String <br> - Followers and Following – int <br> - Description (Bio) – String <br> - Profile Picture URL – cached image |
+| **Justification** | Users expect their profile information to be accessible at all times, even when offline. Storing textual data persistently with Hive and caching profile images allows the app to provide a seamless and reliable experience. Using a "cache falling back to network" strategy ensures that the user can always view basic profile data, while the app refreshes with the latest server information when connectivity is restored. This approach prevents missing content, enhances usability, and minimizes frustration during offline use. |
+
+
+
+## ECS6 - SearchEvents Offline Access and Placeholder Feedback
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS6 - SearchEvents Offline Access and Placeholder Feedback |
+| **Event Description** | The app caches a small subset (5) of events locally to allow basic browsing even when offline. If the app detects no internet connection, a visual placeholder notifies the user of the offline state. |
+| **System Response** | **Data Capture**: When online, the first 5 events are fetched and stored locally. <br><br> **Offline Storage**: Events are stored using Room (in Kotlin app) and using Hive (in Flutter app) in JSON format. <br><br> **Placeholder Display**: A "no connection" message with an icon appears when the user is offline. |
+| **Possible Antipatterns** | - **Limited Context**: Only 5 events may not be enough for real discovery.<br> - **Sync Delay**: Events may not update quickly when network returns.<br> - **Storage Duplication**: Possible data overlap without deduplication strategy. |
+| **Caching and Retrieving Strategy** | **Caching**: The first 5 events retrieved from Firebase are cached locally using Room (in Kotlin app) and using Hive (in Flutter app). <br><br> **Retrieving**: On app load, if offline, the cached events are displayed. A connectivity check determines whether to show local or live data. |
+| **Storage Type** | **Local Storage**: Room database (in Kotlin app) and Hive database (in Flutter app).<br> **Remote Storage**: Firebase Firestore (`events` collection). |
+| **Stored Data Type** | - Event ID<br> - Title<br> - Description<br> - Location<br> - Start & End Dates<br> - Category<br> - Image URL<br> - Attendees<br> - Creator<br> - Skills<br> - Users Registered |
+| **Justification** | Enables browsing in areas with limited connectivity and improves user trust. Ensures users always see something, even without a network, and encourages continued app usage. |
+
+## ECS7 - MyEvents Offline Synchronization and Placeholder Feedback
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS7 - MyEvents Offline Synchronization and Placeholder Feedback |
+| **Event Description** | The app stores all user-associated events (created by me, upcoming, previous) in local storage to support offline access. A placeholder is shown when no internet connection is detected. |
+| **System Response** | **Data Capture**: All event data associated with the user is captured when online. <br><br> **Offline Storage**: Events are stored using Room (in Kotlin app) and using Hive (in Flutter app). <br><br> **Placeholder Display**: A UI placeholder appears when offline, informing the user about the connection issue. |
+| **Possible Antipatterns** | - **Sync Lag**: Risk of inconsistency if local data isn’t updated on time.<br> - **Storage Overhead**: Too many events stored without pruning.<br> - **Data Conflicts**: User edits while offline may conflict with updates on Firestore. |
+| **Caching and Retrieving Strategy** | **Caching**: Events are saved to Room (in Kotlin app) and to Hive (in Flutter app) as categorized lists (created by me, upcoming, previous).<br><br> **Retrieving**: On launch, if offline, the cached events are shown. When online, the app syncs with Firestore. |
+| **Storage Type** | **Local Storage**: Room database.<br> **Remote Storage**: Firebase Firestore (`events`, `users`). |
+| **Stored Data Type** | - Event ID<br> - Title<br> - Description<br> - Location<br> - Start & End Dates<br> - Category<br> - Image URL<br> - Attendees<br> - Creator<br> - Skills<br> - Users Registered |
+| **Justification** | Offline support for all user-associated events allows consistent experience. Essential for tracking participation and managing events without disruption due to connectivity issues. |
+
+## ECS8 - Chatbot Offline Indicator and Input Blocking
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS8 - Chatbot Offline Indicator and Input Blocking |
+| **Event Description** | The chatbot includes a status light indicating online (green) or offline (red) status. When offline, the input field is disabled, and a placeholder is shown, preventing users from sending messages. |
+| **System Response** | **Indicator Light**: A colored dot or icon shows current connection state. <br><br> **Text Input Blocking**: If offline, the message input field is disabled. <br><br> **Placeholder Display**: A friendly message and icon appear, informing the user that chatbot services are temporarily unavailable. |
+| **Possible Antipatterns** | - **Overblocking**: Users may expect cached answers or retry mechanisms.<br> - **UX Confusion**: Lack of explanation about offline mode may frustrate users.<br> - **Status Lag**: Delayed or incorrect status if connection checks are infrequent. |
+| **Caching and Retrieving Strategy** | **Caching**: No message caching; interaction is fully blocked when offline.<br><br> **Retrieving**: Online status is verified in real-time before enabling input. |
+| **Storage Type** | **Local Storage**: None required for input; status logic is in-memory.<br> **Remote Storage**: Gemini API / Chat backend. |
+| **Stored Data Type** | - Connection status<br> - User input (only when online)<br> - Placeholder text (localized) |
+| **Justification** | A clear, visual indicator prevents frustration and helps users understand why they cannot interact with the chatbot. Blocking input when offline reduces errors and aligns with technical constraints of real-time AI services. |
+
+
+## ECS9 - Home Offline/Online Adaptive UI and Data Handling
+| Attribute                  | Details                                                                                                                                                                                                                                                                                                                                                 |
+|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Title/ID**               | ECS9 - Home Offline/Online Adaptive UI and Data Handling                                                                                                                                                                                                                                                        |
+| **Description**            | The Home view adapts its content and features in real time based on connectivity. When online, it fetches and displays live events, categories, and recommendations. When offline, it loads cached/local data and disables or modifies features that require internet. A colored banner at the bottom of the screen, along with friendly messages, informs the user of the current connection status and mode. |
+| **System Response**        | **Connection Banner:** A colored banner appears at the bottom of the Home screen—green for online, red for offline—clearly indicating the current connection status.<br>**Data Source Switching:** Event lists, categories, and recommendations use online streams when connected, and local streams when offline.<br>**Feature Blocking:** Search and other online-only features are disabled or show a placeholder when offline.<br>**Placeholder Display:** Friendly messages or icons inform the user when a feature is unavailable offline. |
+| **Possible Antipatterns**  | - **Overblocking:** Disabling too many features may frustrate users.<br>- **UX Confusion:** Lack of clear explanation about offline mode may confuse users.<br>- **Status Lag:** Delayed or incorrect status if connectivity checks are not frequent.<br>- **Silent Failures:** Features may appear to work but fail silently if not properly disabled. |
+| **Caching and Retrieving Strategy** | **Caching:** Events, categories, and recommendations are cached locally for offline access.<br>**Retrieving:** Online status is checked in real time (using `connectivity_plus`) before enabling online features. When offline, the app automatically switches to local data sources and disables or modifies online-only features. |
+| **Storage Type**           | **Local Storage:** Used for caching events, categories, and user preferences.<br>**Remote Storage:** Used for live event data and recommendations when online.                                                                                                                                                   |
+| **Stored Data Type**       | - Connection status (in-memory, via `isConnected`)<br>- Cached events, categories, recommendations (local storage)<br>- User preferences (local storage)<br>- Placeholder text (localized, in-app)                                                                                           |
+| **Justification**          | A clear, adaptive UI prevents user frustration and sets correct expectations about available features. Switching between online and offline modes in real time ensures the Home view remains useful and informative, even with intermittent connectivity. Visual indicators and friendly messages help users understand the current state and available actions.         |
+
+---
+
+
+## ECS10 - MapView Offline/Online Adaptive UI and Data Handling 
+
+| Attribute                | Details                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Title/ID                 | ECS10 - MapView Offline/Online Adaptive UI and Data Handling                                                                                                                                                                                                                                                                                                                                                                                           |
+| Description              | The MapView adapts its content and features in real time based on connectivity. When online, it displays a live interactive Google Map with all event markers and allows full interaction. When offline, it switches to a static map image of Bogotá and overlays up to 5 cached event markers, disabling map interaction. A colored banner at the bottom of the screen, along with friendly messages, informs the user of the current connection status and mode. |
+| System Response          | Connection Banner: A colored banner appears at the bottom of the MapView—green for online, red for offline—clearly indicating the current connection status.  <br>Data Source Switching: Event markers and map display use live data and Google Maps when connected, and cached/local data with a static image when offline.  <br>Feature Blocking: Map interaction (zoom, pan, tap) and live event updates are disabled in offline mode.  <br>Placeholder Display: Friendly messages or icons inform the user when features are unavailable offline (e.g., "Map interaction is disabled while offline."). |
+| Possible Antipatterns    | - Overblocking: Disabling too many features may frustrate users.  <br>- UX Confusion: Lack of clear explanation about offline mode may confuse users.  <br>- Status Lag: Delayed or incorrect status if connectivity checks are not frequent.  <br>- Silent Failures: Features may appear to work but fail silently if not properly disabled.                                                                                                                    |
+| Caching and Retrieving Strategy | Caching: Event data and the static map image are cached locally for offline access.  <br>Retrieving: Online status is checked in real time (using connectivity_plus) before enabling online features. When offline, the app automatically switches to local data sources and disables or modifies online-only features.                                                                                                                                |
+| Storage Type             | Local Storage: Used for caching events and the static map image.  <br>Remote Storage: Used for live event data and Google Maps tiles when online.                                                                                                                                                                                                                                                              |
+| Stored Data Type         | - Connection status (in-memory, via isConnected)  <br>- Cached events (local storage)  <br>- Static map image (local storage)  <br>- Placeholder text (localized, in-app)                                                                                                                                                                                                                                    |
+| Justification            | A clear, adaptive UI prevents user frustration and sets correct expectations about available features. Switching between online and offline modes in real time ensures the MapView remains useful and informative, even with intermittent connectivity. Visual indicators and friendly messages help users understand the current state and available actions.                                                        |
+
+## ECS11 – Persistent Login with SharedPreferences
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS11 – Persistent Login with SharedPreferences |
+| **Event Description** | The user opens the app. If previously logged in, their session should persist without requiring login again, even after app restarts or temporary disconnections. |
+| **System Response** | The app checks SharedPreferences for a stored user ID. If found, it navigates directly to the home screen or splash loads the user’s data. |
+| **Possible Antipatterns** | - **Security Risk**: No token expiration or encryption may expose session data. <br> - **Data Inconsistency**: If the backend user is deleted, session persists locally. |
+| **Caching and Retrieving Strategy** | **Caching**: User ID is saved locally at sign-in using SharedPreferences.setString("user_id", value). <br><br> **Retrieving**: On app start (SplashScreen), the ID is loaded from SharedPreferences to restore session. |
+| **Storage Type** | Local Storage using SharedPreferences. |
+| **Stored Data Type** | - Key-Value: { "user_id": String } |
+| **Justification** | Keeping the session active improves UX by avoiding repeated logins. It ensures app usability in offline mode, allows splash authentication checks, and is fast. |
+
+## ECS12 – Viewing Event Details with Offline Caching and Fallback
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS12 – Viewing Event Details with Offline Caching and Fallback |
+| **Event Description** | When the user opens an event detail page, the app fetches all relevant event data: name, cost, description, start/end time, location, category, and creator info (name, headline, thumbnail). |
+| **System Response** | The app first checks network status. <br> - If online, it loads event, location, category, and creator data from Firestore and updates UI accordingly. <br> - If offline, it loads all cached values from local storage (Hive). |
+| **Possible Antipatterns** | - **UI Mismatch**: If not all event data was cached previously, the screen might show incomplete data (e.g. “Unknown”). <br> - **Redundant Requests**: Duplicate reads if network is unstable. <br> - **Tight Coupling**: Logic split between controller and UI. |
+| **Caching and Retrieving Strategy** | **Caching**: During event listing or navigation, the app saves full Event, Profile, Location, and Category objects locally. <br><br> **Retrieving**: On screen load, it selects source based on connectivity: Firestore if online, Hive otherwise. |
+| **Storage Type** | Local: Hive (custom boxes per model: events, profiles, locations, categories). |
+| **Stored Data Type** | - Event: name, description, cost, image, category ID, location ID, creator ID. <br> - Location: ID, address. <br> - Category: ID, name. <br> - Profile: headline, thumbnail, user_ref.<br> - Creator name: SharedPreferences["{user_id}_username"] |
+| **Justification** | Ensures full visibility of event information even offline. The app uses pre-cached metadata to display a seamless view, reducing frustration during network loss. The fallback improves UX and aligns with real-world mobile use cases. |
+
+## ECS13 – Create Event with Offline Draft Saving and Synchronization
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS13 – Create Event with Offline Draft Saving and Synchronization |
+| **Event Description** | When a user fills the event creation form but loses connectivity before submitting, the app prevents data loss by saving the filled fields as a draft. Once internet is restored, the app allows users to re-submit the event. |
+| **System Response** | On losing connectivity, the form is disabled and a banner is shown (“You are offline”). <br> - The filled data is automatically saved locally in Hive as a JSON string. <br> - When the screen is reopened, the draft is automatically restored into the form fields. <br> - Once internet is restored, the user can submit the event and the draft is deleted. |
+| **Possible Antipatterns** | - **Draft Overwrite**: User edits may override old drafts if syncing isn't confirmed. <br> - **Sync Delay**: If the app closes before reconnection, the draft might not be submitted. <br> - **UI Confusion**: Form may show outdated values if not refreshed after sync. |
+| **Caching and Retrieving Strategy** | **Caching**: Events are saved in Hive under the key "current_draft" using Event.toJson(). <br><br> **Retrieving**: On screen load, the app checks for "current_draft" and auto-fills the form if present. Users can continue editing or submit. |
+| **Storage Type** | - Local: Hive box event_drafts. <br> - Remote: Firebase Firestore (events, locations, skills) upon submission. |
+| **Stored Data Type** | - Event Draft: JSON object with all fields <br> - Location: ID, address. <br> - name, description, start_date, end_date, cost, category_id, location_id, skills[], university, address, city. |
+| **Justification** | This strategy allows uninterrupted form filling even when the connection is unstable (e.g., traveling, underground campus areas). Draft preservation boosts user confidence and ensures data is not lost due to temporary network issues. |
+
+## ECS14 – Detail Event Access and Booking Button Management during Offline mode
+
+| Attribute | Details |
+|-----------|-----------------|
+| **Id connectivity scenario** | ECS14 – Detail Event Access and Booking Button Management During Offline Mode |
+| **Event description** | While online, the user enters the "Detail Event" screen, where they can view full event information and register by clicking the "Book Event" button. If the user loses connection while viewing the event details, a placeholder is displayed notifying about the loss or restoration of connectivity. Additionally, the "Book Event" button disappears while offline to prevent registration attempts without real-time slot validation, avoiding overbooking or inconsistencies. |
+| **System response** | - When the user loses connection, the app immediately displays a visible placeholder message indicating the loss of connectivity.<br> - The "Book Event" button is hidden during offline mode to prevent users from attempting to register without live database synchronization.<br> - When connectivity is restored, the placeholder updates to indicate reconnection, and the "Book Event" button becomes available again.<br> - No local storage or caching mechanisms are involved. |
+| **Possible Antipatterns** | - **Unavailable Registration Without Notification** (related to **5.5. Non-Existent Notification of Retry Required**) <br> - **Lost Functionality Without Clear Feedback** (related to **7. Unavailable Functionality after Connection Recovery**) <br> - **Blank State or Misleading Empty View** (related to **4. Lost Content**) |
+| **Caching + Retrieving strategy** | No caching strategy applied (network-only strategy in online mode). |
+| **Storage Type** | No local storage used. |
+| **Stored data type** | No data stored locally. |
+| **Justification** | In event registration systems, it is critical to control capacity and prevent overbooking. By disabling the "Book Event" button during offline periods, the app ensures that registrations only happen when real-time seat availability is verifiable. Showing clear placeholders for connection loss and recovery maintains user trust and avoids frustration, while protecting event organizers from logistical issues caused by offline, uncontrolled registrations. |
+
+# **3. Local Storage Strategies**
+
+## **Android** (Kotlin)
+
+### **Room Database**
+
+The Room Database is an ideal choice for local storage in Android applications, especially when dealing with structured data like events that need to be stored and retrieved efficiently. It simplifies data management while ensuring robust, efficient, and scalable storage solutions.
+
+In our app, Room is used to store event-related data locally, particularly in situations where users might be offline or have intermittent connectivity. This strategy is especially useful for providing a seamless user experience by allowing them to view event information and interact with content without needing an active internet connection. When the user is offline, Room ensures that previously fetched events are still accessible, and when the app goes online, it can easily sync with the Firebase Firestore backend.
+
+Room's integration into our app allows for automatic handling of data persistence and retrieval through simple DAO (Data Access Object) interfaces. This eliminates the need to manually manage low-level database operations while ensuring that the data remains synchronized between the local and remote databases. Room also supports data migration, versioning, and indexing, which adds to its reliability and scalability. Additionally, Room integrates smoothly with other Android components like ViewModels and LiveData, ensuring that UI updates are efficiently handled in response to data changes, thus contributing to a smooth and responsive user experience.
+
+Overall, the Room Database strategy ensures that our app can reliably store and access event data offline, providing consistent performance regardless of the user’s network status, while also making it easy to sync the local database with Firebase when connectivity is restored. This improves both app usability and reliability, offering users a seamless experience whether they are online or offline.
+
+## **Android** (Flutter)
+
+### **Hive**
+
+In the application, Hive is adopted as the primary local storage solution to ensure that users have access to essential data, such as events, even when they are offline. Hive is a lightweight and fast NoSQL database designed specifically for Flutter and Dart applications. Its schema-less nature and efficient performance make it ideal for storing lists of objects and other dynamic data that need to persist across sessions and be available without an internet connection.
+
+The app implements a dedicated local storage repository that encapsulates all interactions with Hive. This repository is responsible for saving events fetched from the backend into the local Hive database and retrieving them when needed. By centralizing this logic, the repository pattern promotes clean code architecture, making it easier to maintain and scale the application.
+
+Whenever the app is online, it fetches the latest events from the remote backend and stores them in Hive through the repository. This ensures that the local database is always up to date with the most recent data. When the app detects that it is offline, it automatically switches to loading events from Hive, allowing users to continue browsing previously loaded events seamlessly. This approach provides a smooth and reliable user experience, regardless of connectivity.
+
+To efficiently manage device storage, the repository also implements a memory management strategy. When the number of stored events in Hive reaches a predefined limit, the repository automatically deletes the oldest events to free up space for new ones. This ensures that the app does not consume excessive storage on the user’s device while still maintaining access to the most relevant and recent event data.
+
+Additionally, the repository can expose streams or reactive data sources from Hive, enabling the UI to update automatically whenever the local data changes. This integration of Hive with a repository pattern not only improves performance and offline capabilities but also keeps the codebase organized and maintainable.
+
+In summary, Hive is used in the app as a robust local storage strategy, managed through a dedicated repository. This ensures that event data is persistently available, supports offline usage, and maintains a responsive and user-friendly interface under all connectivity conditions, while also efficiently managing device storage by removing outdated events as needed.
+
+
+---
+
+# **4. Cache Strategies**
+
+## **Android** (Kotlin)
+
+### **LRU Cache**
+
+The LRU (Least Recently Used) caching strategy is an excellent choice for managing data, especially in scenarios where memory or local storage is limited. The LRU algorithm prioritizes keeping the most recently accessed data in memory while automatically evicting older, less frequently used data when space is needed. This approach is beneficial because it ensures that the data most likely to be used next is readily available, improving both performance and user experience.
+
+In the context of our app, using LRU caching for offline profile storage allows for the quick retrieval of profile data without overwhelming the device’s local storage. Given that user profiles are central to the app’s functionality and likely to be accessed frequently, LRU ensures that the app remains responsive by keeping this essential information readily available.
+
+Additionally, LRU caching prevents unnecessary resource consumption by limiting the amount of profile data stored at any given time. It strikes a balance between efficient memory usage and fast data access, which is especially important for mobile apps that run on devices with limited storage.
+
+## **Android** (Flutter)
+
+### **Cached Network Image**
+
+The application uses a dedicated image caching strategy to optimize performance and resource usage. Images are managed through a custom CacheManager configuration, which is responsible for downloading, storing, and automatically expiring images used throughout the app.
+
+The CacheManager is set up with a unique cache key and parameters such as a maximum cache duration and a limit on the number of cached objects. For example, images are cached for up to seven days, and the cache can store up to one hundred images at a time. When the cache reaches its limit, the oldest images are automatically deleted to make space for new ones. This ensures that frequently accessed images, such as event photos or map snapshots, are quickly available without repeated network requests, improving both loading speed and user experience.
+
+To implement this strategy in the user interface, the application leverages the CachedNetworkImage widget. This widget seamlessly integrates with the custom CacheManager, automatically handling the process of checking the cache, downloading images when necessary, and displaying placeholders or error widgets as needed. When an image is needed, the app first checks the cache. If the image is present and still valid, it is loaded directly from local storage, resulting in faster display and reduced data usage. If the image is not in the cache or has expired, it is downloaded from the network and then stored in the cache for future use. This approach is particularly effective for images that are reused or revisited often, as it minimizes redundant downloads and keeps the app responsive even with limited connectivity.
+
+By managing images with this caching strategy and utilizing CachedNetworkImage, the application maintains efficient memory and storage usage, while ensuring that users experience fast and reliable image loading regardless of their network conditions.
+
+---
+# **5. Multi-Threading Strategies**
+
+## Android (Kotlin)
+Coroutines and dispatchers are used in our Kotlin app to keep the UI responsive, delegate heavy work off the main thread, and manage asynchronous flows in a structured, cancelable way. Examples are taken from the Map implementation (`MapViewModel.kt`).
+
+* **Simple Coroutine on Main Dispatcher**
+
+By launching in `viewModelScope`, we inherit structured concurrency: if the ViewModel is cleared, all its coroutines are canceled automatically. The default dispatcher for launch is `Dispatchers.Main`, which is safe for reading or writing UI-related state (`MutableState`, `LiveData`, etc.).
+The inner `withContext(Dispatchers.Main)` is often optional, since we are already on Main, but it documents our intent to perform UI updates there. Therefore, we bring back every parallel action to the main thread in order to unify information:
+```kotlin
+private fun loadNearbyEventsToList() {
+  viewModelScope.launch {            // runs on Dispatchers.Main by default
+    _isLoading.value = true
+    _errorMessage.value = null
+
+    val events = GlobalData.nearbyEvents
+
+    withContext(Dispatchers.Main) {  // explicit switch to Main thread
+      nearbyEvents.clear()
+      nearbyEvents.addAll(events)
+      _isLoading.value = false
+    }
+  }
+```
+
+* **CPU-bound Work on Default Dispatcher**
+
+Tasks such as mapping a big list into specialized frontend objects are CPU-intensive. Running them on `Dispatchers.Default` ensures they execute on a shared pool of background threads optimized for compute work. This prevents frame drops or jank in Compose. The `withContext` call suspends the caller until the block completes, then returns the result back to the original coroutine context.
+
+```kotlin
+private suspend fun processMarkersInBackground(events: List<Event>): List<MarkerData> {
+  return withContext(Dispatchers.Default) {   // CPU dispatcher
+    events.mapNotNull { event ->
+      MarkerData(
+        id       = event.id,
+        position = event.location.getCoordinates(),
+        title    = event.name,
+        snippet  = event.location.getInfo()
+      )
+    }
+  }
+}
+```
+
+* **I/O-bound Work on IO Dispatcher**
+This multithreading strategy is used while Polling for data, checking network state, and potentially reading from disk or making network requests which are I/O-bound. By specifying `Dispatchers.IO` in launch, we move the entire polling loop off the main thread. Within the loop:
+
+- `isActive` is a built-in coroutine boolean that becomes false if the job is canceled (for example, in `onCleared()`).
+- We switch back to `Dispatchers.Main` only when we need to update UI state.
+- `delay(...)` is a non-blocking suspension that frees the thread to do other work.
+
+Essentially, this initializes a dispatcher that checks for connection and when it detects connection, it tries to poll data. Otherwise, it will halt and sleep to allow for background tasks to occur in hopes of finding a connection later on.
+
+```kotlin
+private fun startPollingForData() {
+  pollingJob = viewModelScope.launch(Dispatchers.IO) {   // I/O dispatcher
+    while (isActive) {
+      if (!isNetworkAvailable()) {
+        delay(pollingIntervalMillis * 2)
+        continue
+      }
+
+      val events = GlobalData.nearbyEvents
+      if (events.isNotEmpty()) {
+        val markers = processMarkersInBackground(events)
+        withContext(Dispatchers.Main) {
+          nearbyEvents.clear()
+          nearbyEvents.addAll(events)
+          _eventMarkers.value = markers
+          stopPolling()
+        }
+      }
+      delay(pollingIntervalMillis)
+    }
+  }
+}
+```
+
+* **Combining Multiple Dispatchers in One Coroutine**
+
+Instead of launching multiple coroutines, we keep a single structured coroutine and switch contexts as needed:
+- Use Default for CPU-bound preparation.
+- Use IO for disk or network writes.
+- Return to Main for UI updates.
+
+This linear flow makes error handling and cancellation easier: a thrown exception in any block will bubble up to the parent launch, and cancellation (via job cancellation) will stop all subsequent work.
+
+Multithreading is also utilized in other screens such as the Home view and the Chatbot in order to help render faster and make UI interaction seamless. Along with asynchronous fetching of data performed in the Default dispatcher, these strategies are aimed at improving performance by allowing parallelization of concerns while respecting atomicity and basic changes.
+
+## Android (Flutter)
+
+In our Flutter application, we implemented logical multithreading strategies through the use of Futures combined with async/await to handle time-consuming operations without blocking the main thread. This strategy was key to ensuring a smooth user experience, especially on screens that load multiple external resources.
+
+* **Asynchronous Execution with Futures**
+
+We used Futures to perform tasks such as fetching events from Firestore, retrieving user profiles and locations, and reading from local storage (Hive). These tasks were initiated in initState() or other pre-rendering functions, and resolved asynchronously without freezing the UI thread.
+
+This approach follows Dart’s standard concurrency model, where Futures do not create real new threads but allow the operation to resume when the main thread is idle. 
+
+* **Preventing Main Thread Blocking**
+
+To avoid blocking the main thread or causing lags, all network access and local read logic was moved outside the build() method. Instead, we used asynchronous functions in initState() that updated the state (setState) only when the necessary data was fully loaded. This allowed the user interface to remain fluid and interactive even while background tasks were still completing.
+
+* **Parallel Asynchronous Data Fetching** 
+
+In more complex views like the EventDetailScreen, we strategically launched multiple Futures in parallel (e.g., fetching event details, category information, skills, and location data simultaneously). This parallel fetching reduced total load time and prevented bottlenecks by not waiting for each data source sequentially.
+
+We organized these operations using multiple FutureBuilder widgets within the layout, each independently resolving its corresponding data. This approach simulated concurrent behavior, providing a faster and more dynamic user experience without blocking the UI.
+
+Although we did not use true multithreading like Isolates, applying logical multithreading strategies with Futures worked really well for our app. It helped keep everything smooth and responsive, without blocking the interface. Since our app interacts with different data sources and needs to react fast for a better user experience, using Futures correctly made a big difference. Thanks to this approach, we were able to manage concurrency in a simple and effective way, without making the code more complicated than necessary.
+
+---
+# **6. Implemented Features**
+
+* **Use of a phone sensor (GPS)**
+
+We implemented location-based features using the device's GPS sensor. This is used to display the position of available events on a map, allowing users to view and navigate to event venues based on their current physical location.
+
+* **Type 2 Question Answering (Recommendation System)**
+
+The app recommends events to users based on their interests. These interests are inferred from the categories the user interacts with the most (e.g., events they attend, like, or explore), enabling personalized suggestions that go beyond simple keyword filtering.
+
+* **Context-Aware Functionality – “Nearby Events”**
+
+On the home screen, we integrated a “Nearby Events” section that dynamically shows events close to the user’s real-time location. This enhances user experience by providing context-relevant results based on where they are.
+
+* **Smart Feature – Chatbot Integration**
+
+Interacting with the in-app AI assistant should feel intuitive and reliable, and this feature ensures users always know whether the assistant is online and responsive. Designed to prevent confusion or frustration, the system shows a real-time status indicator—green when online and red when offline—and disables the message input when the user is disconnected. This is part of ECS - Chatbot, which also includes a placeholder message explaining the AI’s unavailability during offline periods. By clearly communicating connectivity status and preventing failed actions, the feature builds trust and sets accurate user expectations, which is critical for maintaining engagement with AI features.
+
+* **User Authentication**
+
+Authentication was implemented through the Sign Up and Sign In flows. During Sign Up, form validation ensures email format, password matching, and user-type selection. Firebase Authentication handles the secure user creation and login process.
+
+* **Use of External Services**
+
+The map view uses the Google Maps API to display event locations interactively. This integration supports geolocation, map rendering, and marker placement for each event based on coordinates retrieved from Firestore.
+
+* **Event Detail**
+
+Implemented a fully responsive and data-driven event detail screen. This view fetches event data dynamically from Firebase Firestore based on the selected event name and displays comprehensive information including the event’s name, description, category, location, cost, date, skills involved, and speakers. The user interface was structured using reusable components such as information cards, form fields, and conditional sections. Loading states were handled gracefully with visual indicators to maintain a smooth and responsive experience during data fetching or offline operation. Null values and missing information were managed through default placeholders, ensuring the stability and consistency of the screen. The design prioritized modularity to maintain coherent styles and layouts across different parts of the application, while responsive elements and scrollable containers were implemented to adapt seamlessly to different screen sizes, enhancing overall usability.
+
+* **Skills Preferences**
+
+Implemented the interests selection screen, which allows users to choose up to three skills they are interested in during the registration process. This view is built using a dynamic grid layout that loads the available skills from Firebase Firestore. Users can tap on skill cards to select or deselect their interests, with visual feedback and selection state managed through Jetpack Compose’s stateful components. Selected skills are cached temporarily in memory (RegistrationCache) to support continuity in the multi-step registration flow. The final submission includes real-time validation of network availability, ensuring that user data is only sent to Firebase when a stable connection is present. This enhances UX by preventing data loss and improving user trust in the process.
+
+* **Profile**
+
+Accessing personal information is a core part of any event platform, and making user profiles available offline ensures that users always have access to their basic details (even without internet) enhancing usability, particularly for users in low-connectivity scenarios or those who frequently check their data while commuting. In the Kotlin implementation, the feature uses an LRU (Least Recently Used) caching strategy to store the most recently viewed profile data in memory, allowing the app to display cached information along with a placeholder that communicates the loss of connectivity when offline. Meanwhile, in the Flutter implementation, Hive (a local storage solution) is used to persistently store the user's basic profile information, including full name, headline, followers and following count, and description, ensuring that this data remains available even if the app is closed or the device is restarted. The profile picture is managed separately using cached_network_image, which caches the image locally after it is first downloaded; if the user loses connectivity, the app retrieves the profile data from Hive and loads the cached profile picture if available, otherwise showing a default placeholder image. Implemented as part of ECS – Profile, this system strengthens both performance and user trust by ensuring that essential information remains accessible under all circumstances, whether through in-memory caching (Kotlin) or persistent local storage and image caching (Flutter).
+
+* **Search Events**
+
+Helping users discover new opportunities is one of the app’s primary goals, and this feature ensures that users can still see a set of events even when they lose connectivity. It’s especially useful in dynamic environments like universities, where users may frequently switch between strong and weak signals. Implemented as part of ECS - SearchEvents, the app stores the first five events loaded during an online session using local storage. These events are then available offline, offering quick previews without requiring a connection. If users try to fetch more results without internet, a clearly styled placeholder with a WiFi-off icon appears. This makes the system resilient and user-friendly, while also reinforcing transparent communication around app limitations.
+
+* **My Events**
+
+Users expect to access their event history and upcoming plans regardless of their network status—especially if they’re preparing for an event or reviewing past participation. To support this, the ECS - MyEvents feature caches all user-related events (created, upcoming, and past) for offline access. Using local storage with Room, the app ensures that users can view their event timeline anytime. If connectivity is lost, the screen still displays stored data, along with a placeholder to indicate that live updates are unavailable. This approach not only improves reliability but also reinforces the app’s role as a dependable tool for managing one’s professional or academic event life.
+
+---
+
+# **7. Ethics Video**
+
+You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/ohwTL_RDmtg) directly.
+
+[![Ethics Video - Sprint 3](https://img.youtube.com/vi/ohwTL_RDmtg/0.jpg)](https://youtu.be/ohwTL_RDmtg)
+
+---
+
+# **8. Contributions per Team Member**
+
+1. **Daniela Camacho**
+
+  - **Final Deliverable**
+
+    - **Strategies**
+      - Local Storage with Hive
+      - Image Caching
+      - Multithreading
+      - Connectivity Utilities
+
+    - **Connectivity Utilities**
+       - Integrated the `connectivity_plus` package for consistent, real-time online/offline detection.
+       - Implemented a connectivity utility to manage network state and allow all views to adapt their data sources and UI instantly as connectivity 
+       changes.
+
+  - **Local Storage with Hive Boxes**
+    - Implemented local data persistence using Hive boxes for events, categories, and essential data.
+    - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
+
+   - **Home View**
+     - Developed the Home screen with three main sections: Upcoming Events, Nearby Events, and You Might Like Events.
+     - Added a top bar with search, location selector, and event categories.
+     - Integrated Hive-based local storage to support offline access and data persistence.
+     - Fetched events from Firebase when online; loaded from local storage when offline.
+     - Added resilient UI states with loading placeholders and connectivity-aware fallbacks.
+     - Used a connectivity listener to automatically switch between online and offline strategies.
+
+  - **Categories Filter View**
+     - Developed the filter view for event discovery by category, free/paid status, and sorting.
+     - Integrated Hive local storage to support offline category filtering.
+     - Fetched all categories when online; showed only locally available categories when offline.
+     - Enhanced the UI with loading placeholders and offline-aware states.
+     - Used a connectivity listener to adapt data source and UI in real time.
+
+  - **Map View**
+     - Developed the map view with Google Maps API, displaying event locations with interactive markers and a list of event cards below.
+     - Supported offline mode by showing up to five locally stored events and a static map image with markers.
+     - Added loading indicators and offline fallbacks for robust usability.
+     - Used a connectivity listener to switch between online and offline map strategies as the network status changes.
+
+    - **Ethics Video**
+       - Prepared slides
+       - Recorded the introduction and social impact slides
+
+
+     
+2. **Juan Manuel Jáuregui**
+
+  - **Final Deliverable**
+      - **Strategies**
+       - Local Storage
+       - Cache
+       - ECS
+       - Multithreading
+
+     - **Search Events View**
+       - Designed and implemented the event discovery screen using Jetpack Compose, incorporating filters for search, type, category, location, date, and skill.
+       - Integrated pagination with functionality to load events in batches of 3 for smoother performance.
+       - Implemented ECS caching strategy that stores the first 5 events in local Room database for offline access.
+       - Added resilient UI states including loading placeholders and a connectivity-aware fallback when the user is offline.
+       - Ensured user feedback when no data is available due to connectivity issues or empty filters.
+
+     - **My Events View**
+       - Developed the “My Events” screen to organize events into three categories: upcoming, previous, and created-by-me.
+       - Implemented Firebase and Room integration to support online and offline viewing of all user-related events.
+       - Implemented UI placeholders and messaging to inform the user when there is no connection or no events to display.
+       - Ensured ECS compliance by storing and retrieving all relevant events based on network state.
+
+     - **Profile View**
+       - Enhanced the user profile screen to support offline accessibility through LRU cache storage.
+       - Implemented a system that retrieves and caches user data locally, allowing for fast access and availability without internet.
+       - Integrated visual feedback with placeholders when the user is offline and profile data cannot be updated.
+       - Strengthened user trust and consistency by showing the most recent cached version while preventing network-dependent crashes.
+
+     - **ChatBot View**
+       - Designed the floating chatbot button and interaction panel following MVVM architecture.
+       - Implemented visual indicators (green for online, red for offline) to inform users of AI availability in real-time.
+       - Disabled input when offline and displayed a message placeholder to prevent message sending errors and set clear expectations.
+       - Contributed to a smooth user experience by tightly coupling connectivity detection with UI responsiveness.Strengthened user trust and consistency by showing the most recent cached version while preventing network-dependent crashes.
+       - Fully aligned with ECS strategy by handling user interaction in both online and offline contexts, enhancing trust in app reliability.
+
+    - **Eventual Connectivity Strategy (ECS)**
+       - **ECS4**: Offline User Profile Caching and Placeholder Handling.
+       - **ECS5**: SearchEvents Offline Access and Placeholder Feedback
+       - **ECS6**: MyEvents Offline Synchronization and Placeholder Feedback
+       - **ECS7**: Chatbot Offline Indicator and Input Blocking
+
+     - **Connectivity Observer**
+       - Incorporated `Connectivity Observer` for network handling across the application.
+
+     - **Documentation & ECS Reporting**
+       - Authored Markdown-based ECS tables for project wiki.
+       - Described system behavior, storage types, caching, and justifications in structured ECS reports.
+       - Described LRU caching strategy
+       - Described Room database local storage strategy
+
+     - **Ethics Video**
+       - Prepared slides
+       - Recorded the introduction and social impact slides
+
+3. **María Camila Luna**
+
+   - **Final Deliverable**
+     - **Strategies**
+       - Local Storage
+       - Cache
+       - ECS
+       - Multithreading
+     - **Event Detail View**
+       - Implemented the complete event detail screen using Jetpack Compose.
+       - Retrieved and resolved Firestore references (category, location, skills, attendees).
+       - Displayed event metadata including name, cost, description, image, date, and speaker.
+       - Managed loading state and graceful UI fallback for null or incomplete data.
+
+     - **Interests Selection View (Skills View)**
+       - Developed the interactive skill selection screen as part of the registration flow.
+       - Used `LazyVerticalGrid` for rendering dynamic skill cards.
+       - Managed user selections with Compose state and visually reflected selection states.
+       - Temporarily cached selected skills using `RegistrationCache` for continuity.
+       - Added network validation before finalizing registration to prevent backend errors.
+
+     - **Eventual Connectivity Strategy (ECS)**
+       - **ECS1**: Offline event creation using `SharedPreferences` and background sync logic in `OfflineEventManager`.
+       - **ECS2**: In-memory draft caching for registration forms using `RegistrationCache` (partial ECS).
+       - **ECS3**: Defensive ECS tactic in the interests selection view that blocks submission when offline and provides user feedback.
+
+     - **Login & Registration Flow Enhancements**
+       - Integrated `SharedPreferences` to persist login state and credentials when "Remember Me" is active.
+       - Added real-time internet checks to prevent login and registration when offline.
+       - Helped structure `AuthViewModel` to manage user state, Firebase Auth, and Firestore writes.
+
+     - **Connectivity Utilities**
+       - Incorporated `NetworkUtils` for consistent online/offline detection throughout the app.
+
+     - **Documentation & ECS Reporting**
+       - Authored Markdown-based ECS tables for project wiki.
+       - Described system behavior, storage types, caching, and justifications in structured ECS reports.
+
+     - **Ethics Video**
+       - Recorded the security ethical implications of our app
+
+4. **Juana Morales**
+
+  - **Final Deliverable**
+
+     - **Strategies**
+       - Local Storage with Hive
+       - Image Caching
+       - Multithreading
+       - Connectivity Utilities
+
+     - **Connectivity Utilities**
+       - Integrated the "connectivity_plus" package for consistent, real-time online/offline detection.
+       - Implemented a connectivity utility to manage network state and allow all views to adapt their data sources and UI instantly as connectivity 
+       changes.
+
+     - **Local Storage with Hive Boxes**
+       - Implemented local data persistence using Hive boxes for events, categories, and essential data.
+       - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
+
+     - **Sign Up & Sign In (Auth)**
+       - Integrated `SharedPreferences` to persist login state and credentials.
+       - Helped structure `Auth_controller` to manage user state, Firebase Auth, and Firestore writes.
+       - _checkLoginStatus() has been added, which checks if there is a userId saved locally with SharedPreferences to decide whether to send directly to Home or SignIn.
+       - The local storage service was created to implement the saveUserId, getUserId, and clearUserId methods and centralize local storage management in an orderly and reusable manner.
+       - The SplashScreen logic, which checks SharedPreferences, was implemented as initialRoute in main.dart.
+
+     - **Selected Categories**
+       - Implement view.
+
+     - **Create Event**
+       - Enabled offline event creation using local draft saving via Hive.
+       - Designed a mechanism to auto-recover partially filled event forms upon screen reload after connectivity loss.
+       - Added conditional UI rendering to disable the "Create Event" button when offline and show a corresponding banner.
+       - Ensured deferred upload of locally saved events using a connectivity check upon app resume.
+
+     - **Event Detail**
+       - Implemented full offline support by retrieving event, category, location, and host data from local storage when internet is unavailable.
+       - Added fallback image rendering using `CachedNetworkImage `with thumbnail support for faster offline loading.
+       - Applied Hive-based caching for host profile and category data to ensure seamless viewing experience in offline mode.
+       - Managed internet connectivity detection using `Connectivity().onConnectivityChanged` and dynamically adjusted UI and functionality accordingly.
+
+     - **Ethics Video**
+       - Prepared slides.
+       - Recorded teamwork ethical implications.
+
+     - **Eventual Connectivity Strategy (ECS)**
+       - **ECS11**: Persistent Login with SharedPreferences.
+       - **ECS12**: Viewing Event Details with Offline Caching and Fallback.
+       - **ECS13**: Create Event with Offline Draft Saving and Synchronization.
+
+5. **Nicolás Rincón**
+
+  - **Final Deliverable**
+
+    - **Strategies**
+      - Local Storage with Room
+      - Image Caching
+      - Multithreading
+      - Connectivity Utilities
+
+    - **Connectivity Utilities**
+       - Integrated the network detection mechanism in Kotlin Home and Map views (and subviews).
+       - Implemented a concurrent polling mechanism to fetch for data based on network availability.
+
+  - **Local Storage with Room**
+    - Implemented local data persistence using Room local database for events and categories.
+    - Used a repository pattern to abstract Room operations, ensuring seamless offline access and data consistency.
+
+   - **Home View**
+     - Developed the Home screen with three main sections: Upcoming Events, Nearby Events, and You Might Like Events.
+     - Added a top bar with search, location selector, and event categories.
+     - Integrated Room-based local storage to support offline access and data persistence.
+     - Fetched events from Firebase when online; loaded from local storage when offline.
+     - Added resilient UI states with loading placeholders and connectivity-aware fallbacks.
+
+  - **GlobalData**
+     - Created the shared GlobalData object as per Professor Vivian's suggestion.
+     - Added shared reference to events on Home accessible from GlobalData instance object.
+
+  - **Map View**
+     - Developed the map view with Google Maps API, displaying event locations with interactive markers and a list of event cards below.
+     - Supported offline mode by preserving core functionalities of the view when data is loaded from cache previously.
+     - Added loading indicators and offline fallbacks for robust usability.
+     - Incorporated the polling mechanism to fetch data when connectivity is restablished in order to complete markers on the map.
+
+    - **Ethics Video**
+       - Prepared slides
+       - Recorded the conclusion slide
+       - Uploaded final video to YouTube and GitHub wiki
+    
+
+6. **Andrés Felipe Pérez**
+  
+   - **Final Deliverable**
+     - **Strategies**
+        - Local Storage with Hive
+        - Image Caching
+        - Multithreading
+        - Connectivity Utilities
+
+     - **Connectivity Utilities**
+        - Integrated the `connectivity_plus` package for consistent, real-time online/offline detection.
+        - Implemented a connectivity utility to manage network state and allow all views to adapt their data sources and UI instantly as connectivity 
+           changes.
+      
+     - **Local Storage with Hive Boxes**
+        - Implemented local data persistence using Hive boxes for events, categories, profiles,  and essential data.
+        - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
+
+
+     - **Search Events View**
+       - Designed and implemented the event discovery screen, incorporating filters for search, type, category, location, date, and skill.
+       - Implemented ECS local storage strategy that stores the first 5 events in Hive boxes for offline access.
+       - Added resilient UI states including loading placeholders and a connectivity-aware fallback when the user is offline.
+       - Ensured user feedback when no data is available due to connectivity issues or empty filters.
+
+     - **My Events View**
+       - Developed the “My Events” screen to organize events into three categories: upcoming, previous, and created-by-me.
+       - Implemented Firebase and Hive integration to support online and offline viewing of all user-related events.
+       - Implemented UI placeholders and messaging to inform the user when there is no connection or no events to display.
+       - Ensured ECS compliance by storing and retrieving all relevant events based on network state.
+
+     - **Profile View**
+       - Enhanced the user profile screen to support offline accessibility through Hive (local storage) and cacheNetworkImage for user image.
+       - Implemented a system that retrieves and saves user data locally, allowing for fast access and availability without internet.
+       - Integrated visual feedback with placeholders when the user is offline and profile data cannot be updated.
+
+     - **ChatBot View**
+       - Implemented visual indicators (green for online, red for offline) to inform users of AI availability in real-time.
+       - Disabled input when offline and displayed a message placeholder to prevent message sending errors and set clear expectations.
+       - Fully aligned with ECS strategy by handling user interaction in both online and offline contexts, enhancing trust in app reliability.
+
+    - **Eventual Connectivity Strategy (ECS)**
+       - **ECS5**: Offline User Profile Caching and Placeholder Handling (Flutter).
+       - **ECS6**: SearchEvents Offline Access and Placeholder Feedback
+       - **ECS7**: MyEvents Offline Synchronization and Placeholder Feedback
+       - **ECS8**: Chatbot Offline Indicator and Input Blocking
+       - **ECS14**: Detail Event access and Booking button management during offline mode
+
+
+     - **Documentation & ECS Reporting**
+       - Described system behavior, storage types, caching, and justifications in structured ECS reports.
+       - Described the cacheNetworkImage strategy
+       - Contributed to describe Hive local storage strategy.
+
+     - **Ethics Video**
+       - Prepared slides
+       - Recorded the environmental impact slides
+
+
+    
