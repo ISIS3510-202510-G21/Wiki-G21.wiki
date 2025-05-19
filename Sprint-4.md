@@ -4,7 +4,6 @@
     - [MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos1---micro-optimization-strategies-myevents-view)
     - [MOS2 - Micro-optimization Strategies: Profile View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos2---micro-optimization-strategies-profile-view)
     - [MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos3---micro-optimization-strategies-searchevents-view)
-    - [MOS4 - Micro-optimization Strategies: ChatBot View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4/_edit#mos4---micro-optimization-strategies-chatbot-view)
 
 3. [**Business Questions**](#3-business-questions)
     - [Type 1](#type-1)
@@ -163,22 +162,6 @@ Each of these micro-optimizations was implemented with a clear performance goal 
 **4.2 Memory Usage**
 
 ## MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)
-### 1. Context Overview
-### 2. Profiling Before Optimization
-
-**2.1 Performance – Flutter Frames**
-
-**2.2 Memory Usage**
-
-### 3. Micro-Optimization Strategy
-
-### 4. Profiling After Optimization
-
-**4.1 Performance – Flutter Frames**
-
-**4.2 Memory Usage**
-
-## MOS4 - Micro-optimization Strategies: ChatBot View (Flutter)
 ### 1. Context Overview
 ### 2. Profiling Before Optimization
 
