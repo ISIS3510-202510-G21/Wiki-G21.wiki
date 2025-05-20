@@ -66,11 +66,10 @@ The optimization strategy focused on improving rendering efficiency, decoupling 
 
 - **Const Keyword Usage:** Static components across the MyEvents view, including section titles and internal widget paddings, were converted to const widgets wherever possible. This allows Flutter’s engine to recognize and reuse widget instances efficiently, cutting down on layout computation and memory churn during rebuilds.
 
-- **Callback Separation:** Navigation to the EventDetailScreen and deletion logic (via removeEventFromProfile) were externalized from the card widget and passed into the EventCard as VoidCallback parameters. This aligns with clean architecture principles and ensures the UI layer remains focused solely on rendering, while logic is handled at a higher level.
+- **Callback Separation:** Navigation to the EventDetailScreen and deletion logic (via _navigateToDetail and _handleDelete) were externalized from the card widget and passed into the EventCard as VoidCallback parameters. This aligns with clean architecture principles and ensures the UI layer remains focused solely on rendering, while logic is handled at a higher level.
 
-- **Image Handling Improvement:** While the app already used CachedNetworkImage, the configuration was moved into the EventCard and wrapped with clearer error and loading placeholders, ensuring predictable image behavior and better handling of image caching limits.
 
-**Code Before Optimization**
+**Before Optimization**
 
 Below is a snippet of the original unoptimized widget code. The method contained complex logic, from UI layout to backend interaction and routing:
 
@@ -81,14 +80,22 @@ Below is a snippet of the original unoptimized widget code. The method contained
 
 This tightly coupled layout embedded navigation, deletion logic, and asynchronous operations in the same method that rendered the visual card, making it difficult to test and profile independently. Additionally, every call to setState() in this method potentially triggered a full rebuild of the entire event list, adding to rendering latency.
 
-**Code After Optimization**                                                                                                                            
+**After Optimization**                                                                                                                            
 
 The improved implementation encapsulates each event’s UI in a reusable widget named EventCard. This modularization improves UI clarity, simplifies state management, and leverages Flutter’s rendering optimizations:
+
+- EventCart
 
 ![image](https://github.com/user-attachments/assets/765bf41e-6e71-4fe1-8404-5db25ed78b61)
 ![image](https://github.com/user-attachments/assets/3ce2a181-6c15-47f9-ab54-360e9c36e091)
 
+- _handleDelete and _navigateToDetail
+
+![image](https://github.com/user-attachments/assets/061300bf-03b4-43b1-8243-468a8f98f814)
+
+
 And its usage inside _buildListView():
+
 ![image](https://github.com/user-attachments/assets/524cf01e-f57e-4f61-98d2-3c1957d0a1c6)
 
 
