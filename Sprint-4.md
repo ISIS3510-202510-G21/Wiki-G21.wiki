@@ -395,11 +395,10 @@ The logic was revised to clear or reassign these lists only when necessary. For 
 
    ![image](https://github.com/user-attachments/assets/3d837a81-4b0a-4da5-8044-bf45c9ddd54b)
 
- - Functions like applyFiltersOffline() and applySearchFilter()
+ - Functions like applyFiltersOffline()
  
    ![image](https://github.com/user-attachments/assets/a41ec5ba-5795-436b-9324-f6564d594aff)
 
-   ![image](https://github.com/user-attachments/assets/e05f6666-b7b0-45a9-b841-3863b0b3aa67)
 
  - Inside initHiveAndLoad()
    
@@ -412,11 +411,10 @@ The logic was revised to clear or reassign these lists only when necessary. For 
    ![image](https://github.com/user-attachments/assets/de967636-e2ca-4269-9f1a-53367fd359bb)
  
 
- - During filtering (functions like applyFiltersOffline() or applySearchFilter())
+ - During filtering (functions like applyFiltersOffline())
 
    ![image](https://github.com/user-attachments/assets/de060b15-e811-4a55-ba2f-1c0123599559)
 
-   ![image](https://github.com/user-attachments/assets/604130f9-1ce8-4128-9a8b-3523d35c6a3e)
 
  
  - Inside initHiveAndLoad() when assigning event lists offline
