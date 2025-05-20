@@ -35,21 +35,29 @@
 # **1. GrowHub Value Proposition**
 
 # **2. Micro-optimization Strategies**
+
 ## MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)
+
 ### 1. Context Overview
+
 The MyEventsPage view in GrowHub is designed to provide users with categorized access to their events, specifically separating them into Upcoming Events, Previous Events, and Created by Me (only for users who are not of type Attendee). The screen integrates both online and offline functionalities: in online mode, it retrieves data using a StreamBuilder to listen for real-time updates from Firestore; in offline mode, it uses the Hive local storage engine to load cached data associated with the user's ID. The view handles connection status dynamically via connectivity_plus, switching between data sources depending on network availability. Visually, the screen is structured using a scrollable ListView that renders event cards for each category. These cards rely on CachedNetworkImage for efficient image rendering with a custom CacheManager. Given the volume of nested widgets and asynchronous data operations, this view is a prime candidate for evaluating memory consumption and UI rendering performance in the context of mobile micro-optimizations.
 
 ### 2. Profiling Before Optimization
 
 **2.1 Performance – Flutter Frames**
+
 ![image](https://github.com/user-attachments/assets/6e4d0a26-bb34-4697-b0b7-d77706608624)
+
 Before implementing any micro-optimization strategy, Flutter DevTools was used to analyze the performance of the MyEvents view. When navigating from the Home view to this view, several rendering frames were detected that exceeded the 16-millisecond threshold required to maintain a smooth 60 FPS experience. These slow frames, shown in red as Jank frames, reveal performance bottlenecks in the rendering pipeline, likely caused by heavy widget rebuilds or synchronous loads such as image rendering and complex layout structures inside the ListView. In addition, considerable fluctuations were observed in both UI and raster processing times. This suggests that it is necessary to reduce UI complexity and avoid unnecessary rebuilding of heavy widgets like those built in the buildEventCard() method.
 
 **2.2 Memory Usage**
+
 ![image](https://github.com/user-attachments/assets/7d915763-3fef-45c1-b4b8-196d46de37c0)
+
 In the memory analysis, also performed with Flutter DevTools, frequent Garbage Collection (GC) events were detected, marked with blue dots on the chart. Although overall memory usage remained relatively stable, the presence of multiple GC events suggests that there were spikes in memory allocation, possibly caused by constant loading and disposal of large widgets, images, and data structures associated with the dynamic event list. The absence of a sustained memory growth pattern suggests that there are no obvious memory leaks. However, the analysis shows a pattern of intense memory use that could be optimized by reusing widgets, implementing lazy loading for items, and managing cache more efficiently to avoid repeated loading.
 
 ### 3. Micro-Optimization Strategy
+
 After evaluating the performance of the MyEvents view using Flutter DevTools, several issues were identified that indicated the need for targeted micro-optimizations. Specifically, the initial profiling revealed sporadic spikes in memory usage and noticeable frame rate drops immediately upon navigation from the Home view to the MyEvents screen. These symptoms pointed to performance bottlenecks caused by excessive widget rebuilding, high UI complexity, and the tight coupling of data fetching, state management, and UI rendering within the same widget structure.
 
 The optimization strategy focused on improving rendering efficiency, decoupling widget logic, and reducing rebuild overheads to enhance responsiveness and user experience. The following key actions were implemented:
@@ -65,6 +73,7 @@ The optimization strategy focused on improving rendering efficiency, decoupling 
 **Code Before Optimization**
 
 Below is a snippet of the original unoptimized widget code. The method contained complex logic, from UI layout to backend interaction and routing:
+
 ![image](https://github.com/user-attachments/assets/595bff9c-3943-455b-b5b9-4e50544e2dd4)
 ![image](https://github.com/user-attachments/assets/2756aed9-0442-4f26-8e0c-866528e71b20)
 ![image](https://github.com/user-attachments/assets/6f073ac2-ebb9-46fe-bfe1-735f7b6801f1)
@@ -75,6 +84,7 @@ This tightly coupled layout embedded navigation, deletion logic, and asynchronou
 **Code After Optimization**                                                                                                                            
 
 The improved implementation encapsulates each event’s UI in a reusable widget named EventCard. This modularization improves UI clarity, simplifies state management, and leverages Flutter’s rendering optimizations:
+
 ![image](https://github.com/user-attachments/assets/765bf41e-6e71-4fe1-8404-5db25ed78b61)
 ![image](https://github.com/user-attachments/assets/3ce2a181-6c15-47f9-ab54-360e9c36e091)
 
@@ -104,7 +114,9 @@ Nueva captura del Memory Chart.
 Análisis comparativo: reducción de uso o estabilidad en situaciones similares.
 
 ## MOS2 - Micro-optimization Strategies: Profile View (Flutter)
+
 ### 1. Context Overview
+
 The ProfileView is a central component of the GrowHub application, designed to allow users to access, view, and manage their personal profile information. It plays a key role in user identity, engagement, and trust within the platform. Through this view, users can see their profile picture, full name, professional headline, description, number of followers and following, and their selected interests. These details are essential for networking and professional visibility, particularly in a skill-development ecosystem.
 
 The screen is designed to support both online and offline modes, ensuring that users can access their most relevant profile information even in conditions of poor or no connectivity. This is achieved through persistent local storage using Hive for textual data and CachedNetworkImage for profile images, with placeholder support when connectivity is lost.
@@ -114,18 +126,23 @@ Given the rich content and the dynamic data loading from both Firestore and loca
 ### 2. Profiling Before Optimization
 
 **2.1 Performance – Flutter Frames**
+
 ![image](https://github.com/user-attachments/assets/bc546ea2-46a6-421f-bfe9-85c0654a6bef)
+
 During the first evaluation of the ProfileView screen, the Flutter DevTools were used to measure the UI performance using the Flutter Frames monitor. In the observed flow, which simulates the user moving from the home screen to the profile screen, multiple jank frames (marked in red) were recorded, especially between frames 513 and 525. These frames took longer than 16 milliseconds to render, with peaks close to 27 milliseconds. This shows that building and displaying the UI in this screen causes delays during certain moments.
 
 The time spent on UI and raster (drawing) shows that some heavy operations are happening during rendering. This may be caused by loading the profile image and building the interests section with many FutureBuilder calls. These asynchronous tasks are necessary for online data, but they are not separated from the UI rendering, which causes short freezes (jank), especially on devices with fewer resources or slow networks. Also, the use of many repeated FutureBuilder widgets for loading each interest causes extra rebuilding, making scrolling and navigation less smooth.
 
 **2.2 Memory Usage**
+
 ![image](https://github.com/user-attachments/assets/aa675865-356f-48d8-873e-bf657847ba88)
+
 The memory chart shows a stable general memory usage, with Dart/Flutter memory around 100 MB. However, several GC VM (garbage collection) events (blue dots) happened while using the screen. This means that the app is not leaking memory, but the way data is managed can still be improved to lower the pressure on memory.
 
 A possible reason for the memory use is loading the profile picture using CachedNetworkImage. If caching is not controlled well, the image stays in memory for a long time. Also, combining CircleAvatar, ClipOval, and CachedNetworkImage adds extra rendering steps, which cost more in performance. Another point is the list of interests. Each interest is shown using a separate FutureBuilder, which creates many short-lived objects and can cause memory fragmentation. This increases how often the app has to clean memory (garbage collection).
 
 ### 3. Micro-Optimization Strategy
+
 To improve the performance and responsiveness of the ProfileView, several micro-optimizations were implemented. These optimizations were guided by the profiling data collected using Flutter DevTools and focused on improving both rendering performance and memory efficiency. The changes were validated through before-and-after snapshots and careful analysis of performance metrics.
 
 The first optimization focused on removing unnecessary setState() calls inside the listen method of the stream returned by getProfileByUserId(). Originally, the state was being updated immediately upon every profile stream emission, regardless of whether there were actual differences in the values. This resulted in unnecessary widget rebuilds. The updated code includes a condition that checks if the new profile differs from the current state before calling setState(), reducing redundant rebuilds and conserving rendering resources.
@@ -221,6 +238,7 @@ Each of these micro-optimizations was implemented with a clear performance goal 
 **4.2 Memory Usage**
 
 ## MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)
+
 ### 1. Context Overview
 
 The SearchEventView is a core interface of the GrowHub mobile application, enabling users to explore, filter, and search for events aligned with their interests, skills, and schedules. It offers a multi-dimensional filtering experience, including filters by event type (free/paid), category, skill, location type, and date range. Additionally, it provides a dynamic search bar and loads results in real time using the EventCard component.
