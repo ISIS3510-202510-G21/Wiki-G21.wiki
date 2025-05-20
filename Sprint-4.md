@@ -274,6 +274,161 @@ The fact that the RSS (Resident Set Size) line does not go down after the GC cyc
 
 ### 3. Micro-Optimization Strategy
 
+To address the performance degradation observed in the SearchEventView, several micro-optimization strategies were implemented. These were guided by the profiling insights obtained from Flutter DevTools, particularly frame rendering delays and excessive memory usage. The optimizations focused on asynchronous data loading, filtering logic separation, widget rebuild control, and manual memory management. Below is a breakdown of each optimization and its validation through targeted code refactoring and profiling snapshots.
+
+**1. Optimization of Asynchronous Data Loading in initHiveAndLoad()**
+
+The initHiveAndLoad() method was originally designed to retrieve all relevant datasets—including events, categories, skills, and locations—during both 
+online and offline modes. While a first level of optimization had already been implemented (e.g., restricting cached events to five via take(5) in 
+offline mode), the method still contained opportunities for further refinement to improve performance and memory efficiency.
+
+In particular, the logic assigned entire lists such as allEvents and filteredEvents directly within setState() without verifying whether the data had 
+actually changed. This led to unnecessary widget tree rebuilds, even when the visual content remained the same. Furthermore, both allEvents and 
+filteredEvents were pointing to the same list, effectively duplicating the memory footprint for no added benefit. Temporary lists like localCategories, 
+localSkills, and localLocations were also retained in memory beyond their usage scope, increasing long-term memory pressure as observed in the Flutter 
+DevTools memory chart.
+
+To address these issues, the logic was updated to include the following enhancements:
+
+  - A conditional comparison was added to ensure setState() is only invoked when there is a meaningful change in data.
+
+  - The assignment of filteredEvents is now deferred until filters are actually applied, avoiding duplicate memory references.
+
+  - Temporary lists such as localCategories and localSkills are explicitly cleared (.clear() or reassigned as empty) once their purpose is fulfilled.
+
+  - Sorting and cache-saving operations are performed entirely outside of setState(), maintaining a clean separation between data preparation and UI 
+    updates.
+
+**Before Optimization:**
+
+![image](https://github.com/user-attachments/assets/45559fde-dbb9-4388-9d2e-ab176fbe1e65)
+
+**After Optimization:**
+
+![image](https://github.com/user-attachments/assets/ba94d7de-a327-42e1-b70f-e1e71f930f37)
+
+This revised approach leads to fewer rebuilds, reduced memory duplication, and a more efficient use of stateful resources
+
+
+**2. Isolation of Filtering Logic Outside setState() and build()**
+
+Initially, the view's filter logic was embedded directly within UI callbacks, such as the onChanged method of the search TextField. Every user interaction triggered an immediate call to setState() and recomputation of the filtered list. This introduced a strong coupling between logic and UI, degrading performance due to repeated and often unnecessary rebuilds. Additionally, it blurred separation of concerns, making the codebase harder to maintain.
+
+The filtering logic was extracted into dedicated functions (applyFilters, applyFiltersOffline, and applySearchFilter) that now encapsulate the computation. These functions perform comparisons and only trigger a rebuild when the resulting list differs from the current state.
+
+**Before Optimization:**
+
+![image](https://github.com/user-attachments/assets/f047f9de-925f-4cd3-909c-0cefc5c03c86)
+
+
+**After Optimization:**
+
+![image](https://github.com/user-attachments/assets/43b33daa-3a21-4108-8a8f-6bcfc6dd43a2)
+
+![image](https://github.com/user-attachments/assets/69e4ae34-7ae0-4500-9102-336eaeafc82f)
+
+This decoupling not only improves performance but also aligns with clean architecture principles, enabling better testability and reducing side effects from UI-driven logic.
+
+
+**3. Proper Use of const and Immutable Structures**
+
+In the SearchEventView screen, the widget tree includes many static elements such as Text, SizedBox, and DropdownMenuItem. If these are not declared as constant using const, they can be rebuilt every time the screen redraws. This increases the rendering work and can make the screen slower, especially in complex layouts with repeated elements like filter dropdowns.
+
+However, this micro-optimization is already correctly implemented in this screen. All the widgets that can be constant are already marked with the const keyword. Examples of this include:
+
+![image](https://github.com/user-attachments/assets/004adfeb-b761-41d6-ba60-183373e1a2d4)
+
+![image](https://github.com/user-attachments/assets/7b0c94a2-9201-411d-9ecb-b94f76b86070)
+
+Using const correctly helps Flutter recognize these widgets as immutable. This means Flutter does not rebuild them if nothing changes, which improves performance and keeps the screen smooth. This is very helpful when using filters or going back from other screens.
+
+
+**4. Conditional setState() to Prevent Redundant Updates**
+
+In various parts of the view, user interactions such as dropdown selections or text input triggered setState() without checking whether the new value was actually different from the existing one. This practice caused unnecessary widget rebuilds even when the UI remained visually unchanged, adding pressure on the rendering pipeline.
+
+To solve this, a conditional check was introduced before each setState() invocation. This ensures that the UI is only updated when a meaningful state change occurs.
+
+**Before Optimization:**
+
+  - SelectedType
+  
+    ![image](https://github.com/user-attachments/assets/78dd0103-7696-4083-9fff-f700eca3930c)
+
+  - SelectedCategory
+  
+    ![image](https://github.com/user-attachments/assets/cde19c84-1d5f-4592-b7f4-4cf072e7ad96)
+
+  - SelectedSkill
+
+    ![image](https://github.com/user-attachments/assets/96f82097-a887-4788-a55a-b65977ef21b9)
+
+**After Optimization:**
+
+  - SelectedType
+  
+    ![image](https://github.com/user-attachments/assets/629b5bfa-09c4-471b-bde9-6b1ab3277206)
+
+  - SelectedCategory
+  
+    ![image](https://github.com/user-attachments/assets/719547a8-047b-4342-bb4c-764aef128eeb)
+
+  - SelectedSkill
+
+    ![image](https://github.com/user-attachments/assets/05e0f751-a914-4a1f-9c7a-9a6c0d6ceefd)
+
+
+
+This pattern was applied consistently across all available filters (selectedType, selectedCategoryId, selectedSkillId, selectedLocation, selectedStartDate, selectedEndDate), ensuring that setState() is only called in the event of an effective change.
+This improvement significantly lowered the frequency of widget tree updates and led to reduced CPU usage during rapid filter toggling or repeated dropdown interactions. 
+
+
+**5. Manual Memory Management and List Cleanup**
+
+Profiling revealed sustained Dart memory usage even after garbage collection cycles, along with a high frequency of GC events. This suggested that references to data structures like localSkills, localCategories, filteredEvents, and allEvents were being retained unnecessarily. These lists were populated and never explicitly released, even after state changes or view exits.
+
+The logic was revised to clear or reassign these lists only when necessary. For example, temporary filter results are no longer retained if the result is empty, and existing lists are explicitly cleared before being repopulated.
+
+**Before Optimization:**
+ 
+ - Dispose()
+
+   ![image](https://github.com/user-attachments/assets/3d837a81-4b0a-4da5-8044-bf45c9ddd54b)
+
+ - Functions like applyFiltersOffline() and applySearchFilter()
+ 
+   ![image](https://github.com/user-attachments/assets/a41ec5ba-5795-436b-9324-f6564d594aff)
+
+   ![image](https://github.com/user-attachments/assets/e05f6666-b7b0-45a9-b841-3863b0b3aa67)
+
+ - Inside initHiveAndLoad()
+   
+   ![image](https://github.com/user-attachments/assets/e5df9553-0e6b-4e8c-a534-fe7180a27c02)
+
+**After Optimization:**
+
+ - In dispose() to free memory when exiting the view
+ 
+   ![image](https://github.com/user-attachments/assets/de967636-e2ca-4269-9f1a-53367fd359bb)
+ 
+
+ - During filtering (functions like applyFiltersOffline() or applySearchFilter())
+
+   ![image](https://github.com/user-attachments/assets/de060b15-e811-4a55-ba2f-1c0123599559)
+
+   ![image](https://github.com/user-attachments/assets/604130f9-1ce8-4128-9a8b-3523d35c6a3e)
+
+ 
+ - Inside initHiveAndLoad() when assigning event lists offline
+
+   ![image](https://github.com/user-attachments/assets/7fd503b6-f1ea-445b-b1ba-245d2b4c0d3f)
+
+By explicitly managing memory and cleaning up unused references, this optimization contributes to more predictable garbage collection behavior, improved responsiveness, and long-term scalability of the view.
+
+
+Each of these micro-optimizations was validated through before-and-after analysis using Flutter DevTools.
+
+
 ### 4. Profiling After Optimization
 
 **4.1 Performance – Flutter Frames**
