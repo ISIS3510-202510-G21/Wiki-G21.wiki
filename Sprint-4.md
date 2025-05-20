@@ -84,7 +84,7 @@ This tightly coupled layout embedded navigation, deletion logic, and asynchronou
 
 The improved implementation encapsulates each event’s UI in a reusable widget named EventCard. This modularization improves UI clarity, simplifies state management, and leverages Flutter’s rendering optimizations:
 
-- EventCart
+- EventCard
 
 ![image](https://github.com/user-attachments/assets/765bf41e-6e71-4fe1-8404-5db25ed78b61)
 ![image](https://github.com/user-attachments/assets/3ce2a181-6c15-47f9-ab54-360e9c36e091)
