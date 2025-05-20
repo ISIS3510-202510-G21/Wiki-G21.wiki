@@ -222,11 +222,37 @@ Each of these micro-optimizations was implemented with a clear performance goal 
 
 ## MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)
 ### 1. Context Overview
+
+The SearchEventView is a core interface of the GrowHub mobile application, enabling users to explore, filter, and search for events aligned with their interests, skills, and schedules. It offers a multi-dimensional filtering experience, including filters by event type (free/paid), category, skill, location type, and date range. Additionally, it provides a dynamic search bar and loads results in real time using the EventCard component.
+
+This screen is designed to function in both online and offline modes. When the device is connected, data is retrieved live from Firestore streams; in offline scenarios, data is loaded from local storage using Hive and Drift, supporting continued interaction and exploration with cached event data and filters.
+
+Due to its complexity and volume of interactive elements, the SearchEventView poses several performance risks. These include long rendering times when accessed from the home screen, frequent state rebuilds triggered by filter updates, and costly widget recompositions due to the large volume of dynamic UI elements and nested FutureBuilders. These issues are especially critical for users on low-end devices or in regions with unstable connectivity.
+
+As such, this view requires focused micro-optimization to improve startup time, reduce frame drop (jank), and ensure a smoother experience. Optimizations are guided by established performance bug patterns—including overuse of stateful widgets, redundant rebuilds, and unnecessary asynchronous overhead—covered in the course’s performance micro-optimization framework.
+
 ### 2. Profiling Before Optimization
 
 **2.1 Performance – Flutter Frames**
 
+![image](https://github.com/user-attachments/assets/6be27831-c895-422c-b75d-30adfb25d09f)
+![image](https://github.com/user-attachments/assets/0fa9fd6f-d207-4800-bc7f-9372d3499f4d)
+
+During the initial performance evaluation of the SearchEventView screen, two screenshots were used to cover the full render process when the user opens this screen from the home view. Together, the graphs show the range from frame 2321 to frame 2815, which means the screen takes about 9 seconds to fully appear. This delay is very important and affects the user experience a lot.
+
+In the first graph (frames 2321–2345), a serious problem is visible: there are many red bars (jank frames) and pink bars (shader compilations), with several peaks going over 16 milliseconds per frame. These results mean the system could not keep the goal of 60 FPS, causing visible freezes or lag on the screen. One key issue is at frame 2321, which goes over 27 milliseconds. This shows a big problem during the first steps of building widgets and layouts.
+
+The second graph (frames 2781–2815) shows that things get a bit more stable, but there are still small peaks. One big jank appears again at frame 2813. While most of the later frames are under the normal limit, the delay at the beginning already caused a slow screen load. This is probably because the screen builds a long list (ListView.builder), applies filters, and fetches data for events, categories, skills, and locations all at the same time.
+
+This behavior suggests that the render process is blocked and not efficient. Possible reasons are: not using const widgets, doing filter operations directly inside the build() method, and not separating the logic and the visual parts of the code.
+
 **2.2 Memory Usage**
+
+![image](https://github.com/user-attachments/assets/40c399ff-fe2f-41b7-b9b4-2d50fc2633ba)
+
+The memory usage chart analysis for SearchEventView shows a continuous increase in the Dart/Flutter memory line, reaching values close to 100 MB and not going down after garbage collection (GC) cycles. This, combined with the high number of garbage collection events (blue dots) and manual snapshots (pink triangles), shows strong memory pressure. The pattern suggests that data structures like filteredEvents, allEvents, localSkills, localCategories, and localLocations are being rebuilt again and again without efficient control, keeping memory references even when they are no longer needed.
+
+The fact that the RSS (Resident Set Size) line does not go down after the GC cycles supports the idea that memory is being retained, probably because some objects are not released correctly or because of persistent references. It is recommended to modularize data loading, clear or reset lists after use, and avoid duplicating references during filtering and state update operations. These observations match the performance problems during the render phase and make it clear that micro-optimizations are needed for both memory management and the widget tree structure.
 
 ### 3. Micro-Optimization Strategy
 
