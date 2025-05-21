@@ -691,14 +691,49 @@ Card(
 
 ### 4. Profiling After Optimization
 
-**4.1 Performance**
-:)
+After applying micro-optimizations to the `EventDetailView`, including the removal of unnecessary recompositions, better use of `remember`, and layout simplifications, the CPU usage showed a measurable improvement.
 
-COMPLETAR
+**4.1 Performance**
+
+ ![image]()
+
+| Metric                        | Before Optimization             | After Optimization              |
+|------------------------------|----------------------------------|---------------------------------|
+| **Time Range**               | 00:00 – 00:15s                   | 00:00 – 00:09s                  |
+| **Duration (observed)**      | 15.0s                            | 9.0s                            |
+| **Main Thread Load**         | High-frequency recompositions    | Noticeably reduced intensity    |
+| **CPU Peaks**                | Several, with tight clustering   | Lower and smoother load curve   |
+| **Frame Dispatch Time**      | ~1.09s for several functions     | Reduced to under 1.0s average   |
+| **Top Tasks**                | `performDraw`, `run`, `dispatchMessage` | Same, but shorter lifespan events |
+| **Blocked Time by `next()`** | 4.03s                            | 4.03s (unchanged, idle wait)    |
+
+In the updated CPU trace:
+
+- The **flame chart** shows visibly fewer invocations of `dispatchMessage`, `performDraw`, and `handleCallback` in sequence.
+- The **frame pacing** improved, with a decrease in redundant layout passes and recomposition events, especially during scrolling or initial rendering.
+- The CPU activity on the **main thread** has better spacing and fewer dense clusters, which translates into better app responsiveness on UI interactions.
+- The app now makes **fewer unnecessary layout recalculations**, which previously occurred due to unoptimized state usage and redraws on every composition cycle.
+
 
 **4.2 Memory Usage**
 
-COMPLETAR
+| Metric                       | Before Optimization         | After Optimization          |
+|-----------------------------|------------------------------|------------------------------|
+| **Total Memory**            | ~197 MB                      | ~168 MB                      |
+| **Java Heap**               | 26.1 MB                      | 23.3 MB                      |
+| **Native Memory**           | 59 MB                        | 25.2 MB                      |
+| **Graphics Memory**         | 43.6 MB                      | 43.9 MB                      |
+| **Code / Stack**            | 48.9 MB / 308 KB             | 53.8 MB / 336 KB             |
+| **Others**                  | 25.2 MB                      | 19.4 MB                      |
+
+In the allocation visualization:
+
+- The number of **allocation spikes and object variety** has decreased.
+- Previously visible calls such as `equals`, `areEqual`, `remove`, and nested `buildCache()` calls in Compose now appear **more compact and less frequent**.
+- **Fewer singletonMap() and cache buildup entries** suggest reduced re-instantiations, particularly during recomposition cycles.
+
+These improvements indicate more efficient memory reuse and reduced overhead from Compose layout generation and state change propagation.
+
 
 ## MOS8 - Micro-optimization Strategies: Create Event View (Kotlin)
 
