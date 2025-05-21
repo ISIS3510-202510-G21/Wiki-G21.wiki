@@ -622,7 +622,9 @@ Jetpack Compose may recreate image painters on every recomposition if not proper
 **Before Optimization**
 
 ```kotlin
-painter = rememberAsyncImagePainter(ev.imageUrl)´´´
+painter = rememberAsyncImagePainter(ev.imageUrl)
+```
+
 
 
 COMPLETAR
