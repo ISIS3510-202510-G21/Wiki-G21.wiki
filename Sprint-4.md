@@ -7,6 +7,9 @@
     - [MOS4 - Micro-optimization Strategies: MyEvents View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos4---micro-optimization-strategies-myevents-view-kotlin)
     - [MOS5 - Micro-optimization Strategies: Profile View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos5---micro-optimization-strategies-profile-view-kotlin)
     - [MOS6 - Micro-optimization Strategies: SearchEvents View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos6---micro-optimization-strategies-searchevents-view-kotlin)
+    - [MOS7 - Micro-optimization Strategies: Event Detail View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos7---micro-optimization-strategies-eventdetail-view-kotlin)
+    - [MOS8 - Micro-optimization Strategies: Create Event View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos8---micro-optimization-strategies-createevent-view-kotlin)
+    - [MOS9 - Micro-optimization Strategies: SingUp View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos9---micro-optimization-strategies-signup-view-kotlin)
 
 3. [**Business Questions**](#3-business-questions)
     - [Type 1](#type-1)
@@ -550,6 +553,117 @@ COMPLETAR
 **4.2 Memory Usage**
 
 COMPLETAR
+
+
+
+:)
+## MO7 - Micro-optimization Strategies: Event Detail View (Kotlin)
+
+### 1. Context Overview
+
+
+
+### 2. Profiling Before Optimization
+
+**2.1 Performance**
+
+COMPLETAR
+
+**2.2 Memory Usage**
+
+COMPLETAR
+
+### 3. Micro-Optimization Strategy
+
+**Before Optimization**
+
+COMPLETAR
+
+**After Optimization**                                                                                                                            
+
+COMPLETAR
+
+### 4. Profiling After Optimization
+
+**4.1 Performance**
+
+COMPLETAR
+
+**4.2 Memory Usage**
+
+COMPLETAR
+
+## MOS8 - Micro-optimization Strategies: Create Event View (Kotlin)
+
+### 1. Context Overview
+
+
+### 2. Profiling Before Optimization
+
+**2.1 Performance**
+
+COMPLETAR
+
+**2.2 Memory Usage**
+
+COMPLETAR
+
+### 3. Micro-Optimization Strategy
+
+**Before Optimization:**
+
+COMPLETAR
+
+**After Optimization:**
+
+COMPLETAR
+
+### 4. Profiling After Optimization
+
+**4.1 Performance**
+
+COMPLETAR
+
+**4.2 Memory Usage**
+
+COMPLETAR
+
+## MOS9 - Micro-optimization Strategies: SignUp View (Kotlin)
+
+### 1. Context Overview
+
+
+### 2. Profiling Before Optimization
+
+**2.1 Performance**
+
+COMPLETAR
+
+**2.2 Memory Usage**
+
+COMPLETAR
+
+### 3. Micro-Optimization Strategy
+
+**Before Optimization:**
+
+COMPLETAR
+
+**After Optimization:**
+
+COMPLETAR
+
+### 4. Profiling After Optimization
+
+**4.1 Performance – Flutter Frames**
+
+COMPLETAR
+
+**4.2 Memory Usage**
+
+COMPLETAR
+
+
 
 # **3. Business Questions**
 
