@@ -1452,6 +1452,13 @@ Helping users discover new opportunities is one of the app’s primary goals, an
 
 Users expect to access their event history and upcoming plans regardless of their network status—especially if they’re preparing for an event or reviewing past participation. To support this, the ECS - MyEvents feature caches all user-related events (created, upcoming, and past) for offline access. Using local storage with Room, the app ensures that users can view their event timeline anytime. If connectivity is lost, the screen still displays stored data, along with a placeholder to indicate that live updates are unavailable. This approach not only improves reliability but also reinforces the app’s role as a dependable tool for managing one’s professional or academic event life.
 
+* **Event Attendees**
+
+The Event Attendees view allows users to see the people who are going to attend a specific event. They can access this screen from the EventDetail view. It shows a list of profile cards for each attendee, including their name, headline, description, and a photo (or a placeholder if there is no image). In addition to this personal information, the screen also shows group statistics like the most frequent headline and the most popular interest among all the attendees. 
+This screen has two main purposes. First, it helps attendee users explore who else is participating and what kind of profiles are involved. This can motivate them to attend and also improve their networking. Second, it helps host users understand the kind of people who are joining their event and gives them useful data about the attendees. 
+About data handling, the screen works both online and offline. When there is an internet connection, the app uses the list of attendee IDs from the event and fetches the profile information of each user from Firebase. Then, it saves this information in local storage using Hive and Drift (or Room in Kotlin) so that it can be used later without internet. If there is no connection, the screen automatically shows the information saved in local storage from the last time the app had access to the internet.
+This combination of personal attendee information, group insights, and offline support makes the app more useful for event planning and also helps users make professional or academic connections more easily.
+
 ---
 
 # **9. Ethics Video**
