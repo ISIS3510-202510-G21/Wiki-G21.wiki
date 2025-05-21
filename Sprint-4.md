@@ -561,21 +561,68 @@ COMPLETAR
 
 ### 1. Context Overview
 
+The EventDetailView is a key interface in the GrowHub application, designed to present comprehensive information about a selected event. This view supports user interaction by enabling them to review event details—including the title, image banner, description, skills involved, location, category, cost, and date range—and take direct action by booking the event. It serves as a decision point for users exploring opportunities for learning, networking, or professional development through in-person or virtual events.
+
+The view is entirely built using Jetpack Compose, leveraging its declarative UI paradigm for clean and modular component composition. It consumes data from a shared EventDetailViewModel, which handles both local preview states and real-time data loading via coroutine-based asynchronous logic. Core UI components such as LazyColumn, FlowRow, and Scaffold are employed to enable scrollable content and dynamic layouts with minimal performance overhead.
+
+Due to the visual richness of the screen—including high-resolution images, responsive design elements, and dynamic lists—the EventDetailView can become performance-sensitive, especially on lower-end devices or during repeated navigations. Micro-optimizations such as efficient image loading with rememberAsyncImagePainter, state-driven recomposition via LaunchedEffect, and minimal recomposable hierarchy are crucial to maintain smooth interactions. Without careful attention, issues like UI jank, memory bloat, or overdraw can degrade the user experience. Consequently, this view is a high-impact target for performance tuning within the application.
 
 
 ### 2. Profiling Before Optimization
 
 **2.1 Performance**
 
-COMPLETAR
+ ![image]()
+
+During the initial profiling of the EventDetailView screen, the Android Studio CPU Profiler was used to analyze the performance of the main thread during a standard navigation flow—from the events list to the event detail screen. The trace indicates that the main thread (main) experiences periods of high activity, especially around the 5,000 ms to 10,000 ms mark.
+
+The flame chart shows dense and frequent invocations of android.os.MessageQueue.nativePollOnce and related dispatch and handler operations, suggesting that the UI thread is frequently awakened to process drawing and recomposition tasks. These are likely triggered by dynamic data loading (LaunchedEffect), asynchronous image loading via rememberAsyncImagePainter, and real-time state updates from the EventDetailViewModel.
+
+The blocks labeled performDraw, updateViewInfo, and dispatchDraw appear repeatedly and with minimal spacing, indicating a high frequency of recomposition or redraw cycles. While Jetpack Compose manages UI rendering efficiently, the presence of tight clustering in CPU usage hints at potential over-recomposition, possibly caused by reactive state changes, image decoding, or inefficient layout nesting.
+
+This behavior may not result in visible jank on high-end devices, but on mid- to low-tier devices, it can increase the risk of dropped frames or stuttering during scrolling. Continued monitoring and profiling are recommended, especially with larger events or long descriptions, to ensure consistent frame delivery and responsiveness. Applying additional micro-optimizations, such as remembering computed values, reducing unnecessary recompositions, and leveraging derivedStateOf where applicable, could further enhance performance.
+
+
 
 **2.2 Memory Usage**
 
-COMPLETAR
+ ![image]()
+
+Memory profiling of the `EventDetailView` screen using Android Studio's **Live Telemetry** and **Memory Allocation** tools reveals moderate but structured memory consumption behavior. At approximately the 20-second mark, total memory usage reached around **197 MB**, composed of:
+
+- **Java Heap**: ~19.8 MB  
+- **Native Memory**: ~59 MB  
+- **Graphics Memory**: ~43.6 MB  
+- **Code and Stack**: ~49 MB and ~300 KB, respectively  
+- **Others**: ~25 MB  
+
+The memory is well-distributed with no sudden spikes, suggesting that loading and rendering operations are relatively stable. The use of Jetpack Compose seems to contribute to consistent memory allocation without major leaks or out-of-memory (OOM) risk in this view. The largest memory blocks are associated with graphics and native memory, likely due to image rendering through `rememberAsyncImagePainter` and recomposition effects.
+
+
+ ![image]()
+
+In the heap allocation view, `kotlinx.coroutines.DefaultExecutor`, `ChoreographerFrameCallback`, and `performMeasure/LayoutNodeSubcompositions` dominate the activity. These allocations are typical of Compose-based UIs where recomposition and layout rendering are dynamic and highly modular.
+
+The flame chart shows frequent calls to `doFrame`, `performMeasure`, `draw`, and `recompose` within the Compose runtime, confirming that the layout is actively redrawing during interactions—especially when loading event data or scrolling through content. The presence of many short-lived objects suggests that object allocation is not being unnecessarily retained, reducing the risk of long-lived memory leaks.
+
+Although there are no memory anomalies, allocation patterns indicate opportunities for further micro-optimizations, such as:
+
+- Avoiding recomposition of static components by using `remember` or `derivedStateOf`.
+- Minimizing image redraws or unnecessary use of `Modifier.background` in nested Composables.
+- Reviewing the frequency of recompositions during user interaction, especially in `LazyColumn` and `FlowRow`.
+
+The current memory footprint is acceptable for mid- to high-end devices. However, continued monitoring is recommended to ensure consistent behavior across varying screen sizes and devices with lower memory capacity.
+
 
 ### 3. Micro-Optimization Strategy
 
+#### 1. Avoid recomposition of image painter
+Jetpack Compose may recreate image painters on every recomposition if not properly memoized. We use `remember` to prevent that.
+
 **Before Optimization**
+
+```kotlin
+painter = rememberAsyncImagePainter(ev.imageUrl)
 
 COMPLETAR
 
