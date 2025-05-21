@@ -556,7 +556,6 @@ COMPLETAR
 
 
 
-:)
 ## MO7 - Micro-optimization Strategies: Event Detail View (Kotlin)
 
 ### 1. Context Overview
@@ -626,12 +625,16 @@ painter = rememberAsyncImagePainter(ev.imageUrl)
 ```
 
 
+**After Optimization**    
+```kotlin                                                                                                                        
+val eventImagePainter = remember(ev.imageUrl) {
+    rememberAsyncImagePainter(ev.imageUrl)
+}
+// ...
+painter = eventImagePainter
+```
 
-COMPLETAR
 
-**After Optimization**                                                                                                                            
-
-COMPLETAR
 
 ### 4. Profiling After Optimization
 
