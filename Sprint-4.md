@@ -4,6 +4,9 @@
     - [MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos1---micro-optimization-strategies-myevents-view-flutter)
     - [MOS2 - Micro-optimization Strategies: Profile View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos2---micro-optimization-strategies-profile-view-flutter)
     - [MOS3 - Micro-optimization Strategies: SearchEvents View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos3---micro-optimization-strategies-searchevents-view-flutter)
+    - [MOS4 - Micro-optimization Strategies: MyEvents View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos4---micro-optimization-strategies-myevents-view-kotlin)
+    - [MOS5 - Micro-optimization Strategies: Profile View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos5---micro-optimization-strategies-profile-view-kotlin)
+    - [MOS6 - Micro-optimization Strategies: SearchEvents View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos6---micro-optimization-strategies-searchevents-view-kotlin)
 
 3. [**Business Questions**](#3-business-questions)
     - [Type 1](#type-1)
@@ -430,6 +433,123 @@ Each of these micro-optimizations was validated through before-and-after analysi
 
 **4.2 Memory Usage**
 
+## MOS4 - Micro-optimization Strategies: MyEvents View (Kotlin)
+
+### 1. Context Overview
+
+The MyEventsPage view in GrowHub is designed to provide users with categorized access to their events, specifically separating them into Upcoming Events, Previous Events, and Created by Me (only for users who are not of type Attendee). The screen integrates both online and offline functionalities: in online mode, it retrieves data using a suspend function to listen for real-time updates from Firestore; in offline mode, it uses the Room local storage database to load data. The view handles connection status dynamically using a connectivity viewmodel, switching between data sources depending on network availability. Visually, the screen is structured using a scrollable LazyColumn that renders event cards for each category. These cards rely on Coil for efficient image rendering. Given the volume of asynchronous data operations, this view is a prime candidate for evaluating memory consumption and UI rendering performance in the context of mobile micro-optimizations.
+
+### 2. Profiling Before Optimization
+
+**2.1 Performance**
+
+COMPLETAR
+
+**2.2 Memory Usage**
+
+COMPLETAR
+
+### 3. Micro-Optimization Strategy
+
+**Before Optimization**
+
+COMPLETAR
+
+**After Optimization**                                                                                                                            
+
+COMPLETAR
+
+### 4. Profiling After Optimization
+
+**4.1 Performance**
+
+COMPLETAR
+
+**4.2 Memory Usage**
+
+COMPLETAR
+
+## MOS5 - Micro-optimization Strategies: Profile View (Kotlin)
+
+### 1. Context Overview
+
+The ProfileView is a central component of the GrowHub application, designed to allow users to access, view, and manage their personal profile information. It plays a key role in user identity, engagement, and trust within the platform. Through this view, users can see their profile picture, full name, professional headline, description, number of followers and following, and their selected interests. These details are essential for networking and professional visibility, particularly in a skill-development ecosystem.
+
+The screen is designed to support both online and offline modes, ensuring that users can access their most relevant profile information even in conditions of poor or no connectivity. This is achieved through persistent cache LRU data and Coil for profile images, with placeholder support when connectivity is lost.
+
+Given the rich content and the dynamic data loading from both Firestore and local storage, the ProfileView introduces performance challenges, particularly related to the handling of asynchronous calls, conditional UI building, and image rendering. These performance concerns can directly affect app fluidity and memory usage if not optimized properly, especially when navigating frequently to this view. Therefore, careful micro-optimizations are required to improve responsiveness and ensure smooth user experience under all connectivity scenarios.
+
+### 2. Profiling Before Optimization
+
+**2.1 Performance**
+
+COMPLETAR
+
+**2.2 Memory Usage**
+
+COMPLETAR
+
+### 3. Micro-Optimization Strategy
+
+**Before Optimization:**
+
+COMPLETAR
+
+**After Optimization:**
+
+COMPLETAR
+
+### 4. Profiling After Optimization
+
+**4.1 Performance**
+
+COMPLETAR
+
+**4.2 Memory Usage**
+
+COMPLETAR
+
+## MOS6 - Micro-optimization Strategies: SearchEvents View (Kotlin)
+
+### 1. Context Overview
+
+The SearchEventView is a core interface of the GrowHub mobile application, enabling users to explore, filter, and search for events aligned with their interests, skills, and schedules. It offers a multi-dimensional filtering experience, including filters by event type (free/paid), category, skill, location type, and date range. Additionally, it provides a dynamic search bar and loads results in real time using the EventCard component.
+
+This screen is designed to function in both online and offline modes. When the device is connected, data is retrieved live from Firestore; in offline scenarios, data is loaded from local storage using Room, supporting continued interaction and exploration with cached event data and filters.
+
+Due to its complexity and volume of interactive elements, the SearchEventView poses several performance risks. These include long rendering times when accessed from the home screen, frequent state rebuilds triggered by filter updates, and costly widget recompositions due to the large volume of dynamic UI elements and nested FutureBuilders. These issues are especially critical for users on low-end devices or in regions with unstable connectivity.
+
+As such, this view requires focused micro-optimization to improve startup time, reduce frame drop (jank), and ensure a smoother experience. Optimizations are guided by established performance bug patterns—including overuse of stateful widgets, redundant rebuilds, and unnecessary asynchronous overhead—covered in the course’s performance micro-optimization framework.
+
+### 2. Profiling Before Optimization
+
+**2.1 Performance**
+
+COMPLETAR
+
+**2.2 Memory Usage**
+
+COMPLETAR
+
+### 3. Micro-Optimization Strategy
+
+**Before Optimization:**
+
+COMPLETAR
+
+**After Optimization:**
+
+COMPLETAR
+
+### 4. Profiling After Optimization
+
+**4.1 Performance – Flutter Frames**
+
+COMPLETAR
+
+**4.2 Memory Usage**
+
+COMPLETAR
 
 # **3. Business Questions**
 
