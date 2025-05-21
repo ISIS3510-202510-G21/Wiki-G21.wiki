@@ -634,11 +634,65 @@ val eventImagePainter = remember(ev.imageUrl) {
 painter = eventImagePainter
 ```
 
+#### 2. Avoid recomposition of skill chips with remembered list
+The skill list ev.skills was being iterated directly inside the Composable. We now remember it to avoid unnecessary recomposition if it hasn’t changed.
 
+**Before Optimization**
+```kotlin
+ev.skills.forEach { s ->
+    AssistChip(onClick = {}, label = { Text(s) }, ...)
+}
+```
+
+
+**After Optimization**  
+
+```kotlin
+val rememberedSkills = remember(ev.skills) { ev.skills }
+
+rememberedSkills.forEach { s ->
+    AssistChip(onClick = {}, label = { Text(s) }, ...)
+}
+
+```
+
+#### 3. Removed redundant background inside nested Composables
+Card already sets a background color. Previously, there was an unnecessary .background() call inside a Column nested in a Card.
+
+**Before Optimization**
+```kotlin
+Card(
+    colors = CardDefaults.cardColors(containerColor = CardBg)
+) {
+    Column(
+        modifier = Modifier
+            .background(ChipBg, CardShape) // unnecessary
+            .padding(...)
+    ) {
+        ...
+    }
+}
+
+```
+
+**After Optimization**  
+```kotlin
+Card(
+    colors = CardDefaults.cardColors(containerColor = ChipBg) // moved here
+) {
+    Column(
+        modifier = Modifier.padding(...)
+    ) {
+        ...
+    }
+}
+
+```   
 
 ### 4. Profiling After Optimization
 
 **4.1 Performance**
+:)
 
 COMPLETAR
 
