@@ -571,7 +571,7 @@ Due to the visual richness of the screen—including high-resolution images, res
 
 **2.1 Performance**
 
- ![image]()
+ ![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/EventdetailPerformance.png)
 
 During the initial profiling of the EventDetailView screen, the Android Studio CPU Profiler was used to analyze the performance of the main thread during a standard navigation flow—from the events list to the event detail screen. The trace indicates that the main thread (main) experiences periods of high activity, especially around the 5,000 ms to 10,000 ms mark.
 
@@ -585,7 +585,7 @@ This behavior may not result in visible jank on high-end devices, but on mid- to
 
 **2.2 Memory Usage**
 
- ![image]()
+ ![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/EventdetailMemory.png)
 
 Memory profiling of the `EventDetailView` screen using Android Studio's **Live Telemetry** and **Memory Allocation** tools reveals moderate but structured memory consumption behavior. At approximately the 20-second mark, total memory usage reached around **197 MB**, composed of:
 
@@ -598,7 +598,7 @@ Memory profiling of the `EventDetailView` screen using Android Studio's **Live T
 The memory is well-distributed with no sudden spikes, suggesting that loading and rendering operations are relatively stable. The use of Jetpack Compose seems to contribute to consistent memory allocation without major leaks or out-of-memory (OOM) risk in this view. The largest memory blocks are associated with graphics and native memory, likely due to image rendering through `rememberAsyncImagePainter` and recomposition effects.
 
 
- ![image]()
+ ![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/EventdetailMemory2.png)
 
 In the heap allocation view, `kotlinx.coroutines.DefaultExecutor`, `ChoreographerFrameCallback`, and `performMeasure/LayoutNodeSubcompositions` dominate the activity. These allocations are typical of Compose-based UIs where recomposition and layout rendering are dynamic and highly modular.
 
@@ -695,7 +695,7 @@ After applying micro-optimizations to the `EventDetailView`, including the remov
 
 **4.1 Performance**
 
- ![image]()
+ ![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/EventdetailPerformanceAFTER.png)
 
 | Metric                        | Before Optimization             | After Optimization              |
 |------------------------------|----------------------------------|---------------------------------|
@@ -716,6 +716,7 @@ In the updated CPU trace:
 
 
 **4.2 Memory Usage**
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/EventdetailMemoryAFTER.png)
 
 | Metric                       | Before Optimization         | After Optimization          |
 |-----------------------------|------------------------------|------------------------------|
@@ -725,6 +726,8 @@ In the updated CPU trace:
 | **Graphics Memory**         | 43.6 MB                      | 43.9 MB                      |
 | **Code / Stack**            | 48.9 MB / 308 KB             | 53.8 MB / 336 KB             |
 | **Others**                  | 25.2 MB                      | 19.4 MB                      |
+
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/EventdetailMemory2AFTER.png)
 
 In the allocation visualization:
 
