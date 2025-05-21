@@ -716,7 +716,9 @@ In the updated CPU trace:
 
 
 **4.2 Memory Usage**
+
 ![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/EventdetailMemoryAFTER.png)
+
 
 | Metric                       | Before Optimization         | After Optimization          |
 |-----------------------------|------------------------------|------------------------------|
@@ -742,16 +744,66 @@ These improvements indicate more efficient memory reuse and reduced overhead fro
 
 ### 1. Context Overview
 
+## 1. Context Overview
+
+The `CreateEventView` is a core screen in the GrowHub application, designed to empower users to create and publish events within the platform. This view plays a critical role in user engagement by enabling content contribution and fostering interaction around scheduled activities. Through this screen, users can input detailed information about their events, including the event’s name, cost, category, description, date, time, location, skills involved, and whether it is affiliated with a university.
+
+The form-based interface is built entirely using Jetpack Compose and integrates deeply with a `CreateEventViewModel`, which manages form state, validation, and backend interactions. It also supports dynamic dropdowns populated from Firestore (e.g., categories and cities), state-driven skill selection using chips, and image uploading through the Android Activity Result API.
+
+A key design consideration in this view is **robust form validation** combined with **user-friendly feedback**. Every input field has inline validation with contextual error messages, and form submission is only allowed when all fields are correctly filled out. Real-time validation is handled locally, while categories, skills, and other metadata are fetched asynchronously and cached in ViewModel state.
+
+Due to its complexity—numerous fields, recomposable components, nested layout structures, and conditional rendering—the `CreateEventView` is sensitive to both memory usage and performance on lower-end devices. Scroll performance, efficient recomposition, and avoiding unnecessary redraws are crucial to maintain responsiveness, especially as users interact with dynamic content such as dropdowns and chips. 
+
+Micro-optimizations in this view target:
+- Reducing recomposition by remembering input state and layout decisions.
+- Structuring layouts with performance-friendly containers like `Column` + `ScrollState` instead of deeply nested `LazyColumn`.
+- Ensuring input components are lightweight, modular, and do not hold redundant recomposable state.
+
+Ultimately, the `CreateEventView` is a high-impact screen for both UX and system performance, requiring a balance between visual richness, interactivity, and runtime efficiency.
+
 
 ### 2. Profiling Before Optimization
 
 **2.1 Performance**
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/CreateeventPerformance.png)
 
-COMPLETAR
+
+- The **main thread remained moderately active** throughout the recorded session, primarily handling recomposition and UI frame updates.
+- `doFrame` and `dispatchMessage` are highly represented, which is typical for Compose rendering cycles.
+- The relatively small **CPU Self Times** suggest that the operations themselves are efficient, and bottlenecks are more related to UI orchestration and queuing.
+- Spikes in `handleCallback` and `run` may point to chained event listeners or tightly-coupled state updates during form interaction.
+
 
 **2.2 Memory Usage**
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/CreateeventMemory.png)
 
-COMPLETAR
+
+The memory profiling of `CreateEventView` using Android Studio’s Live Telemetry shows a moderately efficient allocation behavior, especially for a screen that includes form validation, dropdowns, image upload, and chip-based skill selection.
+
+- **Java Heap and Native memory** are in acceptable ranges given the high number of mutable states and form inputs. The `remember` and `collectAsState` usage appear to be well-contained.
+- **Graphics memory** is elevated (~52 MB) due to:
+  - Icon usage (calendar, clock, upload, dropdown).
+  - Dynamic rendering of chips in the `SkillsSelection()` component.
+- **No significant memory spikes** are observed, suggesting stable allocation behavior.
+- The absence of memory leaks or extreme garbage collection suggests the ViewModel is correctly managing state and the Composable tree is structured efficiently.
+
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/CreateeventMemory2.png)
+
+The largest blocks of allocations were concentrated around:
+
+| Memory Block Range | Key Allocated Components                            |
+|--------------------|-----------------------------------------------------|
+| **128–192 KB**     | `CoreTextField`, `measureAndLayout`, `updateDisplayList` |
+| **192–320 KB**     | `ContextMenuArea`, `recomposeToGroupEnd`, `buildCache()` |
+| **334–448 KB**     | `draw()`, `CompositionLocalProvider`, `recreateChildDisplayList()` |
+| **448–512 KB**     | `buildCache()`, `invoke()`, `Content()`             |
+
+
+- Multiple allocations are tied to **`buildCache()`** and `invoke()` in the Compose runtime, indicating recomposition work from interactive fields like `TextField`, `Dropdowns`, and `FilterChip`.
+- A large portion of memory is consumed by `CoreTextField` and layout passes (`measureAndLayout`, `recomposeToGroupEnd`), which is expected due to the form-heavy nature of the screen.
+- Nested composition chains via `CompositionLocalProvider` and slot table updates (`skipToGroupEnd`) confirm frequent UI updates and reactive state propagation.
+- `draw()` and `updateDisplayList()` suggest the graphical overhead from dynamically rendered icons and backgrounds (e.g. calendar, clock, skill chips).
+
 
 ### 3. Micro-Optimization Strategy
 
