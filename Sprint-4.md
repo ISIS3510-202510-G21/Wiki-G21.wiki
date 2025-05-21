@@ -458,7 +458,42 @@ Each of these micro-optimizations was validated through before-and-after analysi
 
 **4.1 Performance – Flutter Frames**
 
+![image](https://github.com/user-attachments/assets/d82ce83c-aa79-43c0-9dc5-f5be5fcff448)
+
+After the application of the proposed micro-optimizations, the performance chart for SearchEventView shows a substantial improvement in UI rendering stability. Compared to the original profiling, where the screen took approximately 9 seconds to fully render (frames 2321 to 2815), the new measurement indicates that the render duration has been reduced to around 0.7 seconds, spanning only about 20 frames (from 1625 to 1645). This represents a drastic reduction in load time of over 90%, significantly improving the perceived performance and user experience.
+
+The graph still shows a single red bar (jank) at frame 1625, but it no longer dominates the chart. Most subsequent frames remain well below the 16-millisecond rendering threshold, and the UI (blue) and raster (dark blue) times are consistently within acceptable performance margins. This confirms that the initial jank has minimal impact and no longer interrupts the loading sequence as it did previously.
+
+This improved responsiveness can be attributed to several coordinated changes:
+
+- The heavy logic from filtering operations and data retrieval (especially in initHiveAndLoad(), applySearchFilter, applyFilters, etc.) was moved out of the widget build process.
+
+- A better separation of state change triggers was enforced, including conditional setState() calls that prevent unnecessary UI rebuilding.
+
+- The event list rendering (ListView.builder) was made more efficient by optimizing list references, limiting filter recomputations, and ensuring the 
+  widget tree is as static and reusable as possible.
+
+Together, these enhancements have transformed the user interaction with SearchEventView from a sluggish, blocking experience into a nearly instantaneous view switch, even under constrained device conditions.
+
 **4.2 Memory Usage**
+
+![image](https://github.com/user-attachments/assets/b86ef732-0071-4494-bcfd-ab17e414c26f)
+
+The memory usage chart following the optimizations also reflects notable improvements. Dart/Flutter memory levels remain stable, floating just under the 100 MB mark without exhibiting the previous signs of aggressive growth. Importantly, only one garbage collection (GC) event and one manual snapshot are recorded, compared to the multiple GC triggers seen in the pre-optimization phase.
+
+This cleaner memory behavior indicates that the app is now managing object retention and disposal more predictably. It supports the effectiveness of the changes made to release unused data structures after use:
+
+Lists such as filteredEvents, allEvents, localSkills, localCategories, and localLocations are now cleared explicitly or reassigned only when new data arrives.
+
+Redundant references were avoided by decoupling variables and preventing overlapping list assignments.
+
+Transient values are scoped narrowly and are no longer kept in memory beyond their intended use.
+
+Also, the stability of the RSS (Resident Set Size) line, which does not show unusual upward trends or retention after GC, confirms that the application no longer holds onto excess memory unnecessarily. This indicates lower memory pressure, smoother GC behavior, and reduced likelihood of memory fragmentation over time.
+
+
+Overall, the profiling results post-optimization validate the implemented strategies. Both frame rendering and memory usage have been optimized, aligning with best practices in performance tuning and widget design in Flutter. These changes collectively enhance the scalability, fluidity, and responsiveness of the SearchEventView.
+
 
 ## MOS4 - Micro-optimization Strategies: MyEvents View (Kotlin)
 
