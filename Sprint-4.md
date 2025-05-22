@@ -1075,7 +1075,35 @@ This profiling result indicates a **stable and optimized UI**, with most allocat
 # **3. Business Questions**
 ##  **Sprint 2**
 
+### **Type 2**
+
+* Which event category does a user like the most?
+
+**Type 2 Justification:** Understanding a user's preferred event category allows the app to provide personalized recommendations, ensuring that users receive event suggestions that align with their interests. This enhances user engagement by making the event discovery process more relevant and intuitive. Additionally, improving event relevance increases participation rates and helps event organizers reach the right audience. By leveraging this data, the app can refine its recommendation algorithms, creating a more seamless and engaging user experience.
+
 ### **Type 4**
+
+* What skills are most frequently associated with the highest-attended events?
+
+**Type 4 Justification:** Identifying which skills are linked to the most popular events provides valuable insights into current learning trends and professional interests. This information can be leveraged by universities, employers, and training institutions to align their offerings with industry demands, develop targeted programs, and explore partnership or sponsorship opportunities. Understanding these trends also helps position the app as a key resource for skill development.
+
+* What event categories generate the highest user engagement?
+
+**Type 4 Justification:** Understanding which event categories drive the most participation helps identify potential sponsorship and funding opportunities. Organizations looking to support skill-building initiatives can use this data to align their contributions with high-impact events, benefiting both sponsors and users. This insight enables the platform to strategically position events for monetization while enhancing educational and networking opportunities.
+
+* What is the percentage of users that attend events they register for?
+
+**Type 4 Justification:** This metric helps measure the conversion rate between registration and attendance, which is key to evaluating users' real commitment to events. A high attendance rate can be an indicator of success, attracting sponsors and institutions interested in impactful events. If the rate is low, it may suggest opportunities to improve reminders, incentives, or features that encourage actual participation.
+
+* What is the average price of the most-attended events?
+
+**Type 4 Justification:** Understanding the relationship between event pricing and attendance helps identify optimal price points that maximize participation without compromising revenue. This insight is valuable for event organizers, educational institutions, and sponsors seeking to promote high-impact activities. Additionally, it can support the development of dynamic pricing strategies and freemium/premium models within the platform, enhancing both accessibility and profitability.
+
+* What categories are associated with the highest number of created events?
+
+**Type 4 Justification:** Understanding which event categories generate the most activity provides actionable insights into user interests and market demand. This data can be monetized by partnering with organizations that specialize in those categories, promoting relevant third-party content, or tailoring in-app recommendations and sponsored events. It also positions the platform as a data-driven partner for institutions seeking to align with user behavior and capitalize on high-engagement topics.
+
+
 
 
 ##  **Sprint 3**
