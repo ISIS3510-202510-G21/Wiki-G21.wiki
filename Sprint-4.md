@@ -891,27 +891,138 @@ The largest blocks of allocations were concentrated around:
 
 ### 3. Micro-Optimization Strategy
 
+#### 1. Using `rememberSaveable` instead of `remember`
+
+Using `rememberSaveable` instead of `remember` allows you to retain the state of variables even when a configuration change occurs (such as screen rotation or app going to background). This improves the user experience by preventing form fields from being reset or validated errors from being lost during recompositions or lifecycle events. These was made with all the features on the create event formulary.
+
 **Before Optimization:**
 
-COMPLETAR
+```kotlin
+var nameError by remember { mutableStateOf<String?>(null) }
+
+```   
 
 **After Optimization:**
 
-COMPLETAR
+```kotlin
+
+var nameError by rememberSaveable { mutableStateOf<String?>(null) }
+```   
+
+#### 2. Using `LazyColumn` instead of `Column` with `verticalScroll`
+
+Improves performance in long forms by avoiding unnecessary recomposition of all visible elements.
+
+**Before Optimization:**
+
+```kotlin
+Column(
+    modifier = Modifier
+        .fillMaxSize()
+        .verticalScroll(rememberScrollState())
+)
+```   
+
+**After Optimization:**
+
+```kotlin
+LazyColumn(
+    modifier = Modifier.fillMaxSize(),
+    contentPadding = PaddingValues(horizontal = 25.dp, vertical = 8.dp)
+) {
+    item {
+        Column(
+    modifier = Modifier
+        .fillMaxSize()
+        .verticalScroll(rememberScrollState())
+              )
+    }
+}
+
+```   
 
 ### 4. Profiling After Optimization
 
 **4.1 Performance**
 
-COMPLETAR
+![image]()
+
+| Metric        | Value         |
+|---------------|---------------|
+| **Thread**    | main          |
+| **Duration**  | 10.02 s       |
+| **Time Range**| 00:00.000 –> 00:10.020 |
+| **Data Type** | Thread        |
+| **Thread ID** | 7323          |
+
+
+- **Reduced CPU contention**: The flame chart shows narrower and shorter flame stacks compared to previous versions, which indicates fewer nested recompositions and layout passes.
+- **Improved thread consistency**: Main thread activity is more stable with fewer spikes, suggesting smoother UI updates and lower jank risk.
+- **Lower recomposition overhead**: The green and cyan sections (typically tied to layout and composition phases in Jetpack Compose) are significantly thinned out across the timeline.
+- **Fewer redundant computations**: Many short-lived computation peaks were flattened, indicating that recomposition logic was optimized and redundant state changes were reduced.
+
 
 **4.2 Memory Usage**
 
-COMPLETAR
+![image]()
+
+## Memory Usage Comparison — `CreateEvent` Screen
+
+| Category        | Before (MB) | After (MB) | Change     |
+|----------------|-------------|------------|------------|
+| **Total**      | 238.6       | 183.0      | 🔽 -55.6 MB |
+| Java           | 39.9        | 31.8       | 🔽 -8.1 MB  |
+| Native         | 73.8        | 26.5       | 🔽 -47.3 MB |
+| Graphics       | 52.2        | 52.1       | ⚖️ -0.1 MB  |
+| Stack          | 0.3         | 0.328      | ⚖️ +0.028 MB |
+| Code           | 48.3        | 48.3       | ⚖️ 0.0 MB   |
+| Others         | 24.2        | 23.8       | 🔽 -0.4 MB  |
+| Threads        | 74          | 77         | 🔼 +3       |
+
+
+- **Total memory usage** reduced by over **23%**
+- Major drop in **Native memory** (almost **-64%**)
+- **Java heap** improved, reducing risk of GC pressure
+- Performance now better aligned for form-heavy UI interactions
+- State survives rotation thanks to `rememberSaveable`
+
+
+![image]()
+
+- Multiple allocations are still tied to **`buildCache()`** and `invoke()` in the Compose runtime, but their frequency and block size are **reduced**, indicating more stable recompositions.
+- Memory usage by `CoreTextField` is present but **no longer dominant**, suggesting effective use of `rememberSaveable` on fields like `nameError`.
+- Recomposition chains (`forward()`, `apply()`) are **shorter and flatter**, reducing layout thrashing from reactive updates.
+- The draw cycle (`draw()`, `doFrame()`) now shows **less overhead**, meaning improved reuse of UI elements like calendar, clock icons, and skill chips.
 
 ## MOS9 - Micro-optimization Strategies: SignUp View (Kotlin)
 
 ### 1. Context Overview
+The `RegisterScreen` composable is a core component in the **GrowHub** app's authentication flow. It is responsible for collecting user credentials and initiating the account creation process. Located in the `auth` package and built entirely using **Jetpack Compose**, the screen offers a clean and intuitive form interface that handles user input, inline validations, and real-time feedback for new users signing up.
+
+This screen allows users to register by entering their **full name**, **email address**, selecting a **user role** (`Host` or `Attendee`), and providing a **password** along with a **confirmation**. The form is validated both in real-time and before submission, ensuring that users provide valid and complete information before proceeding.
+
+
+
+### 3. Micro-Optimization Strategy
+
+# Micro-Optimizations in `RegisterScreen`
+
+This table compares the list of suggested micro-optimizations against what is currently implemented in the `RegisterScreen` screen of the GrowHub app.
+
+| Micro-Optimization                                                                 | Implemented in `RegisterScreen`? | Notes                                                                                  |
+|------------------------------------------------------------------------------------|----------------------------------|----------------------------------------------------------------------------------------|
+| 1. Avoid creating unnecessary objects (e.g., inside loops)                        | ✅ Yes                           | No loops with allocations; state is managed cleanly.                                  |
+| 2. Avoid creating objects inside `View.onDraw()`                                  | ✅ Not applicable                | Jetpack Compose does not use `onDraw`; recompositions are controlled.                 |
+| 3. Prefer primitives over wrapper types                                           | ✅ Yes                           | Only basic types used (`Boolean`, `String`, etc.); no autoboxing overhead observed.   |
+| 4. Use indexed loops instead of iterator/for-each                                 | ✅ Not applicable                | No manual loops or iterations exist in this screen.                                   |
+| 5. Use memory-friendly data structures (`ArrayMap`, `SparseArray`)                | ✅ Not applicable                            | Not relevant; no explicit map structures used.                                         |
+| 6. Avoid `findViewById` (use binding instead)                                     | ✅ Yes                           | Not applicable; built entirely with Jetpack Compose.                                  |
+| 7. Use ConstraintLayout instead of nested LinearLayouts                           | ✅ Yes (Compose equivalent)     | Layouts are flat and efficient in Compose (Column, Box); no nested Views.             |                                         |
+| 8. Avoid overdrawing by using transparent backgrounds                             | ✅ Yes                           | Compose styling avoids unnecessary overlapping backgrounds.                           |
+| 9. Use lifecycle methods correctly to avoid memory/energy leaks                 | ✅ Yes                           | ViewModel handles state properly; no misuse of activity lifecycle.                    |
+| 10. Make inner classes static to avoid implicit references                        | ✅ Not applicable                | No inner classes defined in the `RegisterScreen` file.                                |
+| 11. Use weak references for threading to avoid memory leaks                      | ✅ Not applicable                | No manual threading; Compose + ViewModel handles concurrency.                        |
+
 
 
 ### 2. Profiling Before Optimization
@@ -921,26 +1032,6 @@ COMPLETAR
 COMPLETAR
 
 **2.2 Memory Usage**
-
-COMPLETAR
-
-### 3. Micro-Optimization Strategy
-
-**Before Optimization:**
-
-COMPLETAR
-
-**After Optimization:**
-
-COMPLETAR
-
-### 4. Profiling After Optimization
-
-**4.1 Performance – Flutter Frames**
-
-COMPLETAR
-
-**4.2 Memory Usage**
 
 COMPLETAR
 
