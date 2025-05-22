@@ -987,7 +987,7 @@ LazyColumn(
 - State survives rotation thanks to `rememberSaveable`
 
 
-![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/CreateeventMemoryAFTER.png)
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/CreateeventMemory2AFTER.png)
 
 - Multiple allocations are still tied to **`buildCache()`** and `invoke()` in the Compose runtime, but their frequency and block size are **reduced**, indicating more stable recompositions.
 - Memory usage by `CoreTextField` is present but **no longer dominant**, suggesting effective use of `rememberSaveable` on fields like `nameError`.
