@@ -945,7 +945,7 @@ LazyColumn(
 
 **4.1 Performance**
 
-![image]()
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/CreateeventPerformanceAFTER.png)
 
 | Metric        | Value         |
 |---------------|---------------|
@@ -964,7 +964,7 @@ LazyColumn(
 
 **4.2 Memory Usage**
 
-![image]()
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/CreateeventMemoryAFTER.png)
 
 ## Memory Usage Comparison — `CreateEvent` Screen
 
@@ -987,7 +987,7 @@ LazyColumn(
 - State survives rotation thanks to `rememberSaveable`
 
 
-![image]()
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/CreateeventMemoryAFTER.png)
 
 - Multiple allocations are still tied to **`buildCache()`** and `invoke()` in the Compose runtime, but their frequency and block size are **reduced**, indicating more stable recompositions.
 - Memory usage by `CoreTextField` is present but **no longer dominant**, suggesting effective use of `rememberSaveable` on fields like `nameError`.
@@ -1029,14 +1029,15 @@ This table compares the list of suggested micro-optimizations against what is cu
 As this view was already optimized, we´ll show the current profiling
 
 **2.1 Performance**
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/SignupPerformance.png)
 
-COMPLETAR
 
 **2.2 Memory Usage**
 
 The `RegisterScreen.kt` file handles the memory and CPU profiler results indicate a highly optimized and efficient implementation.
 
-![image]()
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/SignupMemory.png)
+
 
 ### Memory Usage Summary
 
@@ -1053,13 +1054,14 @@ The `RegisterScreen.kt` file handles the memory and CPU profiler results indicat
 
 >  **Memory usage is stable**, with no spikes, memory leaks, or excessive allocation events over the observed period.
 
-## CPU & Thread Behavior
+#### CPU & Thread Behavior
 
 - CPU usage stays well below 50%, with minimal peaks — indicating efficient scheduling and execution.
 - The navigation layer does not cause performance bottlenecks or excessive recomposition.
 - No anomalous activity was detected in `RenderThread` or related threads during transitions.
 
-![image]()
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/SignupMemory2.png)
+
 | Memory Block Range | Notable Functions and Components |
 |--------------------|----------------------------------|
 | **128–256 KB**     | `updateDisplayList`, `recreateChildDisplayList`, `dispatchTouchEvent`, `measureAndLayout` |
