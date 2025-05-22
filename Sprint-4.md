@@ -630,33 +630,45 @@ As such, this view requires focused micro-optimization to improve startup time, 
 
 **2.1 Performance**
 
-COMPLETAR
+![Performance SearchEvents Before](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/SearchEvents/Performance%20Before.png)
+
+During the initial profiling of the `SearchEvents` composable in the GrowHub application, Android Studio’s CPU Profiler was used to analyze main thread workload during initial event loading, filter application, and paginated scrolling. A 20,000 ms trace revealed sustained UI thread activity between 4,000 ms and 14,000 ms, with flame chart peaks centered around `Choreographer#doFrame`, `LayoutNode.measure`, and frequent `LazyColumn#recompose` and `drawChildren` calls. These hotspots were traced to unoptimized recomposition patterns triggered by non-stable lambda references, and excessive recomposition of the entire event list upon minor state changes.
 
 **2.2 Memory Usage**
 
-COMPLETAR
+![Memory SearchEvents Before](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/SearchEvents/Memory%20Before.png)
+
+During the initial memory profiling of the `SearchEvents` composable in the GrowHub application, the Android Studio Memory Profiler was employed to observe heap and native memory usage across event loading, filter interaction, and pagination. Peak memory usage reached approximately 158 MB, distributed as follows: Others (24.1 MB), Code (46.3 MB), Stack (2.7 MB), Native (55.6 MB), and Java (29.3 MB). The increased native memory usage correlated with the frequent use of image-heavy event cards, while the Java heap footprint was notably elevated during paginated loading and filter recomputation phases.
+
+The 26.3 MB Java allocation is higher than most screens in the app and was largely driven by repeated instantiation of data models, recomposed UI lists, and the temporary accumulation of filtered datasets in memory.
 
 ### 3. Micro-Optimization Strategy
 
 **Before Optimization:**
 
-COMPLETAR
+![MOS #7 Slides SearchEvents](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/SearchEvents/MOS%20%237%20-%20Slides.png)
+
+The recomposition in the LazyColumn composable is not completely efficient due to the lack of a key in the items element.
 
 **After Optimization:**
 
-COMPLETAR
+![MOS #7 Slides SearchEvents A](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/SearchEvents/MOS%20%237%20-%20Slides%20A.png)
+
+With the key in the LazyColumn composable the recomposition was optimized.
 
 ### 4. Profiling After Optimization
 
-**4.1 Performance – Flutter Frames**
+**4.1 Performance**
 
-COMPLETAR
+![Performance SearchEvents After](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/SearchEvents/Performance%20After.png)
+
+Following targeted microoptimizations to the SearchEvents composable in the GrowHub application, performance profiling revealed a measurable reduction in main thread workload during scroll and interaction events. The flame chart now exhibits clearer gaps between Choreographer and layout passes, particularly from 5,000 ms onward, reflecting a more stable UI workload. As a result, the event list maintained a smoother frame cadence during pagination and filter application.
 
 **4.2 Memory Usage**
 
-COMPLETAR
+![Memory SearchEvents After](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/SearchEvents/Memory%20After.png)
 
-
+Memory usage post-optimization showed a more efficient allocation pattern, with total peak memory reduced to approximately 150 MB. The most significant change was observed in Java heap usage, which dropped from 29.3 MB to 24.2 MB due to the stabilization of stateful recompositions and reduction in transient object allocation.  Native memory remained relatively stable, while the code and stack segments showed minor drops in size due to improved Composable reuse and layout flattening. These changes contribute to a leaner memory profile, enhancing responsiveness on devices with tighter memory constraints.
 
 ## MO7 - Micro-optimization Strategies: Event Detail View (Kotlin)
 
@@ -987,14 +999,14 @@ LazyColumn(
 
 | Category        | Before (MB) | After (MB) | Change     |
 |----------------|-------------|------------|------------|
-| **Total**      | 238.6       | 183.0      | 🔽 -55.6 MB |
-| Java           | 39.9        | 31.8       | 🔽 -8.1 MB  |
-| Native         | 73.8        | 26.5       | 🔽 -47.3 MB |
-| Graphics       | 52.2        | 52.1       | ⚖️ -0.1 MB  |
-| Stack          | 0.3         | 0.328      | ⚖️ +0.028 MB |
-| Code           | 48.3        | 48.3       | ⚖️ 0.0 MB   |
-| Others         | 24.2        | 23.8       | 🔽 -0.4 MB  |
-| Threads        | 74          | 77         | 🔼 +3       |
+| **Total**      | 238.6       | 183.0      | -55.6 MB |
+| Java           | 39.9        | 31.8       | -8.1 MB  |
+| Native         | 73.8        | 26.5       | -47.3 MB |
+| Graphics       | 52.2        | 52.1       | -0.1 MB  |
+| Stack          | 0.3         | 0.328      | +0.028 MB |
+| Code           | 48.3        | 48.3       | 0.0 MB   |
+| Others         | 24.2        | 23.8       | -0.4 MB  |
+| Threads        | 74          | 77         | +3       |
 
 
 - **Total memory usage** reduced by over **23%**
@@ -1028,19 +1040,17 @@ This table compares the list of suggested micro-optimizations against what is cu
 
 | Micro-Optimization                                                                 | Implemented in `RegisterScreen`? | Notes                                                                                  |
 |------------------------------------------------------------------------------------|----------------------------------|----------------------------------------------------------------------------------------|
-| 1. Avoid creating unnecessary objects (e.g., inside loops)                        | ✅ Yes                           | No loops with allocations; state is managed cleanly.                                  |
-| 2. Avoid creating objects inside `View.onDraw()`                                  | ✅ Not applicable                | Jetpack Compose does not use `onDraw`; recompositions are controlled.                 |
-| 3. Prefer primitives over wrapper types                                           | ✅ Yes                           | Only basic types used (`Boolean`, `String`, etc.); no autoboxing overhead observed.   |
-| 4. Use indexed loops instead of iterator/for-each                                 | ✅ Not applicable                | No manual loops or iterations exist in this screen.                                   |
-| 5. Use memory-friendly data structures (`ArrayMap`, `SparseArray`)                | ✅ Not applicable                            | Not relevant; no explicit map structures used.                                         |
-| 6. Avoid `findViewById` (use binding instead)                                     | ✅ Yes                           | Not applicable; built entirely with Jetpack Compose.                                  |
-| 7. Use ConstraintLayout instead of nested LinearLayouts                           | ✅ Yes (Compose equivalent)     | Layouts are flat and efficient in Compose (Column, Box); no nested Views.             |                                         |
-| 8. Avoid overdrawing by using transparent backgrounds                             | ✅ Yes                           | Compose styling avoids unnecessary overlapping backgrounds.                           |
-| 9. Use lifecycle methods correctly to avoid memory/energy leaks                 | ✅ Yes                           | ViewModel handles state properly; no misuse of activity lifecycle.                    |
-| 10. Make inner classes static to avoid implicit references                        | ✅ Not applicable                | No inner classes defined in the `RegisterScreen` file.                                |
-| 11. Use weak references for threading to avoid memory leaks                      | ✅ Not applicable                | No manual threading; Compose + ViewModel handles concurrency.                        |
-
-
+| 1. Avoid creating unnecessary objects (e.g., inside loops)                        | Yes                           | No loops with allocations; state is managed cleanly.                                  |
+| 2. Avoid creating objects inside `View.onDraw()`                                  | Not applicable                | Jetpack Compose does not use `onDraw`; recompositions are controlled.                 |
+| 3. Prefer primitives over wrapper types                                           | Yes                           | Only basic types used (`Boolean`, `String`, etc.); no autoboxing overhead observed.   |
+| 4. Use indexed loops instead of iterator/for-each                                 | Not applicable                | No manual loops or iterations exist in this screen.                                   |
+| 5. Use memory-friendly data structures (`ArrayMap`, `SparseArray`)                | Not applicable                            | Not relevant; no explicit map structures used.                                         |
+| 6. Avoid `findViewById` (use binding instead)                                     | Yes                           | Not applicable; built entirely with Jetpack Compose.                                  |
+| 7. Use ConstraintLayout instead of nested LinearLayouts                           | Yes (Compose equivalent)     | Layouts are flat and efficient in Compose (Column, Box); no nested Views.             |                                         |
+| 8. Avoid overdrawing by using transparent backgrounds                             | Yes                           | Compose styling avoids unnecessary overlapping backgrounds.                           |
+| 9. Use lifecycle methods correctly to avoid memory/energy leaks                 | Yes                           | ViewModel handles state properly; no misuse of activity lifecycle.                    |
+| 10. Make inner classes static to avoid implicit references                        | Not applicable                | No inner classes defined in the `RegisterScreen` file.                                |
+| 11. Use weak references for threading to avoid memory leaks                      | Not applicable                | No manual threading; Compose + ViewModel handles concurrency.                        |
 
 ### 2. Profiling  
 As this view was already optimized, we´ll show the current profiling
@@ -1091,6 +1101,7 @@ This profiling result indicates a **stable and optimized UI**, with most allocat
 
 
 # **3. Business Questions**
+
 ##  **Sprint 2**
 
 ### **Type 2**
@@ -1120,9 +1131,6 @@ This profiling result indicates a **stable and optimized UI**, with most allocat
 * What categories are associated with the highest number of created events?
 
 **Type 4 Justification:** Understanding which event categories generate the most activity provides actionable insights into user interests and market demand. This data can be monetized by partnering with organizations that specialize in those categories, promoting relevant third-party content, or tailoring in-app recommendations and sponsored events. It also positions the platform as a data-driven partner for institutions seeking to align with user behavior and capitalize on high-engagement topics.
-
-
-
 
 ##  **Sprint 3**
 
