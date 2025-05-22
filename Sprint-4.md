@@ -494,7 +494,6 @@ Also, the stability of the RSS (Resident Set Size) line, which does not show unu
 
 Overall, the profiling results post-optimization validate the implemented strategies. Both frame rendering and memory usage have been optimized, aligning with best practices in performance tuning and widget design in Flutter. These changes collectively enhance the scalability, fluidity, and responsiveness of the SearchEventView.
 
-
 ## MOS4 - Micro-optimization Strategies: MyEvents View (Kotlin)
 
 ### 1. Context Overview
