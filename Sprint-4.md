@@ -1454,6 +1454,19 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored data type** | No data stored locally. |
 | **Justification** | In event registration systems, it is critical to control capacity and prevent overbooking. By disabling the "Book Event" button during offline periods, the app ensures that registrations only happen when real-time seat availability is verifiable. Showing clear placeholders for connection loss and recovery maintains user trust and avoids frustration, while protecting event organizers from logistical issues caused by offline, uncontrolled registrations. |
 
+## ECS15 - Attendees Offline Synchronization and Placeholder Feedback
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS15 - Attendees Offline Synchronization and Placeholder Feedback |
+| **Event Description** | The app stores the list of attendees for events the user has created or joined in local storage to support offline access. A placeholder is shown when no internet connection is detected. |
+| **System Response** | **Data Capture**: Attendee lists are fetched for each relevant event while online.<br><br>**Offline Storage**: Lists are stored locally using Room (in Kotlin app) and Hive (in Flutter app).<br><br>**Placeholder Display**: A UI placeholder appears when offline, informing the user that attendee information is temporarily unavailable. |
+| **Possible Antipatterns** | - **Stale Data**: Attendee list may not reflect recent registrations or removals.<br>- **Storage Overhead**: Unbounded caching of attendee data for many events.<br>- **Sync Conflicts**: Offline edits to attendee status may conflict with remote changes. |
+| **Caching and Retrieving Strategy** | **Caching**: Attendee data is saved per event in Room (Kotlin) or Hive (Flutter), linked by event ID.<br><br>**Retrieving**: On screen load, cached attendees are displayed if offline. When online, the app fetches the latest data from Firestore. |
+| **Storage Type** | **Local Storage**: Room database.<br>**Remote Storage**: Firebase Firestore (`events`, `attendees`, `users`). |
+| **Stored Data Type** | - Event ID<br>- Attendee User ID<br>- Username<br>- Profile Picture URL<br>- Attendance Status<br>- Timestamp |
+| **Justification** | Offline access to attendee lists allows organizers and participants to reference participation details regardless of connectivity. It supports better coordination and planning, especially in low-connectivity environments. |
+
 # **5. Local Storage Strategies**
 
 ## **Android** (Kotlin)
@@ -1498,6 +1511,10 @@ The LRU (Least Recently Used) caching strategy is an excellent choice for managi
 In the context of our app, using LRU caching for offline profile storage allows for the quick retrieval of profile data without overwhelming the device’s local storage. Given that user profiles are central to the app’s functionality and likely to be accessed frequently, LRU ensures that the app remains responsive by keeping this essential information readily available.
 
 Additionally, LRU caching prevents unnecessary resource consumption by limiting the amount of profile data stored at any given time. It strikes a balance between efficient memory usage and fast data access, which is especially important for mobile apps that run on devices with limited storage.
+
+### **Coil**
+
+In the GrowHub project, **Coil** (Coroutine Image Loader) is used to efficiently load and display images from remote URLs within Jetpack Compose UIs. It enables asynchronous image fetching with built-in caching, smooth crossfades, and low memory overhead, which is particularly useful for displaying profile pictures, event banners, and category icons. Coil's integration with Compose through `AsyncImage` ensures declarative, lifecycle-aware image rendering that enhances performance and responsiveness, especially during fast scrolling and recompositions.
 
 ## **Android** (Flutter)
 
@@ -1626,6 +1643,8 @@ Although we did not use true multithreading like Isolates, applying logical mult
 ---
 # **8. Implemented Features**
 
+## **Sprint 2**
+
 * **Use of a phone sensor (GPS)**
 
 We implemented location-based features using the device's GPS sensor. This is used to display the position of available events on a map, allowing users to view and navigate to event venues based on their current physical location.
@@ -1650,25 +1669,25 @@ Authentication was implemented through the Sign Up and Sign In flows. During Sig
 
 The map view uses the Google Maps API to display event locations interactively. This integration supports geolocation, map rendering, and marker placement for each event based on coordinates retrieved from Firestore.
 
-* **Event Detail**
-
-Implemented a fully responsive and data-driven event detail screen. This view fetches event data dynamically from Firebase Firestore based on the selected event name and displays comprehensive information including the event’s name, description, category, location, cost, date, skills involved, and speakers. The user interface was structured using reusable components such as information cards, form fields, and conditional sections. Loading states were handled gracefully with visual indicators to maintain a smooth and responsive experience during data fetching or offline operation. Null values and missing information were managed through default placeholders, ensuring the stability and consistency of the screen. The design prioritized modularity to maintain coherent styles and layouts across different parts of the application, while responsive elements and scrollable containers were implemented to adapt seamlessly to different screen sizes, enhancing overall usability.
-
-* **Skills Preferences**
-
-Implemented the interests selection screen, which allows users to choose up to three skills they are interested in during the registration process. This view is built using a dynamic grid layout that loads the available skills from Firebase Firestore. Users can tap on skill cards to select or deselect their interests, with visual feedback and selection state managed through Jetpack Compose’s stateful components. Selected skills are cached temporarily in memory (RegistrationCache) to support continuity in the multi-step registration flow. The final submission includes real-time validation of network availability, ensuring that user data is only sent to Firebase when a stable connection is present. This enhances UX by preventing data loss and improving user trust in the process.
-
 * **Profile**
 
 Accessing personal information is a core part of any event platform, and making user profiles available offline ensures that users always have access to their basic details (even without internet) enhancing usability, particularly for users in low-connectivity scenarios or those who frequently check their data while commuting. In the Kotlin implementation, the feature uses an LRU (Least Recently Used) caching strategy to store the most recently viewed profile data in memory, allowing the app to display cached information along with a placeholder that communicates the loss of connectivity when offline. Meanwhile, in the Flutter implementation, Hive (a local storage solution) is used to persistently store the user's basic profile information, including full name, headline, followers and following count, and description, ensuring that this data remains available even if the app is closed or the device is restarted. The profile picture is managed separately using cached_network_image, which caches the image locally after it is first downloaded; if the user loses connectivity, the app retrieves the profile data from Hive and loads the cached profile picture if available, otherwise showing a default placeholder image. Implemented as part of ECS – Profile, this system strengthens both performance and user trust by ensuring that essential information remains accessible under all circumstances, whether through in-memory caching (Kotlin) or persistent local storage and image caching (Flutter).
+
+* **My Events**
+
+Users expect to access their event history and upcoming plans regardless of their network status—especially if they’re preparing for an event or reviewing past participation. To support this, the ECS - MyEvents feature caches all user-related events (created, upcoming, and past) for offline access. Using local storage with Room, the app ensures that users can view their event timeline anytime. If connectivity is lost, the screen still displays stored data, along with a placeholder to indicate that live updates are unavailable. This approach not only improves reliability but also reinforces the app’s role as a dependable tool for managing one’s professional or academic event life.
+
+## **Sprint 3**
+
+* **Event Detail**
+
+Implemented a fully responsive and data-driven event detail screen. This view fetches event data dynamically from Firebase Firestore based on the selected event name and displays comprehensive information including the event’s name, description, category, location, cost, date, skills involved, and speakers. The user interface was structured using reusable components such as information cards, form fields, and conditional sections. Loading states were handled gracefully with visual indicators to maintain a smooth and responsive experience during data fetching or offline operation. Null values and missing information were managed through default placeholders, ensuring the stability and consistency of the screen. The design prioritized modularity to maintain coherent styles and layouts across different parts of the application, while responsive elements and scrollable containers were implemented to adapt seamlessly to different screen sizes, enhancing overall usability.
 
 * **Search Events**
 
 Helping users discover new opportunities is one of the app’s primary goals, and this feature ensures that users can still see a set of events even when they lose connectivity. It’s especially useful in dynamic environments like universities, where users may frequently switch between strong and weak signals. Implemented as part of ECS - SearchEvents, the app stores the first five events loaded during an online session using local storage. These events are then available offline, offering quick previews without requiring a connection. If users try to fetch more results without internet, a clearly styled placeholder with a WiFi-off icon appears. This makes the system resilient and user-friendly, while also reinforcing transparent communication around app limitations.
 
-* **My Events**
-
-Users expect to access their event history and upcoming plans regardless of their network status—especially if they’re preparing for an event or reviewing past participation. To support this, the ECS - MyEvents feature caches all user-related events (created, upcoming, and past) for offline access. Using local storage with Room, the app ensures that users can view their event timeline anytime. If connectivity is lost, the screen still displays stored data, along with a placeholder to indicate that live updates are unavailable. This approach not only improves reliability but also reinforces the app’s role as a dependable tool for managing one’s professional or academic event life.
+## **Sprint 4**
 
 * **Event Attendees**
 
@@ -1677,13 +1696,17 @@ This screen has two main purposes. First, it helps attendee users explore who el
 About data handling, the screen works both online and offline. When there is an internet connection, the app uses the list of attendee IDs from the event and fetches the profile information of each user from Firebase. Then, it saves this information in local storage using Hive and Drift (or Room in Kotlin) so that it can be used later without internet. If there is no connection, the screen automatically shows the information saved in local storage from the last time the app had access to the internet.
 This combination of personal attendee information, group insights, and offline support makes the app more useful for event planning and also helps users make professional or academic connections more easily.
 
+* **Skills Preferences**
+
+Implemented the interests selection screen, which allows users to choose up to three skills they are interested in during the registration process. This view is built using a dynamic grid layout that loads the available skills from Firebase Firestore. Users can tap on skill cards to select or deselect their interests, with visual feedback and selection state managed through Jetpack Compose’s stateful components. Selected skills are cached temporarily in memory (RegistrationCache) to support continuity in the multi-step registration flow. The final submission includes real-time validation of network availability, ensuring that user data is only sent to Firebase when a stable connection is present. This enhances UX by preventing data loss and improving user trust in the process.
+
 ---
 
 # **9. Ethics Video**
 
-You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/ohwTL_RDmtg) directly.
+You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link]() directly.
 
-[![Ethics Video - Sprint 3](https://img.youtube.com/vi/ohwTL_RDmtg/0.jpg)](https://youtu.be/ohwTL_RDmtg)
+[![Ethics Video - Sprint 4]()
 
 ---
 
@@ -1733,8 +1756,6 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        - Prepared slides
        - Recorded the introduction and social impact slides
 
-
-     
 2. **Juan Manuel Jáuregui**
 
   - **Final Deliverable**
@@ -1744,45 +1765,29 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        - ECS
        - Multithreading
 
-     - **Search Events View**
-       - Designed and implemented the event discovery screen using Jetpack Compose, incorporating filters for search, type, category, location, date, and skill.
-       - Integrated pagination with functionality to load events in batches of 3 for smoother performance.
-       - Implemented ECS caching strategy that stores the first 5 events in local Room database for offline access.
+     - **Attendees View**
+       - Designed and implemented the attendees screen using Jetpack Compose.
+       - Implemented ECS caching strategy that stores the first 5 attendees in local Room database for offline access.
        - Added resilient UI states including loading placeholders and a connectivity-aware fallback when the user is offline.
-       - Ensured user feedback when no data is available due to connectivity issues or empty filters.
-
-     - **My Events View**
-       - Developed the “My Events” screen to organize events into three categories: upcoming, previous, and created-by-me.
-       - Implemented Firebase and Room integration to support online and offline viewing of all user-related events.
-       - Implemented UI placeholders and messaging to inform the user when there is no connection or no events to display.
-       - Ensured ECS compliance by storing and retrieving all relevant events based on network state.
+       - Ensured user feedback when no data is available due to connectivity issues.
 
      - **Profile View**
-       - Enhanced the user profile screen to support offline accessibility through LRU cache storage.
-       - Implemented a system that retrieves and caches user data locally, allowing for fast access and availability without internet.
-       - Integrated visual feedback with placeholders when the user is offline and profile data cannot be updated.
-       - Strengthened user trust and consistency by showing the most recent cached version while preventing network-dependent crashes.
+       - Added microoptimizations to ensure better performance.
 
-     - **ChatBot View**
-       - Designed the floating chatbot button and interaction panel following MVVM architecture.
-       - Implemented visual indicators (green for online, red for offline) to inform users of AI availability in real-time.
-       - Disabled input when offline and displayed a message placeholder to prevent message sending errors and set clear expectations.
-       - Contributed to a smooth user experience by tightly coupling connectivity detection with UI responsiveness.Strengthened user trust and consistency by showing the most recent cached version while preventing network-dependent crashes.
-       - Fully aligned with ECS strategy by handling user interaction in both online and offline contexts, enhancing trust in app reliability.
+     - **MyEvents View**
+       - Added microoptimizations to ensure better performance.
+
+     - **SearchEvents View**
+       - Ensured better performance by implementing an LRUCache structure.
+       - Added microoptimizations to ensure better performance.
 
     - **Eventual Connectivity Strategy (ECS)**
-       - **ECS4**: Offline User Profile Caching and Placeholder Handling.
-       - **ECS5**: SearchEvents Offline Access and Placeholder Feedback
-       - **ECS6**: MyEvents Offline Synchronization and Placeholder Feedback
-       - **ECS7**: Chatbot Offline Indicator and Input Blocking
-
-     - **Connectivity Observer**
-       - Incorporated `Connectivity Observer` for network handling across the application.
+       - **ECS15**: Attendees Offline Synchronization and Placeholder Feedback
 
      - **Documentation & ECS Reporting**
        - Authored Markdown-based ECS tables for project wiki.
        - Described system behavior, storage types, caching, and justifications in structured ECS reports.
-       - Described LRU caching strategy
+       - Described LRU and Coil caching strategy
        - Described Room database local storage strategy
 
      - **Ethics Video**
