@@ -510,7 +510,7 @@ During the initial profiling of the `MyEventsCard` composable within the Growhub
 
 In the flame chart, between 5,000 ms and 20,000 ms, the main thread shows sustained bursts of high-frequency invocations—predominantly `android.os.MessageQueue.nativePollOnce`, `Choreographer#doFrame`, `performTraversals`, and `dispatchDraw`. This clustering suggests continuous recomposition and draw passes, likely triggered by dynamic image loading with `rememberAsyncImagePainter`, excessive layout nesting, and redundant recomposition scopes caused by unnecessary `Modifier` chains and lack of proper memoization.
 
-After applying microoptimizations (such as flattening the layout structure, removing `.fillMaxSize()` after `.size()`, and wrapping expensive computations like the image painter inside `remember`), subsequent profiling demonstrated noticeably reduced vertical density in the flame chart. The frequency of draw and layout-related tasks decreased, and gaps between frames became more pronounced, indicating improved idle time on the main thread.
+After applying microoptimizations (such as flattening the layout structure, removing `.fillMaxSize()` after `.size()`, subsequent profiling demonstrated noticeably reduced vertical density in the flame chart. The frequency of draw and layout-related tasks decreased, and gaps between frames became more pronounced, indicating improved idle time on the main thread.
 
 This improvement is further validated by the upper CPU usage graph, where overall CPU activity becomes less erratic and more stable post-optimization. These changes lead to smoother scrolling and better frame pacing, reducing the likelihood of dropped frames.
 
