@@ -1003,7 +1003,7 @@ This screen allows users to register by entering their **full name**, **email ad
 
 
 
-### 3. Micro-Optimization Strategy
+### 2. Micro-Optimization Strategy
 
 # Micro-Optimizations in `RegisterScreen`
 
@@ -1025,7 +1025,8 @@ This table compares the list of suggested micro-optimizations against what is cu
 
 
 
-### 2. Profiling Before Optimization
+### 2. Profiling  
+As this view was already optimized, we´ll show the current profiling
 
 **2.1 Performance**
 
@@ -1033,8 +1034,41 @@ COMPLETAR
 
 **2.2 Memory Usage**
 
-COMPLETAR
+The `RegisterScreen.kt` file handles the memory and CPU profiler results indicate a highly optimized and efficient implementation.
 
+![image]()
+
+### Memory Usage Summary
+
+| Segment         | Value       |
+|-----------------|-------------|
+| **Total**       | 172.7 MB    |
+| **Java**        | 29.8 MB     |
+| **Native**      | 27.5 MB     |
+| **Graphics**    | 44.5 MB     |
+| **Stack**       | 300 KB      |
+| **Code**        | 47.7 MB     |
+| **Others**      | 22.9 MB     |
+| **Allocated**   | N/A         |
+
+>  **Memory usage is stable**, with no spikes, memory leaks, or excessive allocation events over the observed period.
+
+## CPU & Thread Behavior
+
+- CPU usage stays well below 50%, with minimal peaks — indicating efficient scheduling and execution.
+- The navigation layer does not cause performance bottlenecks or excessive recomposition.
+- No anomalous activity was detected in `RenderThread` or related threads during transitions.
+
+![image]()
+| Memory Block Range | Notable Functions and Components |
+|--------------------|----------------------------------|
+| **128–256 KB**     | `updateDisplayList`, `recreateChildDisplayList`, `dispatchTouchEvent`, `measureAndLayout` |
+| **256–384 KB**     | `performTraversals`, `recompose`, `doFrame`, `updateRootDisplayList`, `observe()` |
+| **384–512 KB**     | `updateViewTree`, `draw()`, `invoke()`, `dispatchDraw`, `observeRead()` |
+| **512–640 KB**     | `draw()`, `onDeliverToNext`, `updateDisplayListIfDirty`, `performMeasure`, `recreateChildDisplayList()` |
+
+
+This profiling result indicates a **stable and optimized UI**, with most allocations being expected in Compose-heavy applications. Current implementation appears efficient; minor tuning could further reduce redraw pressure in edge cases.
 
 
 # **3. Business Questions**
