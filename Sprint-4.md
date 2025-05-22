@@ -966,7 +966,6 @@ LazyColumn(
 
 ![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/CreateeventMemoryAFTER.png)
 
-## Memory Usage Comparison — `CreateEvent` Screen
 
 | Category        | Before (MB) | After (MB) | Change     |
 |----------------|-------------|------------|------------|
@@ -1039,7 +1038,7 @@ The `RegisterScreen.kt` file handles the memory and CPU profiler results indicat
 ![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%202%20/Sprint4/SignupMemory.png)
 
 
-### Memory Usage Summary
+ *Memory Usage Summary*
 
 | Segment         | Value       |
 |-----------------|-------------|
@@ -1054,7 +1053,7 @@ The `RegisterScreen.kt` file handles the memory and CPU profiler results indicat
 
 >  **Memory usage is stable**, with no spikes, memory leaks, or excessive allocation events over the observed period.
 
-#### CPU & Thread Behavior
+ CPU & Thread Behavior
 
 - CPU usage stays well below 50%, with minimal peaks — indicating efficient scheduling and execution.
 - The navigation layer does not cause performance bottlenecks or excessive recomposition.
@@ -1074,10 +1073,16 @@ This profiling result indicates a **stable and optimized UI**, with most allocat
 
 
 # **3. Business Questions**
+##  **Sprint 2**
 
-## **Type 1**
+### **Type 4**
 
-### BQ: What is the average loading time of each screen?
+
+##  **Sprint 3**
+
+### **Type 1**
+
+#### BQ: What is the average loading time of each screen?
 **Type 1 Justification:** Measuring the average loading time of each screen is critical for understanding the technical performance and perceived responsiveness of the app.
 
 This metric is essential for:
@@ -1093,9 +1098,9 @@ Consistent tracking enables:
 
 Ultimately, knowing the average loading times ensures that the app meets users' expectations for speed and fluidity, enhancing retention and overall experience.
 
-## **Type 3**
+### **Type 3**
 
-### BQ: How many times does a user interact with the map screen?
+#### BQ: How many times does a user interact with the map screen?
 
 **Type 3 Justification:** Tracking how often users interact with the Map Screen gives valuable insights into the real-world importance of geospatial discovery and event browsing within the app.
 
@@ -1113,7 +1118,7 @@ Consistent interaction signals:
 Ultimately, knowing how often the map screen is used helps ensure development focus aligns with user preferences, enhancing both usability and strategic feature planning.
 
 
-### BQ: How many times does a user interact with the search events feature?
+#### BQ: How many times does a user interact with the search events feature?
 
 **Type 3 Justification:** Measuring how often users interact with the Search Events feature provides direct insight into its real-world relevance and utility within the app. 
 
@@ -1129,7 +1134,7 @@ Consistent interaction signals:
 
 Ultimately, knowing how often this feature is used helps align development resources with actual user behavior, improving both the product and the user experience.
 
-### BQ: Which are the most used features on the Home view?
+#### BQ: Which are the most used features on the Home view?
 
 **Type 3 Justification:** Measuring which features are most used on the Home view provides direct insight into what users value and rely on most when they open the app.
 
@@ -1147,7 +1152,7 @@ Consistent interaction signals:
 - A foundation for introducing advanced capabilities, like personalized Home layouts or targeted onboarding, based on actual usage.
 
 
-### BQ: How many times was the chatbot accessed?
+#### BQ: How many times was the chatbot accessed?
 
 **Type 3 Justification:** Tracking how many times users access the chatbot via the dedicated button on the Home screen provides direct insight into how visible and useful this feature is within the main user flow. Since the Home screen serves as a central hub for navigation, analyzing chatbot access from this entry point helps evaluate its relevance and discoverability.
 
@@ -1164,7 +1169,7 @@ Consistent interaction signals:
 - Supports UX decisions such as adding contextual prompts, improving button prominence, or integrating the chatbot into more flows.
 - Establishes a baseline for usage trends, which can inform future personalization, like suggesting chatbot help when users appear stuck or inactive.
 
-### BQ: How many times was the Event Detail screen accessed per event?
+#### BQ: How many times was the Event Detail screen accessed per event?
 
 **Type 3 Justification:** Tracking how many times users access the Event Detail screen for each event provides direct insight into the engagement and visibility of this newly designed feature. Since the Event Detail screen was recently redesigned and enhanced to offer richer information (such as start/end dates, location, skills required, speaker profile, and dynamic booking capabilities), measuring access frequency helps evaluate whether the improvements are effectively driving user interest and exploration.
 
@@ -1181,9 +1186,9 @@ Consistent tracking signals:
 - Supports UX improvements to further optimize the Event Detail screen, ensuring it remains a critical step in the event discovery and booking funnel.
 - Establishes a baseline for analyzing future trends, such as evaluating if the addition of new features (e.g., event ratings, host profiles, recommendations) could increase or decrease event engagement over time.
 
-## **Type 4**
+### **Type 4**
 
-### BQ: What are the most in-demand skills among users in the app when creating an account at GrowHub?
+#### BQ: What are the most in-demand skills among users in the app when creating an account at GrowHub?
 
 **Type 4 Justification:** Identifying the most popular skills allows the platform to align its event offerings with the actual interests and learning goals of its user base. 
 
@@ -1198,6 +1203,13 @@ Focusing on these high-demand skills enables:
 - Increased **user satisfaction** and **long-term retention**
 
 Ultimately, this aligns user needs with business growth opportunities.
+
+
+
+## **Sprint 4**
+### **Type 1**
+### **Type 5**
+
 
 ---
 
