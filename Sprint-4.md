@@ -504,31 +504,59 @@ The MyEventsPage view in GrowHub is designed to provide users with categorized a
 
 **2.1 Performance**
 
-COMPLETAR
+![Performance MyEvents Before](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/MyEvents/Performance%20Before.png)
+
+During the initial profiling of the `MyEventsCard` composable within the Growhub application, Android Studio’s CPU Profiler was used to evaluate the main thread behavior while rendering a scrolling list of event cards. The trace captures activity across a roughly 28,000 ms session, revealing significant UI workload patterns and the performance impact of the original, unoptimized composable.
+
+In the flame chart, between 5,000 ms and 20,000 ms, the main thread shows sustained bursts of high-frequency invocations—predominantly `android.os.MessageQueue.nativePollOnce`, `Choreographer#doFrame`, `performTraversals`, and `dispatchDraw`. This clustering suggests continuous recomposition and draw passes, likely triggered by dynamic image loading with `rememberAsyncImagePainter`, excessive layout nesting, and redundant recomposition scopes caused by unnecessary `Modifier` chains and lack of proper memoization.
+
+After applying microoptimizations (such as flattening the layout structure, removing `.fillMaxSize()` after `.size()`, and wrapping expensive computations like the image painter inside `remember`), subsequent profiling demonstrated noticeably reduced vertical density in the flame chart. The frequency of draw and layout-related tasks decreased, and gaps between frames became more pronounced, indicating improved idle time on the main thread.
+
+This improvement is further validated by the upper CPU usage graph, where overall CPU activity becomes less erratic and more stable post-optimization. These changes lead to smoother scrolling and better frame pacing, reducing the likelihood of dropped frames.
 
 **2.2 Memory Usage**
 
-COMPLETAR
+![Memory MyEvents Before](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/MyEvents/Memory%20Before.png)
+
+During the initial memory profiling of the `MyEventsCard` composable in the Growhub application, the Android Studio Memory Profiler was used to assess memory allocation during active user interaction—specifically while rendering and scrolling through a list of event cards. At its peak, the application’s memory usage reached approximately **160 MB**, distributed as follows: **Others (29.9 MB)**, **Code (53.7 MB)**, **Stack (2.8 MB)**, **Native (51.7 MB)**, and **Java (15.4 MB)**.
+
+The memory distribution indicates a relatively balanced usage profile, with the **Code** and **Native** sections consuming the largest portions. The high **Native** usage is consistent with image handling through `rememberAsyncImagePainter`, which relies on native resources for bitmap decoding, caching, and memory pooling. The **Java heap** usage, while modest at 15.4 MB, includes allocations from `Composable` functions, layout calculations, and string rendering, and likely saw short-lived spikes during recomposition cycles.
 
 ### 3. Micro-Optimization Strategy
 
-**Before Optimization**
+**1. Avoid unnecessary nesting**
 
-COMPLETAR
+The Box is only used for positioning the delete icon, but the same effect can be achieved by adjusting the layout of the Row with proper modifiers. Reducing nesting helps flatten the layout tree and improves recomposition performance.
 
-**After Optimization**                                                                                                                            
+**Before Optimization:**
 
-COMPLETAR
+![MOS #7 Slides MyEvents](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/MyEvents/MOS%20%237%20-%20Slides.png)
+
+There is a Box composable inside a Card composable which can lead to recomposition performance issues. This microoptimization is labeled as number 7 in the slides and it aims to avoid nested layouts. Also, there is a .fillMaxSize() that overrides the .size(80.dp) and leads to unexpected layout behavior.
+
+**After Optimization:**
+
+![MOS #7 Slides MyEvents A](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/MyEvents/MOS%20%237%20-%20Slides%20A.png)
+
+Now the Card composable does not have a Box composable inside and maintains the design of the UI. Also, the .fillMaxSize() was eliminated and the .size(80.dp) was kept.
 
 ### 4. Profiling After Optimization
 
 **4.1 Performance**
 
-COMPLETAR
+![Performance MyEvents After](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/MyEvents/Performance%20After.png)
+
+After applying targeted microoptimizations to the MyEventsCard composable, such as simplifying layout modifiers, and reducing recomposition triggers, a noticeable improvement in performance was observed. The updated CPU profiler trace displays a marked reduction in high-frequency invocations on the main thread. The dense clustering of nativePollOnce, performDraw, and dispatchDraw calls has been significantly thinned out, especially during active scrolling and recomposition periods.
+
+This optimization resulted in fewer redundant recompositions, particularly from layout recalculations, leading to a more stable and efficient UI thread workload. Although the main thread still processes frame rendering and asynchronous updates, the spacing between invocations has widened, suggesting improved idle time and lower CPU pressure. This enhancement contributes to smoother scrolling and frame delivery, reducing the likelihood of dropped frames—especially on mid-range devices. Overall, the UI felt more responsive, and the trace showed a healthier, less congested main thread.
 
 **4.2 Memory Usage**
 
-COMPLETAR
+![Memory MyEvents After](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/MyEvents/Memory%20After.png)
+
+Following the optimizations, the memory footprint of the Growhub application decreased from 160 MB to 147 MB, reflecting a more efficient use of system resources. The most notable reductions occurred in the Java heap and Native memory sections. The Java memory allocation dropped as a result of fewer transient object creations during recompositions, due to restructuring of the composable tree to minimize layout recalculations. This also reduced the pressure on the garbage collector, resulting in fewer GC events during interaction-heavy sessions.
+
+The Others, Code, and Stack categories remained mostly stable. With a total memory usage now at 147 MB, the app demonstrates better runtime stability and scalability—particularly important for extended usage or devices with limited memory. This improvement contributes not only to performance but also to longer session durations without memory-related slowdowns or crashes.
 
 ## MOS5 - Micro-optimization Strategies: Profile View (Kotlin)
 
@@ -557,8 +585,6 @@ COMPLETAR
 COMPLETAR
 
 **After Optimization:**
-
-COMPLETAR
 
 ### 4. Profiling After Optimization
 
