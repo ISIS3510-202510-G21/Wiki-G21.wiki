@@ -572,29 +572,47 @@ Given the rich content and the dynamic data loading from both Firestore and loca
 
 **2.1 Performance**
 
-COMPLETAR
+![Performance Profile Before](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Profile/Performance%20Before.png)
+
+During the initial profiling of the ProfileView composable in the Growhub application, Android Studio’s CPU Profiler was used to assess main thread behavior during the initial rendering and subsequent user interactions with the profile screen. A trace captured over a 20,000 ms session highlighted consistent UI thread pressure during early rendering intervals, particularly from 3,000 ms to 12,000 ms. The flame chart revealed dense activity from android.os.MessageQueue.nativePollOnce, Choreographer#doFrame, measureAndLayout, and repeated drawChildren invocations. These performance hotspots were linked to deep layout hierarchies, and redundant recompositions triggered by unscoped state reads
+
+Notably, the nested Column layouts, and inline conditional rendering of the image all contributed to increased layout passes and recomposition churn. The absence of derivedStateOf and inefficient modifier chaining amplified the impact, especially during lifecycle state changes or minor recompositions triggered from the ViewModel.
 
 **2.2 Memory Usage**
 
-COMPLETAR
+![Memory Profile Before](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Profile/Memory%20Before.png)
+
+During the initial memory profiling of the ProfileView composable in the Growhub application, the Android Studio Memory Profiler was utilized to monitor heap allocation and native memory usage during the screen’s initial rendering and light user interaction. Peak memory usage reached approximately 137 MB, with the distribution as follows: Others (26.2 MB), Code (43 MB), Stack (2.6 MB), Native (47.1 MB), and Java (17.5 MB).
+
+This memory profile reflects a moderate memory footprint, with Code and Native again dominating due to the presence of image rendering and font/text drawing at the native level. The Java heap allocation of 17.5 MB is slightly elevated compared to other screens, primarily due to dynamic recomposition of state-driven UI elements such as the profile name, interests, and action buttons, as well as the allocation of intermediate strings and text layout objects. The elevated Java usage was most prominent during screen transitions and recomposition triggered by LaunchedEffect and observable ViewModel state updates.
 
 ### 3. Micro-Optimization Strategy
 
 **Before Optimization:**
 
-COMPLETAR
+![MOS #7 Slides Profile](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Profile/MOS%20%237%20-%20Slides.png)
+
+The view is organized with a Column composable that lays out everything immediately. However, a LazyColumn composable achieves the same and defers rendering until needed which results in lower memory usage.
 
 **After Optimization:**
+
+![MOS #7 Slides Profile A](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Profile/MOS%20%237%20-%20Slides%20A.png)
+
+The use of a LazyColumn composable results in lower memory usage.
 
 ### 4. Profiling After Optimization
 
 **4.1 Performance**
 
-COMPLETAR
+![Performance Profile After](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Profile/Performance%20After.png)
+
+After applying targeted microoptimizations to the ProfileView composable—such as restructuring the layout hierarchy, the updated profiling session showed notable improvements in main thread activity. The CPU flame chart, particularly between 5,000 ms and 15,000 ms, exhibited reduced frequency of layout and draw operations, as evidenced by lower invocation rates of Choreographer#doFrame, ViewRootImpl.performTraversals, and dispatchDraw. The visual density of the flame chart decreased, indicating fewer and more efficient UI passes. Additionally, idle periods between frame renders became more pronounced, suggesting that the system had more breathing room for background processing and GC events. This optimization translated to smoother transitions and snappier UI responsiveness, especially when toggling editable fields or navigating between tabs.
 
 **4.2 Memory Usage**
 
-COMPLETAR
+![Memory Profile After](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Profile/Memory%20After.png)
+
+Following optimization of the ProfileView composable, memory profiling revealed a measurable improvement in both allocation behavior and total memory footprint. Peak usage decreased to approximately 132 MB, with Java heap usage dropping from 17.1 MB to 16.2 MB, and Native memory reducing slightly to 41.3 MB. GC frequency during user interaction was also reduced, confirming a lower pressure on the Java heap. Overall, the optimized ProfileView demonstrates a leaner memory profile, with fewer temporary allocations and improved reuse of layout making it better suited for long-running sessions and low-memory environments.
 
 ## MOS6 - Micro-optimization Strategies: SearchEvents View (Kotlin)
 
