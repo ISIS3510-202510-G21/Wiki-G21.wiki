@@ -1604,6 +1604,20 @@ Ultimately, this aligns user needs with business growth opportunities.
 | **Stored Data Type** | - Event ID<br>- Attendee User ID<br>- Username<br>- Profile Picture URL<br>- Attendance Status<br>- Timestamp |
 | **Justification** | Offline access to attendee lists allows organizers and participants to reference participation details regardless of connectivity. It supports better coordination and planning, especially in low-connectivity environments. |
 
+## ECS16 – Select Categories with Offline Draft and Completion Reminder
+
+| Attribute | Details |
+|----------|---------|
+| **Title/ID** | ECS16 – Select Categories with Offline Draft and Completion Reminder |
+| **Event Description** | After sign-up, users are prompted to select up to 5 favorite event categories. If the app detects no internet connection, it allows the selection to be saved as a local draft and disables final submission. The app later reminds users to complete this step when the connection is restored. |
+| **System Response** | - If offline, the category list is loaded from local DB (Drift). <br><br> - Selected categories are saved locally in Hive as a draft (pending_favorite_categories). <br><br> - The “Continue” button is disabled and replaced with a message ("You are offline. Your selection will be saved.") <br><br> - When the app detects connectivity again, a notification/dialog prompts the user to complete category selection. <br><br> - If the user completes the process, the draft is deleted after syncing with Firebase. |
+| **Possible Antipatterns** | - **Draft Loss** If the draft is not synced and Hive is cleared, preferences are lost. <br> - **Reminder Overlooked:** If the user ignores the reminder, the onboarding step is never completed. <br> - **Duplicate Submit:** If sync is triggered multiple times. |
+| **Caching and Retrieving Strategy** | **Caching**: User selections are stored in Hive under key pending_favorite_categories. <br><br> **Retrieving**: On next app launch or reconnect event, the app checks for a pending draft. If found, a banner or dialog invites the user to resume and complete. |
+| **Storage Type** | **Local Storage**: Hive box onboarding_drafts. <br> **Remote Storage**: Firebase Firestore (users.favoriteCategories[]). |
+| **Stored Data Type** | - Draft: List<String> of category IDs. <br> - Fetched categories: From local Drift table (categories) or from Firebase. |
+| **Justification** | This strategy ensures the onboarding process remains robust even when the connection fails after sign-up. Users retain their progress, reducing frustration. It also supports a seamless UX by preserving selections and deferring submission until reconnection. |
+
+
 # **5. Local Storage Strategies**
 
 ## **Android** (Kotlin)
