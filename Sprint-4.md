@@ -44,6 +44,11 @@
 --- 
 # **1. GrowHub Value Proposition**
 
+GrowHub connects students, professionals, and organizers on a centralized platform to discover, register, and engage with skill-development events. By integrating personalized recommendations, networking tools, and event management features, GrowHub maximizes access to both free and paid learning opportunities while enhancing visibility for organizers. This ensures that users find the right events, expand their professional network, and that organizers reach their target audience effectively, creating a seamless and impactful experience for all.
+
+To fulfill this purpose, GrowHub has implemented a wide set of features. The app offers location-based services using GPS to show events on a map and suggest nearby opportunities in real time. Its recommendation system adapts to each user’s interests through event participation patterns, going beyond simple keyword filtering. Views such as Profile, My Events, Search Events, and Event Detail work both online and offline, with support for graceful degradation, placeholders, and offline data access. Users can filter events by type, category, location, and date, and review attendee profiles and group statistics. The chatbot is connectivity-aware, showing status indicators and disabling input when offline to avoid failed interactions. Additionally, users select their interests during registration, shaping their experience from the beginning. This comprehensive feature set ensures that GrowHub remains a reliable, personalized, and accessible tool for navigating professional development opportunities.
+
+
 # **2. Micro-optimization Strategies**
 
 ## MOS1 - Micro-optimization Strategies: MyEvents View (Flutter)
@@ -1402,6 +1407,24 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 ## **Sprint 4**
 ### **Type 1**
+
+### **Type 3**
+
+#### BQ: How many times is the attendee feature accessed from the Event Detail screen and after a successful event registration?
+
+**Type 3 Justification:** This question is classified as Type 3 because it focuses on analyzing user interaction with a specific feature to guide decisions on modifying, updating, or improving it.
+
+By tracking how often users access the attendee list (either out of curiosity in the Event Detail view or immediately after registering for an event), the development team can evaluate:
+
+  - Whether the attendee feature is relevant and visible enough.
+
+  - If its usage justifies design or placement changes (e.g., making it more prominent).
+
+  - If users expect additional functionality within that feature (e.g., attendee profiles, filters, messaging).
+
+  - Whether it should be integrated more tightly into the post-registration flow.
+
+Insights from this question can directly support UX adjustments, feature redesign, or event experience enhancements, aligning the app more closely with user expectations.
 
 ### **Type 4**
 
