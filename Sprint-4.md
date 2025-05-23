@@ -1985,13 +1985,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - **Strategies**
        - Local Storage
        - Cache
-       - ECS
        - Multithreading
-     - **Event Detail View**
-       - Implemented the complete event detail screen using Jetpack Compose.
-       - Retrieved and resolved Firestore references (category, location, skills, attendees).
-       - Displayed event metadata including name, cost, description, image, date, and speaker.
-       - Managed loading state and graceful UI fallback for null or incomplete data.
 
      - **Interests Selection View (Skills View)**
        - Developed the interactive skill selection screen as part of the registration flow.
@@ -1999,11 +1993,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        - Managed user selections with Compose state and visually reflected selection states.
        - Temporarily cached selected skills using `RegistrationCache` for continuity.
        - Added network validation before finalizing registration to prevent backend errors.
-
-     - **Eventual Connectivity Strategy (ECS)**
-       - **ECS1**: Offline event creation using `SharedPreferences` and background sync logic in `OfflineEventManager`.
-       - **ECS2**: In-memory draft caching for registration forms using `RegistrationCache` (partial ECS).
-       - **ECS3**: Defensive ECS tactic in the interests selection view that blocks submission when offline and provides user feedback.
+     - **Implemented type 5 BQ**
 
      - **Login & Registration Flow Enhancements**
        - Integrated `SharedPreferences` to persist login state and credentials when "Remember Me" is active.
@@ -2013,8 +2003,8 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - **Connectivity Utilities**
        - Incorporated `NetworkUtils` for consistent online/offline detection throughout the app.
 
-     - **Documentation & ECS Reporting**
-       - Authored Markdown-based ECS tables for project wiki.
+     - **Documentation & Microp-Optimizations Reporting**
+       - Authored Markdown-based Microp-Optimizations section for project wiki.
        - Described system behavior, storage types, caching, and justifications in structured ECS reports.
 
      - **Ethics Video**
