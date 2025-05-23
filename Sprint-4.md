@@ -1402,7 +1402,22 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 ## **Sprint 4**
 ### **Type 1**
+
+### **Type 4**
+
+#### BQ: How many clicks are made on the Event Detail screen per event category?
+
+**Type 4 Justification:** This question is classified as a Type 4 business question because it aims to extract insights that can generate external business value. Specifically, it provides a way to quantify user engagement by category, which can be offered to external actors such as event organizers, academic units, or sponsors.
+
+By knowing how many times users click on the Event Detail screen for each event category, the platform can identify which categories generate more interest or visibility. This insight can be monetized by:
+- Offering premium visibility to high-performing categories.
+- Helping sponsors or university departments understand audience preferences.
+- Providing strategic recommendations to partners on which types of events to promote or replicate.
+
+This question does not serve internal performance monitoring or operational decisions alone—it has value outside the platform, hence its classification as Type 4.
+
 ### **Type 5**
+
 
 
 ---
