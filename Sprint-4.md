@@ -1158,6 +1158,9 @@ The performance profiling before the optimization was:
 
 #### 3.2 After Optimization - Improved Performance
 
+The performance profiling before the optimization was:
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Categories/After_Performance.png)
+
 **Memory Usage Profile:**
 - **Total Memory**: 123.4 MB
 - **Java Heap**: 19.3 MB
@@ -1191,10 +1194,10 @@ The performance profiling before the optimization was:
 #### 4.2 Memory Distribution Analysis
 
 The memory profiling before the optimization was:
-![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Categories/Before%20Memory.png)
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Categories/Before_Memory.png)
 
 The memory profiling after the optimization was:
-![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Categories/After%20Memory.png)
+![image](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/Categories/After_Memory.png)
 
 The following table summarizes the changes that occurred:
 
