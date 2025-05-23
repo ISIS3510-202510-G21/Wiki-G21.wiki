@@ -10,7 +10,7 @@
     - [MOS7 - Micro-optimization Strategies: Event Detail View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos7---micro-optimization-strategies-eventdetail-view-kotlin)
     - [MOS8 - Micro-optimization Strategies: Create Event View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos8---micro-optimization-strategies-createevent-view-kotlin)
     - [MOS9 - Micro-optimization Strategies: SingUp View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos9---micro-optimization-strategies-signup-view-kotlin)
-    - [MOS10 - Micro-optimization Strategies: Categories in Home View (Kotlin)]()
+    - [MOS10 - Micro-optimization Strategies: Categories in Home View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos10---micro-optimization-strategies-categories-in-home-view-kotlin)
 
 3. [**Business Questions**](#3-business-questions)
     - [Type 1](#type-1)
