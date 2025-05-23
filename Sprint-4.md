@@ -2027,35 +2027,29 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
   - **Final Deliverable**
 
     - **Strategies**
-      - Local Storage with Room
+      - Local Storage with Room/Hive
       - Image Caching
       - Multithreading
       - Connectivity Utilities
 
     - **Connectivity Utilities**
-       - Integrated the network detection mechanism in Kotlin Home and Map views (and subviews).
-       - Implemented a concurrent polling mechanism to fetch for data based on network availability.
+       - Integrated the network detection mechanism to Following/Followers view.
+       - Implemented the address check to the Create Event mechanism.
 
-  - **Local Storage with Room**
-    - Implemented local data persistence using Room local database for events and categories.
-    - Used a repository pattern to abstract Room operations, ensuring seamless offline access and data consistency.
+  - **Local Storage**
+    - Implemented local data persistence using Hive for local database for Following/Followers
+    - Used Room to store partially created events while address checking is performed.
 
-   - **Home View**
-     - Developed the Home screen with three main sections: Upcoming Events, Nearby Events, and You Might Like Events.
-     - Added a top bar with search, location selector, and event categories.
-     - Integrated Room-based local storage to support offline access and data persistence.
-     - Fetched events from Firebase when online; loaded from local storage when offline.
+   - **Following/Followers View**
+     - Developed the screen with interactive Follow/Unfollow buttons.
+     - Integrated Hive key-value storage to ensure ECn for the screen.
      - Added resilient UI states with loading placeholders and connectivity-aware fallbacks.
 
-  - **GlobalData**
-     - Created the shared GlobalData object as per Professor Vivian's suggestion.
-     - Added shared reference to events on Home accessible from GlobalData instance object.
+  - **Create Event View**
+     - Incorporated the address checking mechanism before creation to store location's geographical coordinates.
 
-  - **Map View**
-     - Developed the map view with Google Maps API, displaying event locations with interactive markers and a list of event cards below.
-     - Supported offline mode by preserving core functionalities of the view when data is loaded from cache previously.
-     - Added loading indicators and offline fallbacks for robust usability.
-     - Incorporated the polling mechanism to fetch data when connectivity is restablished in order to complete markers on the map.
+  - **Home View**
+     - Implemented a micro-optimization on the Categories lazy row listing for faster rendering and lower memory usage.
 
     - **Ethics Video**
        - Prepared slides
