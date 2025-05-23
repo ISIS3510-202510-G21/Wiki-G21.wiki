@@ -31,7 +31,7 @@
     - [ECS12 – Viewing Event Details with Offline Caching and Fallback](#ecs12--viewing-event-details-with-offline-caching-and-fallback)
     - [ECS13 – Create Event with Offline Draft Saving and Synchronization](#ecs13--create-event-with-offline-draft-saving-and-synchronization)
     - [ECS14 – Detail Event Access and Booking Button Management during Offline mode](#ecs14--detail-event-access-and-booking-button-management-during-offline-mode)
-    - [ECS15 - Attendees Offline Synchronization and Placeholder Feedback](#ecs15--attendees-offline-synchronization-and-placeholder-feedback)
+    - [ECS15 - Attendees Offline Synchronization and Placeholder Feedback](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#ecs15---attendees-offline-synchronization-and-placeholder-feedback)
     - [ECS16 – Select Categories with Offline Draft and Completion Reminder](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#ecs16--select-categories-with-offline-draft-and-completion-reminder)
 
 5. [**Local Storage Strategies**](#5-local-storage-strategies)
