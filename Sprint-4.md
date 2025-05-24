@@ -2144,8 +2144,9 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
      - **Attendees View (Flutter)**
        - Designed and implemented the attendees screen in Dart platform using Card widget and ListView.builder.
-       - Contributed to the development of the ECS caching strategy that stores the first 5 attendees in local Hive database for offline access.
+       - Contributed to the development of the ECS caching strategy that stores the attendees in local Hive and Drift database for offline access.
        - Added resilient UI states including loading placeholders and a connectivity-aware fallback when the user is offline.
+       - Contributed to the description of the feature/view.
 
     - **Eventual Connectivity Strategy (ECS)**
        - **ECS15**: Attendees Offline Synchronization and Placeholder Feedback
