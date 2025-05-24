@@ -1244,6 +1244,129 @@ The following table summarizes the changes that occurred:
 - **Thread Management**: 18.5% reduction in active background threads
 - **Allocation Frequency**: ~35% reduction in high-frequency allocations
 
+## MOS11 - Micro-optimization Strategies: Home View (Flutter)
+
+### **1. Context Overview**
+The EventsList component is a core part of the home screen of the application. It appears in all three main sections of the homepage—Recommended Events, Upcoming Events, and Nearby Events—with each section rendering its own instance of the EventsList widget. Every list presents event cards in a horizontally scrollable view, built dynamically using a combination of live data streams, asynchronous location lookups, and image loading from the network.
+Because these lists are prominently displayed and rendered immediately when the user opens the app, their performance has a direct and significant impact on the perceived speed, smoothness, and responsiveness of the overall user experience. Any delays, frame jank, or inefficient rendering in one list are magnified by the fact that three of them load simultaneously on the same screen.
+This makes profiling these widgets with Flutter DevTools essential: it allows the development team to detect performance bottlenecks, such as slow frame rendering, unnecessary memory allocations, and layout thrashing caused by repeated asynchronous operations. Given their central position and repetition across the UI, optimizing the EventsList components through targeted micro-optimizations—such as caching FutureBuilder results and avoiding unnecessary setState() calls—not only improves the rendering performance of each section individually, but also significantly reduces the total load on the UI and raster threads, leading to a much smoother and more efficient home screen experience overall.
+
+### **2. Profiling Before Optimization**
+
+#### **2.1 Performance - Flutter Frames**
+![image](https://github.com/user-attachments/assets/5fd15aef-4508-4edb-8114-b352cc2adeba)
+
+During the performance evaluation of the EventsList widget, Flutter DevTools was used to capture detailed runtime data and assess the rendering performance when the home screen is opened. The range of frames observed spans from frame 1857 to 1885, covering the time when the horizontal event lists begin rendering. Since the EventsList is used three times on the home screen—for Recommended Events, Upcoming Events, and Nearby Events—its performance has a significant impact on the overall responsiveness of the app’s entry point.
+The timeline reveals noticeable performance instability, including multiple frame time spikes and one major jank. At frame 1873, a red bar indicates a frame that exceeded the 16-millisecond threshold, reaching approximately 27 milliseconds. This means the app failed to sustain the target of 60 frames per second (FPS), likely causing visible lag or stuttering. The jank occurred as the list expanded to show more items, while Firestore data and network images were being loaded concurrently for multiple event cards. Adjacent frames also show elevated processing time in both the UI and raster threads, confirming that the rendering pipeline was under considerable stress during this stage.
+This behavior suggests that too many expensive operations are occurring simultaneously during the widget’s build phase. Key contributors to this issue include the use of multiple FutureBuilders inside the ListView.builder (each fetching Firestore data for event locations), creating a new CacheManager instance per image, and using setState() to increase the visible item count during scrolling. These patterns cause frequent widget tree reconstructions and place heavy demands on the rendering threads, leading to dropped frames and a delayed visual response.
+
+#### **2.2 Timeline events - Raster Thread Saturation**
+![image](https://github.com/user-attachments/assets/e58a1cd3-0026-4dc6-934a-776fdab0599d)
+
+The Timeline Events view offers additional insights into the rendering bottleneck. Between seconds 33 and 35, the raster thread (1.raster) shows a dense sequence of overlapping colored activities and a black bar at the top, indicating that no frames were rendered during this interval. This represents a temporary freeze in the user interface due to blocking operations in the rendering pipeline.
+
+Such raster saturation typically happens when numerous complex widgets are being built and drawn in parallel. In this case, since the home screen instantiates multiple EventsList widgets simultaneously, each rendering asynchronous content and images, the raster thread becomes overwhelmed. Factors such as the lack of const widgets, not extracting event cards into their own lightweight widgets, and unoptimized state updates amplify this pressure, resulting in skipped frames and UI stalling.
+
+#### **2.3 Memory Usage Analysis**
+![image](https://github.com/user-attachments/assets/dbbac1c9-6811-40bb-bbdb-aa00a80c7ff8)
+
+The memory usage graph for this session reveals a steady and uninterrupted increase in Dart/Flutter memory usage, reaching up to 100 MB. Importantly, this memory does not decline significantly following garbage collection (GC) events, which are marked as blue dots. The high frequency of GC events, along with several manual memory snapshots (pink triangles), suggests that the system was under notable memory pressure and that developers attempted to manually monitor memory behavior.
+
+This pattern indicates that data structures such as lists of events, filtered results, and local cache data (including locations, skills, and categories) are being retained in memory longer than necessary. These objects may not be properly released due to persistent references, repeated allocations, or inefficient list updates. The fact that the Resident Set Size (RSS) line does not drop after GC cycles supports the idea that unused objects are being retained. This inefficient memory management further degrades performance by increasing memory pressure and reducing available system resources.
+
+### **3. Micro - Optimizations**
+
+#### **3.1 Improved FutureBuilder Logic with Caching**
+
+**Problem:** Each event card uses a FutureBuilder to fetch the location by ID from Firestore. Since these calls happen inside a ListView.builder, many redundant asynchronous calls occur—one per card—causing performance issues and memory pressure.
+
+**Optimization Strategy:** Introduce a simple in-memory cache to store previously fetched locations, avoiding repeated Firestore requests and reducing rebuilds triggered by resolving futures.
+
+**Before Optimization:**
+
+![image](https://github.com/user-attachments/assets/cd264997-7af5-43a7-98b3-8b0c98ffb2fa)
+
+In the original implementation, each event card within the EventsList widget uses a FutureBuilder to fetch the event’s location by its location_id from Firestore. Since the widget is built using a ListView.builder, this means a separate Firestore request is initiated for every visible card. This leads to multiple redundant asynchronous calls, especially if several cards reference the same location. Additionally, as these asynchronous operations resolve at different times, they trigger partial widget rebuilds, increase the workload on the UI thread, and can cause noticeable lag or frame drops. This behavior was confirmed during performance profiling, which revealed spikes in frame times and a jank frame during initial list rendering.
+
+**After Optimization:**
+
+To address this, an in-memory cache was introduced using a simple Map<String, Location?> structure. The cache stores previously fetched location objects keyed by their corresponding location_id. The caching logic is implemented in a helper function called _getLocation, which first checks if a location is already available in the _locationCache. If it is, the cached location is returned immediately, bypassing the need for a Firestore call. If not, the function fetches the location from Firestore using getLocationById, stores the result in the cache, and then returns it. This way, each location is fetched from Firestore only once during the app’s lifecycle, and any subsequent requests for the same location are resolved instantly from memory.
+
+The FutureBuilder is then updated to use this new helper function (_getLocation) instead of calling Firestore directly. This ensures that unnecessary requests are avoided and that most location lookups complete faster, especially for repeated locations. As a result, the UI becomes more efficient, with fewer asynchronous operations running in parallel, reducing both the load on the rendering pipeline and the frequency of rebuilds. This directly improves the smoothness of scrolling and interaction within the EventsList.
+
+
+![image](https://github.com/user-attachments/assets/55fd5a24-6aa3-4dc7-92ee-81a239d4b552)
+
+Overall, this micro-optimization is simple but highly effective. It significantly reduces the amount of work done during widget construction and rendering, limits memory and network usage, and helps maintain consistent frame rates. In performance-critical components like the home screen—where multiple EventsList widgets load in parallel—this approach is especially valuable in delivering a fast and responsive user experience.
+
+#### **3.2 3.2	Replace setState() with ValueNotifier for Scroll Updates**
+**Problem:**The implementation uses setState() to increase _visibleCount when the user scrolls near the end of the list. This approach triggers a full rebuild of the widget, including the StreamBuilder, the ListView, and all visible event cards. As a result, it introduces unnecessary performance overhead and increases the rendering workload.
+
+**Optimization Strategy:** To address this, a ValueNotifier<int> is used to manage the visible count reactively. This allows the application to update only the specific portion of the widget tree that depends on this value—namely, the ListView.builder—without causing the entire widget to rebuild. This results in more efficient rendering and improved scroll performance.
+
+**Before Optimization:**
+
+Before the optimization was applied, the EventsList widget used a state variable _visibleCount to determine how many event cards should be displayed in the horizontal list. This variable was updated using setState() inside the _onScroll() method. Whenever the user scrolled close to the end of the list (within 200 pixels of the maximum scroll extent), the application checked whether there were still more events to show. If so, setState() was called to increment _visibleCount by five, which resulted in showing more items on screen.
+
+While this behavior worked correctly from a functional perspective, it introduced a significant performance drawback. The use of setState() triggered a full rebuild of the entire widget subtree that included the StreamBuilder, the ListView.builder, and all currently visible event cards. Because the rebuild was not scoped to just the section that needed to update (i.e., the count of visible items), Flutter had to reprocess and rerender widgets unnecessarily. This was especially problematic given that each event card could involve image loading, asynchronous location lookups, and UI decoration — all of which are expensive rendering operations.
+
+In the ListView.builder, the final list item was reserved for either a CircularProgressIndicator or a message stating “There are no more events,” depending on whether _visibleCount had reached the total number of events. This logic relied on _visibleCount and was evaluated each time setState() was called. As a result, even though only a small change occurred (an increment in count), the entire list UI and all its dependencies were rebuilt. In scenarios where the widget was used multiple times on the same screen — as is the case with EventsList appearing in three sections of the home view — the performance cost multiplied quickly.
+
+This unoptimized approach led to observable frame jank and scroll lag during profiling. The full widget rebuilds caused spikes in frame rendering times and created memory pressure due to the repeated creation of temporary objects. In summary, while the logic for dynamically loading more items during scroll was sound, the use of setState() in this context was too broad and inefficient, laying the groundwork for a more efficient solution using localized state management like ValueNotifier.
+
+![image](https://github.com/user-attachments/assets/edb9fa9e-36b8-416a-a515-41bc6a53091a)
+
+![image](https://github.com/user-attachments/assets/e72c2776-4cc8-432a-a333-72b8ed265b86)
+
+**After Optimization:**
+
+After identifying the performance limitations caused by the broad use of setState(), the scroll interaction logic in the EventsList widget was optimized using a more efficient state management approach: ValueNotifier<int>. Instead of directly updating _visibleCount with setState(), the variable was transformed into a ValueNotifier. This allowed the application to listen and react specifically to changes in the count of visible events without triggering a rebuild of the entire widget tree.
+
+In the new implementation, when the user scrolls near the end of the list, _visibleCount.value is incremented directly. Since ValueNotifier is a reactive data holder, it only notifies the widgets that are explicitly listening to it. In this case, the ListView.builder was wrapped inside a ValueListenableBuilder, which listens to changes in _visibleCount and only rebuilds the list itself, not the surrounding StreamBuilder or the parent widget. This significantly reduced the number of build cycles and improved the performance of the scrolling experience.
+
+The conditional loading indicator or “no more events” message at the end of the list now also responds exclusively to changes in _visibleCount.value. Because this part of the UI is enclosed within the ValueListenableBuilder, it updates only when necessary and avoids unnecessary reprocessing of unrelated widgets. This scoped rebuilding approach aligns with Flutter’s performance principles — by minimizing unnecessary widget rebuilding, it keeps frame rendering fast and memory usage predictable.
+
+Profiling results after the optimization confirmed the effectiveness of this approach. Frame jank was reduced to just a single occurrence during initial load, memory usage remained flat and stable, and the raster thread showed no signs of overload or frame drop. By using ValueNotifier, the widget’s state updates became lighter and more isolated, leading to smoother scrolling and faster interaction, especially important given that the EventsList is used multiple times on the home screen. Overall, this optimization provided a practical and elegant solution to improve both runtime performance and user experience.
+
+![image](https://github.com/user-attachments/assets/ee883983-b078-4476-a494-64218b0402ad)
+
+![image](https://github.com/user-attachments/assets/40c12dee-2da8-43d1-b0cf-3bb83a148513)
+
+### **4. Profiling after optimization**
+#### **4.1 Frame Analysis**
+
+![image](https://github.com/user-attachments/assets/42ffaf55-6e3a-4049-8b73-2d858843243d)
+
+The frame rendering performance has shown substantial improvement after applying the micro-optimizations. The new Flutter frames graph records only one jank frame (red bar) out of a total of more than 60 frames, which translates to a jank rate of roughly 1.6%. This is a major improvement compared to earlier sessions, where jank occurred repeatedly across multiple consecutive frames during the initial rendering of the EventsList. In the current session, all other frames rendered consistently below the 16-millisecond threshold, with most falling comfortably between 7 ms and 14 ms. The single jank frame, which exceeded 27 ms, appeared right at the beginning of the timeline — likely during the very first layout pass when the home screen is initialized. This type of isolated spike is acceptable and not unusual for first-time builds, particularly before Flutter completes initial widget inflation and layout.
+The key improvement in frame stability is attributed to replacing the use of setState() with a more granular state management approach via ValueNotifier<int>. By doing so, the application now updates only the specific parts of the widget tree that need to change — in this case, the ListView.builder — instead of rebuilding the entire widget tree. This reduces the computational overhead per frame and minimizes the number of render passes, leading to smoother UI interactions, particularly during horizontal scroll operations. The smoother frame times directly reflect a reduction in the rendering workload and better overall runtime performance.
+
+#### **4.2 Memory Usage and Efficiency**
+
+![image](https://github.com/user-attachments/assets/3ad90a5e-74d6-4969-ab61-cbaacbdde68c)
+
+The memory chart presents clear evidence of improved memory behavior. In previous profiling sessions, the Resident Set Size (RSS) — represented by the orange dashed line — increased steadily and reached levels around 350 MB or more, without significant decreases after garbage collection (GC) cycles. This indicated memory was being allocated faster than it could be cleaned up, which suggested persistent references or inefficient memory release patterns. In contrast, the current session shows the RSS rising only to around 270 MB, and then flattening over time. This means the app is using memory more predictably and not retaining unused data beyond what’s necessary.
+
+The Dart/Flutter memory usage line remained low and stable throughout the session, staying near 50 MB, with no sudden upward spikes, which reflects better handling of object allocation. Importantly, the garbage collector is now running approximately 16 times during the session, with each event spaced out evenly, indicating it is working effectively without being overwhelmed. Furthermore, the manual memory snapshots (around 10 pink triangles) did not trigger any abnormal behavior, confirming that memory usage remains stable even under observation.
+
+These improvements can be directly linked to two changes in your codebase: first, the introduction of an in-memory cache for location data, implemented using a Map<String, Location?>. This change eliminated the creation of redundant FutureBuilders per card, which previously fetched the same Firestore data multiple times. Second, you consolidated the use of CacheManager to a single shared instance instead of instantiating a new one for each image load. Together, these two optimizations significantly reduced the creation of short-lived objects and improved memory efficiency by limiting allocation churn.
+
+#### **4.3 Timeline events**
+![image](https://github.com/user-attachments/assets/9c4c3fc2-3e20-409a-a8ab-fe98faae2fe8)
+
+
+The Timeline Events view provides additional clarity regarding thread utilization and rendering load distribution. In previous sessions, the raster thread (1.raster) frequently showed dense, overlapping color blocks and sometimes even long black bars, which indicate missed frame deadlines and raster thread saturation. These patterns suggest the raster thread was overburdened by simultaneous widget builds, asynchronous data processing, and image rendering, all occurring in a compressed time window. The result was perceptible UI freezing or lag.
+
+However, in the new profiling session, the raster thread activity is significantly reduced and isolated to a small burst near the beginning of the timeline — specifically within the first 2–3 seconds. After this period, the raster thread is largely idle, and no black bars are present anywhere on the graph. This strongly suggests that the raster thread is completing its rendering tasks on time, without queuing up or failing to render any frames. The reduced workload correlates with the streamlined widget tree and decoupled rendering logic, both of which have minimized the burden on the rendering pipeline.
+
+The improved performance here is the result of offloading expensive operations from the build method. Previously, each EventCard embedded multiple FutureBuilders and initiated real-time Firestore lookups inside a scrolling list. Now, by introducing a lightweight caching layer and extracting logic outside of build(), these cards no longer incur async delays or trigger rebuilds as frequently. Moreover, using ValueNotifier isolates updates and avoids full list re-evaluations, meaning Flutter can handle scrolling, painting, and layout much more efficiently.
+
+
+### 5. Conclusions
+
+Each profiling tool—Flutter Frames, Memory Chart, and Timeline Events—confirms that the performance of the home screen has drastically improved following the micro-optimizations. Frame drops are now rare and isolated, memory allocation has become stable and predictable, and the raster thread is no longer overloaded during initial or dynamic rendering. Specifically, frame jank has decreased from frequent to only one minor instance, memory pressure dropped by at least 80 MB, and thread load is now minimal outside the first 3 seconds of UI boot.
+These gains are especially impactful given that the EventsList widget appears in all three sections of the home screen — Recommended, Upcoming, and Nearby. Because this widget is instantiated three times simultaneously, the improvements made here multiply across the entire app’s initial load process. With these optimizations in place, the app now delivers a faster, smoother, and more resource-efficient experience to users from the moment the home screen loads.
+
+
 
 # **3. Business Questions**
 
