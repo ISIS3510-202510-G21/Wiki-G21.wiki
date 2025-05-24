@@ -2434,11 +2434,12 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
   
    - **Final Deliverable**
      - **Strategies**
-        - Local Storage with Hive
-        - Image Caching
-        - Multithreading
-        - Connectivity Utilities
-        - Microoptimizations
+        - Local Storage with Hive and Drift
+        - Image Caching with CacheNetworkImage() in Flutter platform
+        - Multithreading (Flutter: Future, Async/Await, Streams, Handler)
+        - Connectivity Utilities (Flutter)
+        - Microoptimizations (Flutter: ProfileView, MyEventsView and SearchEventsView)
+        - ECS for AttendeesView
 
      - **Connectivity Utilities**
         - Integrated the `connectivity_plus` package for consistent, real-time online/offline detection.
