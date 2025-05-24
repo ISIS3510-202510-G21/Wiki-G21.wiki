@@ -12,7 +12,7 @@
     - [MOS9 - Micro-optimization Strategies: SingUp View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos9---micro-optimization-strategies-signup-view-kotlin)
     - [MOS10 - Micro-optimization Strategies: Categories in Home View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos10---micro-optimization-strategies-categories-in-home-view-kotlin)
     - [MOS11 - Micro-optimization Strategies: Home View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos11---micro-optimization-strategies-home-view-flutter)
-    - [MOS12 - Micro-Optimization Strategies: EventDetailScreen (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos11---micro-optimization-strategies-home-view-flutter)
+    - [MOS12 - Micro-Optimization Strategies: EventDetailScreen (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos12---micro-optimization-strategies-eventdetailscreen-flutter)
 
 
 3. [**Business Questions**](#3-business-questions)
