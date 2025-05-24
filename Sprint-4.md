@@ -1691,6 +1691,27 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 ### **Type 1**
 
+#### BQ: What is the average memory consumption per user session?
+
+**Type 1 Justification:** Monitoring the average memory footprint of each session is vital for ensuring the app runs smoothly across devices with varying resource constraints.
+
+This metric is essential for:
+
+* Detecting memory leaks or inefficient data caching that can degrade performance over time
+* Ensuring the app remains within acceptable bounds on low-RAM devices
+* Prioritizing refactoring efforts in modules that consume excessive memory
+* Establishing baselines to gauge the impact of new features on overall resource usage
+
+Consistent tracking enables:
+
+* Early warning of regressions introduced by library updates or code changes
+* Correlating spikes in memory usage with specific user flows or screens
+* Data-driven decisions on garbage-collection tuning or object-pooling strategies
+* Benchmarking against industry norms for mobile app memory efficiency
+
+Ultimately, understanding session-level memory consumption ensures GrowHub delivers a stable experience for all users—preventing slowdowns, crashes, and negative reviews caused by resource exhaustion.
+
+
 ### **Type 2**
 
 #### BQ: What is the most common headline and interest among the attendees of events a user usually joins?
@@ -2423,6 +2444,8 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
   - **Home View**
      - Implemented a micro-optimization on the Categories lazy row listing for faster rendering and lower memory usage.
+
+  - **Implemented type 1 BQ**
 
     - **Ethics Video**
        - Prepared slides
