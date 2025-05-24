@@ -1551,9 +1551,9 @@ By tracking how often users access the attendee list (either out of curiosity in
 
 Insights from this question can directly support UX adjustments, feature redesign, or event experience enhancements, aligning the app more closely with user expectations.
 
-### BQ: How often do users access the Followers and Following views?
+#### BQ: How often do users access the Followers and Following views?
 
-**Type 3 Justification:**This question is classified as Type 3 because it focuses on analyzing user interaction with a specific feature to guide decisions around **feature visibility, design improvements, and social engagement strategy**.
+**Type 3 Justification:** This question is classified as Type 3 because it focuses on analyzing user interaction with a specific feature to guide decisions around **feature visibility, design improvements, and social engagement strategy**.
 
 Tracking how often users access the Followers and Following views offers key insights into the relevance and usability of GrowHub’s social connection layer. This metric is essential for:
 
