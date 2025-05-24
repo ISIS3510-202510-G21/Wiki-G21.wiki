@@ -16,9 +16,6 @@
 
 
 3. [**Business Questions**](#3-business-questions)
-    - [Type 1](#type-1)
-    - [Type 3](#type-3)
-    - [Type 4](#type-4)
 4. [**Eventual Connectivity Strategies**](#4-eventual-connectivity-strategies)
     - [ECS1 - Offline Event Creation and Synchronization](#ecs1---offline-event-creation-and-synchronization)
     - [ECS2 - Partial Offline Registration Continuity via In-Memory Caching](#ecs2---partial-offline-registration-continuity-via-in-memory-caching)
@@ -1691,7 +1688,14 @@ Ultimately, this aligns user needs with business growth opportunities.
 
 
 ## **Sprint 4**
+
 ### **Type 1**
+
+### **Type 2**
+
+#### BQ: What is the most common headline and interest among the attendees of events a user usually joins?
+
+**Type 2 Justification:** Understanding the most common headline and interest among attendees of events a user frequently joins allows the app to present tailored messaging like: "You usually attend events with professionals focused on '${headline}' and interested in '${interest}'." This helps users better understand the kind of communities they are engaging with, supports informed decisions about future event participation, and encourages deeper connections with like-minded individuals. By surfacing these insights, the app creates a more personalized and reflective experience, increasing user satisfaction and reinforcing their sense of belonging within the event ecosystem.
 
 ### **Type 3**
 
