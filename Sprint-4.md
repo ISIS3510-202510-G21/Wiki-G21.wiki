@@ -12,6 +12,7 @@
     - [MOS9 - Micro-optimization Strategies: SingUp View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos9---micro-optimization-strategies-signup-view-kotlin)
     - [MOS10 - Micro-optimization Strategies: Categories in Home View (Kotlin)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos10---micro-optimization-strategies-categories-in-home-view-kotlin)
     - [MOS11 - Micro-optimization Strategies: Home View (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos11---micro-optimization-strategies-home-view-flutter)
+    - [MOS12 - Micro-Optimization Strategies: EventDetailScreen (Flutter)](https://github.com/ISIS3510-202510-G21/Wiki-G21/wiki/Sprint-4#mos11---micro-optimization-strategies-home-view-flutter)
 
 
 3. [**Business Questions**](#3-business-questions)
@@ -1368,7 +1369,7 @@ The improved performance here is the result of offloading expensive operations f
 Each profiling tool—Flutter Frames, Memory Chart, and Timeline Events—confirms that the performance of the home screen has drastically improved following the micro-optimizations. Frame drops are now rare and isolated, memory allocation has become stable and predictable, and the raster thread is no longer overloaded during initial or dynamic rendering. Specifically, frame jank has decreased from frequent to only one minor instance, memory pressure dropped by at least 80 MB, and thread load is now minimal outside the first 3 seconds of UI boot.
 These gains are especially impactful given that the EventsList widget appears in all three sections of the home screen — Recommended, Upcoming, and Nearby. Because this widget is instantiated three times simultaneously, the improvements made here multiply across the entire app’s initial load process. With these optimizations in place, the app now delivers a faster, smoother, and more resource-efficient experience to users from the moment the home screen loads.
 
-## MOS11 - Micro-Optimization Strategies: EventDetailScreen (Flutter)
+## MOS12 - Micro-Optimization Strategies: EventDetailScreen (Flutter)
 
 ### 1. Context Overview
 
@@ -1434,14 +1435,16 @@ These insights supported the decision to implement memory-related micro-optimiza
 After profiling the EventDetailScreen, two key micro-optimizations were implemented to address performance degradation and memory instability. These optimizations align with the guidelines and performance bug categories defined in the course material, particularly focusing on avoiding expensive operations in the main UI thread and limiting unnecessary object creation.
 
 **Micro-Optimization 1: Image Precaching Before Navigation**
-**_Type:** Micro-optimization #9 – Avoid Overdrawing and Heavy Rendering on Entry_
+
+**Type:** Micro-optimization #9 – Avoid Overdrawing and Heavy Rendering on Entry
 
 The first optimization involved implementing precacheImage() before navigating to the EventDetailScreen. In the original implementation, the event’s main image was decoded and rendered immediately upon entering the screen. This caused a rendering delay and multiple jank frames, as observed in the profiling session.
 By moving this image loading task out of the screen's initial build phase, and instead fetching it in advance while the user was still on the previous screen (e.g., Home, Map, or Search), the application could complete heavy image processing during idle time. This approach led to smoother navigation transitions and a more responsive initial frame draw.
 This strategy directly follows Micro-optimization #9 in the course: “Avoid heavy bitmap decoding in onDraw or build methods. Use precaching to reduce jank.”
 
 **Micro-Optimization 2: Moving Skill Fetching Outside the Build Method**
-**_Type:** Micro-optimization #1 – Avoid Creating Unnecessary Objects_
+
+**Type:** Micro-optimization #1 – Avoid Creating Unnecessary Objects
 
 The second optimization targeted the use of a FutureBuilder for skills inside the screen’s build() method. Each time the widget rebuilt—either due to state changes or internal Flutter operations—the FutureBuilder re-executed the call to _skillController.getSkillsByIds(...), leading to unnecessary recomputation and object re-creation.
 This was resolved by refactoring the logic: the skills are now fetched a single time during the event loading process (_loadOfflineData()), and the result is stored in a local list variable via setState(). This data is then rendered using a standard Text widget. The Future is no longer evaluated during every build cycle, which reduces memory allocations and improves stability.
@@ -1503,7 +1506,7 @@ After implementing the optimizations, the frame rendering performance of EventDe
 
 **4.2 Memory Usage**
 
-![Imagen de WhatsApp 2025-05-23 a las 20 47 38_d01f0763](https://github.com/user-attachments/assets/b15b4304-433d-4ff5-89ae-32d8871fc4c7)
+![Imagen de WhatsApp 2025-05-23 a las 20 45 54_a9184a8e](https://github.com/user-attachments/assets/904774d6-5d34-4365-bdc7-dd999d3818a6)
 
 In terms of memory, the after-optimization profile also shows clear benefits. The number of GC (Garbage Collection) events was reduced, and the Dart/Flutter memory usage line is smoother and more stable than before. The allocation pattern no longer fluctuates as intensely, suggesting fewer unnecessary object instantiations and better memory reuse. The overall memory footprint is also slightly lower, and no memory leaks or accumulation trends were observed. These results support the effectiveness of avoiding repeated future creation and limiting widget rebuilding, both of which help reduce memory churn during runtime.
 
