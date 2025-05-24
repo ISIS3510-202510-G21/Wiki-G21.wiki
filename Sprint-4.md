@@ -2223,9 +2223,9 @@ Implemented the interests selection screen, which allows users to choose up to t
 
 # **9. Ethics Video**
 
-You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link]() directly.
+You can click on the thumbnail below in order to be redirected to YouTube and watch the video. Alternatively, you may click on this [link](https://youtu.be/nMChpjLyxqk) directly.
 
-[![Ethics Video - Sprint 4]()
+[![Ethics Video - Sprint 4](https://img.youtube.com/vi/nMChpjLyxqk/0.jpg)](https://youtu.be/nMChpjLyxqk)
 
 ---
 
