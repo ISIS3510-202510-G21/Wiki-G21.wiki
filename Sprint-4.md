@@ -1551,6 +1551,26 @@ By tracking how often users access the attendee list (either out of curiosity in
 
 Insights from this question can directly support UX adjustments, feature redesign, or event experience enhancements, aligning the app more closely with user expectations.
 
+### BQ: How often do users access the Followers and Following views?
+
+**Type 3 Justification:**This question is classified as Type 3 because it focuses on analyzing user interaction with a specific feature to guide decisions around **feature visibility, design improvements, and social engagement strategy**.
+
+Tracking how often users access the Followers and Following views offers key insights into the relevance and usability of GrowHub’s social connection layer. This metric is essential for:
+
+- Understanding if users are **actively engaging** with their networks or if the feature is being overlooked.  
+- Evaluating whether the **current placement and visibility** of the Followers/Following tabs are intuitive and effective.  
+- Identifying the need for **enhanced features** (e.g., mutual connections, filters, suggested follows) to drive deeper interaction.  
+- Assessing how this feature supports **network-building goals**, such as follow-backs, profile views, or future collaborations.  
+
+**Consistent engagement signals:**
+
+- That relationship-building is meaningful to users and supports GrowHub’s core value of professional development.  
+- Opportunities to refine the UI, improve discovery through social pathways, or integrate recommendations.  
+- Justification for adding analytics, engagement nudges, or messaging prompts*tied to user connections.  
+
+Ultimately, understanding usage of the Followers and Following views helps ensure that social features evolve with user behavior, maximizing both engagement and strategic product direction.
+
+
 ### **Type 4**
 
 #### BQ: How many clicks are made on the Event Detail screen per event category?
