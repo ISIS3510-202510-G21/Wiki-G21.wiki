@@ -2361,6 +2361,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        - Image Caching
        - Multithreading
        - Connectivity Utilities
+       - Microoptimizations
 
      - **Connectivity Utilities**
        - Integrated the "connectivity_plus" package for consistent, real-time online/offline detection.
@@ -2370,37 +2371,29 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - **Local Storage with Hive Boxes**
        - Implemented local data persistence using Hive boxes for events, categories, and essential data.
        - Used a repository pattern to abstract Hive operations, ensuring seamless offline access and data consistency.
-
-     - **Sign Up & Sign In (Auth)**
-       - Integrated `SharedPreferences` to persist login state and credentials.
-       - Helped structure `Auth_controller` to manage user state, Firebase Auth, and Firestore writes.
-       - _checkLoginStatus() has been added, which checks if there is a userId saved locally with SharedPreferences to decide whether to send directly to Home or SignIn.
-       - The local storage service was created to implement the saveUserId, getUserId, and clearUserId methods and centralize local storage management in an orderly and reusable manner.
-       - The SplashScreen logic, which checks SharedPreferences, was implemented as initialRoute in main.dart.
+       - Used Hive to store form drafts for offline selection of categories after the registration (SignUp).
 
      - **Selected Categories**
        - Implement view.
-
-     - **Create Event**
-       - Enabled offline event creation using local draft saving via Hive.
-       - Designed a mechanism to auto-recover partially filled event forms upon screen reload after connectivity loss.
-       - Added conditional UI rendering to disable the "Create Event" button when offline and show a corresponding banner.
-       - Ensured deferred upload of locally saved events using a connectivity check upon app resume.
+       - Implemented SelectCategoriesScreen with eventual connectivity support.
+       - Designed offline-friendly behavior: when offline, the user sees a disabled Continue button and receives a notification to complete registration later
+       - Ensured selection state is saved locally and recoverable across sessions.
 
      - **Event Detail**
-       - Implemented full offline support by retrieving event, category, location, and host data from local storage when internet is unavailable.
-       - Added fallback image rendering using `CachedNetworkImage `with thumbnail support for faster offline loading.
-       - Applied Hive-based caching for host profile and category data to ensure seamless viewing experience in offline mode.
-       - Managed internet connectivity detection using `Connectivity().onConnectivityChanged` and dynamically adjusted UI and functionality accordingly.
+       - Added microoptimizations to ensure better performance.
+
+     - **Documentation & ECS Reporting**
+       - Authored Markdown-based ECS tables for project wiki.
+       - Described system behavior, storage types, caching, and justifications in structured ECS reports.
+       - Described Precaching Event Image strategy
+       - Described Avoid Creating Unnecessary Objects strategy.
 
      - **Ethics Video**
        - Prepared slides.
-       - Recorded teamwork ethical implications.
+       - Recorded social impact of the app.
 
      - **Eventual Connectivity Strategy (ECS)**
-       - **ECS11**: Persistent Login with SharedPreferences.
-       - **ECS12**: Viewing Event Details with Offline Caching and Fallback.
-       - **ECS13**: Create Event with Offline Draft Saving and Synchronization.
+       - **ECS16**: Select Categories with Offline Draft and Completion Reminder
 
 5. **Nicolás Rincón**
 
