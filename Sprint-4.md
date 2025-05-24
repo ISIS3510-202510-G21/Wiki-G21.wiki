@@ -2236,6 +2236,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Fetched events from Firebase when online; loaded from local storage when offline.
      - Added resilient UI states with loading placeholders and connectivity-aware fallbacks.
      - Used a connectivity listener to automatically switch between online and offline strategies.
+     - Implemented micro optimizations for the events cards.
 
   - **Categories Filter View**
      - Developed the filter view for event discovery by category, free/paid status, and sorting.
@@ -2250,9 +2251,16 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
      - Added loading indicators and offline fallbacks for robust usability.
      - Used a connectivity listener to switch between online and offline map strategies as the network status changes.
 
+    - **Followers and Following View**
+     - Developed the map view with Google Maps API, displaying event locations with interactive markers and a list of event cards below.
+     - Integrated Hive local storage to support offline profile fectching.
+     - Fetched all followers/folowwing when online; showed only locally available followers/folowwing when offline.
+     - Enhanced the UI with loading placeholders and offline-aware states.
+     - Used a connectivity listener to adapt data source and UI in real time.
+
     - **Ethics Video**
-       - Prepared slides
-       - Recorded the introduction and social impact slides
+       - Prepared slides for performance vs battery usage
+       - Recorded for performance vs battery usage
 
 2. **Juan Manuel Jáuregui**
 
@@ -2289,7 +2297,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
        - Described Room database local storage strategy
 
      - **Ethics Video**
-       - Prepared slides
+       - Prepared slides 
        - Recorded the introduction and teamwork ethical implications slides
 
 3. **María Camila Luna**
