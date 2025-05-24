@@ -81,8 +81,10 @@ After evaluating the performance of the MyEvents view using Flutter DevTools, se
 The optimization strategy focused on improving rendering efficiency, decoupling widget logic, and reducing rebuild overheads to enhance responsiveness and user experience. The following key actions were implemented:
 
 - **Widget Extraction:** The original buildEventCard() method contained a dense, multi-purpose UI structure that handled data rendering, navigation, image loading, and interaction logic all within a single method. This was refactored into a dedicated EventCard widget. The extracted widget, implemented as a StatelessWidget, isolates static UI behavior, reducing unnecessary rebuilds during state changes higher in the widget tree.
+This micro-optimization relates to Micro-Optimization #1 of the slides – Avoid creating unnecessary objects — Creating multiple widgets dynamically within large build methods can lead to repeated instantiations and inefficient memory usage. By extracting and encapsulating the card structure, we avoid redundant object creation on each rebuild, which improves performance consistency and makes the widget tree easier to manage and debug.
 
 - **Const Keyword Usage:** Static components across the MyEvents view, including section titles and internal widget paddings, were converted to const widgets wherever possible. This allows Flutter’s engine to recognize and reuse widget instances efficiently, cutting down on layout computation and memory churn during rebuilds.
+This micro-optimization relates to Micro-Optimization #1 of the slides – Avoid creating unnecessary objects — Declaring widgets as const signals to the framework that these components are immutable and can be cached. This reduces pressure on the garbage collector and improves the responsiveness of the UI, especially during navigation or dynamic state changes where rebuilds are frequent.
 
 - **Callback Separation:** Navigation to the EventDetailScreen and deletion logic (via _navigateToDetail and _handleDelete) were externalized from the card widget and passed into the EventCard as VoidCallback parameters. This aligns with clean architecture principles and ensures the UI layer remains focused solely on rendering, while logic is handled at a higher level.
 
@@ -183,6 +185,7 @@ A possible reason for the memory use is loading the profile picture using Cached
 To improve the performance and responsiveness of the ProfileView, several micro-optimizations were implemented. These optimizations were guided by the profiling data collected using Flutter DevTools and focused on improving both rendering performance and memory efficiency. The changes were validated through before-and-after snapshots and careful analysis of performance metrics.
 
 The first optimization focused on removing unnecessary setState() calls inside the listen method of the stream returned by getProfileByUserId(). Originally, the state was being updated immediately upon every profile stream emission, regardless of whether there were actual differences in the values. This resulted in unnecessary widget rebuilds. The updated code includes a condition that checks if the new profile differs from the current state before calling setState(), reducing redundant rebuilds and conserving rendering resources.
+This micro-optimization relates to Micro-Optimization #1 of the slides – Avoid creating unnecessary objects — Uncontrolled rebuilds lead to repeated widget instantiations and layout recalculations, which put pressure on memory and rendering cycles. By gating setState() behind a data comparison, the code avoids redundant rebuilds and reduces the number of intermediate UI objects generated during each frame render.
 
 **Before Optimization:**
 
@@ -195,6 +198,7 @@ The first optimization focused on removing unnecessary setState() calls inside t
 This change significantly reduced frame rendering load, as confirmed by the post-optimization Flutter Frames chart.
 
 The second optimization addressed redundant stream subscriptions. The profileStream.listen(...) logic was causing multiple subscriptions to be created on every _loadOnlineData() call, which could cause memory leaks and inconsistencies. A StreamSubscription<Profile?>? _profileSubscription; variable was introduced to keep track of the subscription, and any active subscription is canceled before creating a new one. This avoids duplicate listeners and ensures cleaner memory usage.
+This micro-optimization relates to Micro-Optimization #12 of the slides – Use the lifecycle methods properly to avoid memory/energy leaks — Proper subscription handling ensures that resources tied to asynchronous streams do not persist beyond their intended scope. This directly aligns with lifecycle-aware design, where the app avoids memory retention or processing waste due to listeners remaining alive after their logical use has ended.
 
 **Before Optimization:**
 
@@ -208,6 +212,7 @@ The second optimization addressed redundant stream subscriptions. The profileStr
 This change was validated using memory profiling charts. The post-optimization memory snapshot showed a more stable heap with reduced long-term growth, especially during connectivity changes or view reloads.
 
 A third optimization involved caching the list of categories used to build the user’s interest chips. Previously, the application fetched each category by ID using a FutureBuilder, which was inefficient and resulted in excessive asynchronous calls. A new cache structure (Map<String, String> categoryCache) was introduced to store already fetched category names. If a category is already in the cache, the chip is built immediately; otherwise, it fetches the name and stores it.
+This micro-optimization relates to Micro-Optimization #1 of the slides – Avoid creating unnecessary objects — Each asynchronous fetch spawned a future, awaited network or database operations, and re-rendered part of the UI. Caching prevents repeated fetches, conserves memory by reducing future instantiations, and speeds up frame rendering by minimizing asynchronous dependencies in UI construction.
 
 **Before Optimization:**
 
@@ -222,6 +227,7 @@ After this optimization, frame analysis showed smoother rendering during the dis
 Additionally, minor improvements were made in image loading for the profile picture. The cache manager settings for CachedNetworkImage were preserved but refined to reduce fetch frequency, maintaining performance while limiting unnecessary image re-downloads.
 
 The fourth optimization focused on the unnecessary widget rebuilds caused by full re-rendering of the entire Column widget every time the profile data changed. To address this, the code was refactored to introduce smaller, stateless widgets such as ProfileHeader, FollowerStats, and AboutSection. These widgets were separated from the stateful logic of the parent widget and rebuilt only when their specific data changed, minimizing unnecessary tree rebuilds and improving frame stability.
+This micro-optimization relates to Micro-Optimization #1 of the slides – Avoid creating unnecessary objects — Modularizing the UI enables Flutter to rebuild only the widgets whose input data has changed, instead of the entire layout. This reduces the creation of intermediate widget instances, cuts down on layout recalculations, and improves frame smoothness during dynamic updates.
 
 **Before Optimization:**
 
@@ -348,6 +354,8 @@ To address these issues, the logic was updated to include the following enhancem
   - Sorting and cache-saving operations are performed entirely outside of setState(), maintaining a clean separation between data preparation and UI 
     updates.
 
+This micro-optimization relates to Micro-Optimization #1 of the slides – Avoid creating unnecessary objects — Triggering setState() with unchanged data causes redundant widget rebuilds and increases memory use due to repeated object allocation. By validating changes and separating data preparation from UI updates, this optimization improves both rendering performance and memory efficiency.
+
 **Before Optimization:**
 
 ![image](https://github.com/user-attachments/assets/45559fde-dbb9-4388-9d2e-ab176fbe1e65)
@@ -364,6 +372,8 @@ This revised approach leads to fewer rebuilds, reduced memory duplication, and a
 Initially, the view's filter logic was embedded directly within UI callbacks, such as the onChanged method of the search TextField. Every user interaction triggered an immediate call to setState() and recomputation of the filtered list. This introduced a strong coupling between logic and UI, degrading performance due to repeated and often unnecessary rebuilds. Additionally, it blurred separation of concerns, making the codebase harder to maintain.
 
 The filtering logic was extracted into dedicated functions (applyFilters, applyFiltersOffline, and applySearchFilter) that now encapsulate the computation. These functions perform comparisons and only trigger a rebuild when the resulting list differs from the current state.
+
+This micro-optimization relates to Micro-Optimization #1 of the slides – Avoid creating unnecessary objects — Placing filtering logic inside UI callbacks leads to frequent unnecessary state changes and object creation. Moving it to separate functions allows better control of when and how the UI is updated, reducing overhead and making the code easier to maintain.
 
 **Before Optimization:**
 
@@ -383,6 +393,7 @@ This decoupling not only improves performance but also aligns with clean archite
 
 In the SearchEventView screen, the widget tree includes many static elements such as Text, SizedBox, and DropdownMenuItem. If these are not declared as constant using const, they can be rebuilt every time the screen redraws. This increases the rendering work and can make the screen slower, especially in complex layouts with repeated elements like filter dropdowns.
 
+
 However, this micro-optimization is already correctly implemented in this screen. All the widgets that can be constant are already marked with the const keyword. Examples of this include:
 
 ![image](https://github.com/user-attachments/assets/004adfeb-b761-41d6-ba60-183373e1a2d4)
@@ -391,12 +402,16 @@ However, this micro-optimization is already correctly implemented in this screen
 
 Using const correctly helps Flutter recognize these widgets as immutable. This means Flutter does not rebuild them if nothing changes, which improves performance and keeps the screen smooth. This is very helpful when using filters or going back from other screens.
 
+This micro-optimization relates to Micro-Optimization #1 of the slides – Avoid creating unnecessary objects — Declaring widgets as const prevents Flutter from recreating them unnecessarily, allowing the framework to reuse existing instances efficiently. This reduces layout computation and memory churn, especially in screens with many repeated elements.
+
 
 **4. Conditional setState() to Prevent Redundant Updates**
 
 In various parts of the view, user interactions such as dropdown selections or text input triggered setState() without checking whether the new value was actually different from the existing one. This practice caused unnecessary widget rebuilds even when the UI remained visually unchanged, adding pressure on the rendering pipeline.
 
 To solve this, a conditional check was introduced before each setState() invocation. This ensures that the UI is only updated when a meaningful state change occurs.
+
+This micro-optimization relates to Micro-Optimization #1 of the slides – Avoid creating unnecessary objects — Updating the state without checking for meaningful changes results in avoidable widget rebuilds. Applying a condition ensures that only real changes cause UI updates, reducing CPU load and improving responsiveness.
 
 **Before Optimization:**
 
@@ -437,6 +452,8 @@ This improvement significantly lowered the frequency of widget tree updates and 
 Profiling revealed sustained Dart memory usage even after garbage collection cycles, along with a high frequency of GC events. This suggested that references to data structures like localSkills, localCategories, filteredEvents, and allEvents were being retained unnecessarily. These lists were populated and never explicitly released, even after state changes or view exits.
 
 The logic was revised to clear or reassign these lists only when necessary. For example, temporary filter results are no longer retained if the result is empty, and existing lists are explicitly cleared before being repopulated.
+
+This micro-optimization relates to Micro-Optimization #12 of the slides – Use the lifecycle methods properly to avoid memory/energy leaks — Leaving unused data in memory increases GC frequency and risks memory leaks. Explicit cleanup ensures efficient memory usage and aligns with best practices for lifecycle-aware programming.
 
 **Before Optimization:**
  
