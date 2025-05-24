@@ -1897,6 +1897,8 @@ Helping users discover new opportunities is one of the app’s primary goals, an
 
 * **Event Attendees**
 
+![AttendeesView](https://github.com/ISIS3510-202510-G21/Wiki-G21/blob/main/Sprint%204/AttendeesView.jpg)
+
 The Event Attendees view allows users to see the people who are going to attend a specific event. They can access this screen from the EventDetail view. It shows a list of profile cards for each attendee, including their name, headline, description, and a photo (or a placeholder if there is no image). In addition to this personal information, the screen also shows group statistics like the most frequent headline and the most popular interest among all the attendees. 
 This screen has two main purposes. First, it helps attendee users explore who else is participating and what kind of profiles are involved. This can motivate them to attend and also improve their networking. Second, it helps host users understand the kind of people who are joining their event and gives them useful data about the attendees. 
 About data handling, the screen works both online and offline. When there is an internet connection, the app uses the list of attendee IDs from the event and fetches the profile information of each user from Firebase. Then, it saves this information in local storage using Hive and Drift (or Room in Kotlin) so that it can be used later without internet. If there is no connection, the screen automatically shows the information saved in local storage from the last time the app had access to the internet.
@@ -1968,10 +1970,10 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
   - **Final Deliverable**
       - **Strategies**
-       - Local Storage
-       - Cache
-       - ECS
-       - Multithreading
+       - Local Storage with Room for Attendees
+       - Image Caching with Coil and LRUCache for SearchEvents and Attendees
+       - ECS for AttendeesView
+       - Multithreading: coroutine with one dispatcher, multiple coroutines one inside the other and using I/O, and one I/O and one in main
 
      - **Attendees View**
        - Designed and implemented the attendees screen using Jetpack Compose.
@@ -2000,7 +2002,7 @@ You can click on the thumbnail below in order to be redirected to YouTube and wa
 
      - **Ethics Video**
        - Prepared slides
-       - Recorded the introduction and social impact slides
+       - Recorded the introduction and teamwork ethical implications slides
 
 3. **María Camila Luna**
 
